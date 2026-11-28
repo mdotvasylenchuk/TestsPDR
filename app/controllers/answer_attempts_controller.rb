@@ -1,9 +1,9 @@
 class AnswerAttemptsController < ApplicationController
   def create
-    question = current_source&.questions&.find(params[:question_id])
+    category = selected_category
+    question = current_source&.questions&.for_category(category)&.find(params[:question_id])
     raise ActiveRecord::RecordNotFound unless question
     option = question.answer_options.find_by(id: params[:answer_option_id])
-    category = Pdr::Dataset::CATEGORIES.include?(params[:category]) ? params[:category] : "B"
     unless option
       redirect_to question_path(question, category: category), alert: "Обери один із варіантів відповіді.", status: :see_other
       return

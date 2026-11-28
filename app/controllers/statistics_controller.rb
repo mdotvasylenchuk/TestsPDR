@@ -19,6 +19,6 @@ class StatisticsController < ApplicationController
   def question
     @question = QuestionStatistics.new(user: current_user).find_question(params[:id])
     categories = @question.section.driving_categories
-    @practice_category = categories.find_by(code: params[:category]) || categories.find_by(code: "B") || categories.first
+    @practice_category = categories.find_by(code: selected_category) || categories.first
   end
 end
