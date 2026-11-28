@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Use the direct Neon connection: Rails migrations use session advisory locks.
+: "${DATABASE_URL:?Set DATABASE_URL to the direct Neon PostgreSQL connection string}"
+: "${SECRET_KEY_BASE:?Set a persistent SECRET_KEY_BASE in Render}"
+export RAILS_ENV=production
+export PORT="${PORT:-3000}"
+
+# Migrate existing tables; never recreate or reset the database.
+./bin/rails db:migrate
+./bin/rails pdr:ensure_imported
+
+exec ./bin/rails server -b 0.0.0.0 -p "$PORT"

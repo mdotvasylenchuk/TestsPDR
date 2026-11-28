@@ -1,0 +1,7 @@
+<nav class="quiz-navigation" aria-label="Питання іспиту" data-controller="question-strip" data-action="resize@window->question-strip#revealCurrent">
+  <% items.each do |item| %>
+    <%= link_to exam_path(exam, position: item.position), class: exam_number_class(item, current_item), aria: { current: ("step" if item.id == current_item.id), label: "Питання #{item.position}, #{exam_answer_label(item).downcase}" } do %>
+      <%= item.position %><span class="sr-only"> — <%= exam_answer_label(item).downcase %></span>
+    <% end %>
+  <% end %>
+</nav>

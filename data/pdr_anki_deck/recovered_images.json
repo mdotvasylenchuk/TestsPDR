@@ -1,0 +1,146 @@
+[
+  {
+    "path": "data/images/s12_q17_1.png",
+    "pdf_page": 118,
+    "pdf_image_index": 214,
+    "upstream_git_sha1": "4397767c53d13b7e9abdaddc5db079eb57360bce",
+    "sha256": "7db9f314de0e842edb00fe0d249ff0628cb60ff9dc1b96734c4a396a9582cf77",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s12_q18_1.png",
+    "pdf_page": 118,
+    "pdf_image_index": 215,
+    "upstream_git_sha1": "4397767c53d13b7e9abdaddc5db079eb57360bce",
+    "sha256": "7db9f314de0e842edb00fe0d249ff0628cb60ff9dc1b96734c4a396a9582cf77",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s26_q1_2.png",
+    "pdf_page": 253,
+    "pdf_image_index": 516,
+    "upstream_git_sha1": "d1634c690133d673151b557cc24970def1c5d500",
+    "sha256": "81b5cb23cdc6d8104a626bae064838e22d2d679809bf4b689f2decc59b1519ef",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q101_1.png",
+    "pdf_page": 293,
+    "pdf_image_index": 651,
+    "upstream_git_sha1": "0cb1df3f7415271f45f80a212dc61fa8818a616a",
+    "sha256": "6881bfa68d6b4d6d4f1e8c3872acfb591d201264c7bf4e9d54679419d1545142",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q128_1.png",
+    "pdf_page": 298,
+    "pdf_image_index": 681,
+    "upstream_git_sha1": "420aebdfac5594ff2ce49f3ead63419f6ad5543a",
+    "sha256": "5ba3c0be53896af9dde7a24eb8eb881768dcb74e0a0cb86c2923c6ca5f20b5b0",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q140_1.png",
+    "pdf_page": 301,
+    "pdf_image_index": 696,
+    "upstream_git_sha1": "e4364b1edcc9d0384de1b5e6819f28223ee9472a",
+    "sha256": "41debf878116e193f20e191533400df5b4c4fe752b549cb0a099d55c40d2b244",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q151_1.png",
+    "pdf_page": 303,
+    "pdf_image_index": 710,
+    "upstream_git_sha1": "b6d739e7f003881515025debd890db6f4cf43721",
+    "sha256": "a6209fd9bdeb007ad25e69829f8796a3642035f6cc49f4cbba1fea11dec99569",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q153_1.png",
+    "pdf_page": 303,
+    "pdf_image_index": 712,
+    "upstream_git_sha1": "d1634c690133d673151b557cc24970def1c5d500",
+    "sha256": "81b5cb23cdc6d8104a626bae064838e22d2d679809bf4b689f2decc59b1519ef",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q157_1.png",
+    "pdf_page": 304,
+    "pdf_image_index": 716,
+    "upstream_git_sha1": "07d3eca32119eda94e1bc111a65edbe80453e813",
+    "sha256": "21f1a87312d93bb46be6feed16b7b7e9a1e94dd9ba1d77dc29b9e0eb7de51315",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q158_1.png",
+    "pdf_page": 305,
+    "pdf_image_index": 717,
+    "upstream_git_sha1": "4397767c53d13b7e9abdaddc5db079eb57360bce",
+    "sha256": "7db9f314de0e842edb00fe0d249ff0628cb60ff9dc1b96734c4a396a9582cf77",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q163_1.png",
+    "pdf_page": 306,
+    "pdf_image_index": 725,
+    "upstream_git_sha1": "d46fa482895b26335d6b0fdc739ba51e4f73ad7b",
+    "sha256": "5a61ea8d38c4594eb697a205542de3b7774c6db3bfe4157c98d84ec45c25305c",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q220_1.png",
+    "pdf_page": 318,
+    "pdf_image_index": 785,
+    "upstream_git_sha1": "9d2a19b535e66df05520e66b68b6e836cead430e",
+    "sha256": "49d2e636fe69c4cb18b98f07dc03f7fbbd1105a2fe93f11cf0fe30ece1d6f337",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q221_1.png",
+    "pdf_page": 318,
+    "pdf_image_index": 786,
+    "upstream_git_sha1": "e29b454223ed677873a84a6c965f9f841da220b4",
+    "sha256": "ff79cf8e8d122beacf5099a84819493db6edce9ce71654c98bb4700e6bc031ae",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q301_1.png",
+    "pdf_page": 338,
+    "pdf_image_index": 866,
+    "upstream_git_sha1": "9bdce293c60c9211577ab2d48c6b21b04748956a",
+    "sha256": "e65e30f626cb5aaf4e871a7634dd7b2ae15c694a21f14137fca48ef3a33b68ac",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q350_1.png",
+    "pdf_page": 350,
+    "pdf_image_index": 913,
+    "upstream_git_sha1": "d7bd44a870e0609c928f57638f956c6c1fb62af1",
+    "sha256": "81c237fdd4d63f634cba1d122b558994c3e865cc247afee0ece7391bcba01242",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s33_q98_1.png",
+    "pdf_page": 292,
+    "pdf_image_index": 647,
+    "upstream_git_sha1": "bcf2ea30a6079cad06d489d6ce7f7ccc32cbbf3d",
+    "sha256": "212177a2e7c48fe0b4b9dafb193c9fb51e0ff71001d87df2003e214d3fc12f14",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s44_q3_1.png",
+    "pdf_page": 439,
+    "pdf_image_index": 1082,
+    "upstream_git_sha1": "4397767c53d13b7e9abdaddc5db079eb57360bce",
+    "sha256": "7db9f314de0e842edb00fe0d249ff0628cb60ff9dc1b96734c4a396a9582cf77",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  },
+  {
+    "path": "data/images/s6_q16_1.png",
+    "pdf_page": 42,
+    "pdf_image_index": 53,
+    "upstream_git_sha1": "7131345d6889964aedcc5d30daaabb3118db60c2",
+    "sha256": "275595926ac74b9ae220fac1c6468c3610eb9231eff61d04a0d2e32684ca2fb5",
+    "note": "PNG losslessly re-encoded by Poppler from the local official PDF; image order on the source page matches the dataset."
+  }
+]

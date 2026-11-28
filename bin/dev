@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+set -e
+export PORT="${PORT:-3000}"
+exec bundle exec foreman start -f Procfile.dev "$@"

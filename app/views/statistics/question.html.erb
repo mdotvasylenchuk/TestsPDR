@@ -1,0 +1,23 @@
+<% content_for :title, "Статистика питання #{@question.source_key} | Мої ПДР" %>
+<%= link_to "← До статистики", statistics_path(request.query_parameters.slice("category", "q", "sort", "mistakes", "page")), class: "text-link" %>
+<h1 class="text-2xl font-bold mt-5 mb-4">Статистика питання <%= @question.source_key %></h1>
+<div class="flex flex-wrap gap-x-6 gap-y-2 text-slate-600 mb-6">
+  <p>Відповідей: <strong><%= @question.attempts_count %></strong></p>
+  <p class="text-green-800">Правильно: <strong><%= @question.correct_count %></strong></p>
+  <p class="text-red-700">Помилок: <strong><%= @question.incorrect_count %></strong></p>
+</div>
+<article class="question-sheet">
+  <h2 class="text-xl font-bold"><%= @question.body %></h2>
+  <% @question.question_images.each do |image| %>
+    <%= render "shared/question_image", image: image, question: @question %>
+  <% end %>
+  <div class="mt-5 space-y-3">
+    <% @question.answer_options.each do |option| %>
+      <div class="<%= option.correct? ? 'answer-option answer-correct' : 'answer-option' %>"><span class="option-number"><%= option.position %></span><span><%= option.body %><% if option.correct? %><strong class="block mt-1 text-sm">Правильна відповідь</strong><% end %></span></div>
+    <% end %>
+  </div>
+  <% if @question.needs_review? %><p class="review-tag mt-5">Відповідь у вихідному наборі потребує звірки зі сканом.</p><% end %>
+</article>
+<% if @practice_category && @question.section.question_source_id == current_source&.id %>
+  <%= link_to "Повторити питання", question_path(@question, category: @practice_category.code), class: "primary-button mt-6" %>
+<% end %>

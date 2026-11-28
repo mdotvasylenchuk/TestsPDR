@@ -1,0 +1,23 @@
+<% content_for :title, "#{@section&.name || 'Питання'} | Мої ПДР" %>
+<%= link_to "До всіх тем", sections_path(category: @category), class: "text-blue-700 font-semibold" %>
+<h1 class="text-2xl md:text-3xl font-bold mt-5 mb-6"><%= @section ? @section.name.downcase.capitalize : "Питання для категорії #{@category}" %></h1>
+<%= form_with url: questions_path, method: :get, class: "flex flex-wrap gap-3 mb-6" do |form| %>
+  <%= form.hidden_field :category, value: @category %>
+  <%= form.hidden_field :section_id, value: @section.id if @section %>
+  <%= form.label :q, "Пошук у питаннях та відповідях", class: "sr-only" %>
+  <%= form.search_field :q, value: @query, placeholder: "Знайти питання…", class: "field grow min-w-0 w-full sm:w-auto", size: 16, maxlength: 200 %>
+  <label class="flex items-center gap-2"><%= form.check_box :review, { checked: params[:review] == "1" }, "1", "0" %> Потребують звірки</label>
+  <%= form.submit "Знайти", class: "primary-button" %>
+  <% if @query.present? || params[:review] == "1" %><%= link_to "Скинути", questions_path(category: @category, section_id: @section&.id), class: "text-link p-3" %><% end %>
+<% end %>
+<p class="text-sm text-slate-500 mb-3">Знайдено: <%= @total %></p>
+<div class="topic-list">
+  <% @questions.each do |question| %>
+    <%= link_to question_path(question, category: @category), class: "topic-row items-start" do %>
+      <span class="text-sm text-slate-500 w-16 shrink-0"><%= question.source_key %></span>
+      <span class="grow"><%= question.body %><% if question.needs_review? %><span class="review-tag ml-2">Потребує звірки</span><% end %></span>
+    <% end %>
+  <% end %>
+</div>
+<% if @questions.empty? %><p class="empty-state">За цими умовами питань немає. Спробуй інший пошук або тему.</p><% end %>
+<%= render "shared/pagination", page: @page, total: @total, per_page: 25, path: :questions_path, label: "Сторінки питань" %>

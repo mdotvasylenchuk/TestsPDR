@@ -1,0 +1,28 @@
+<% content_for :title, "#{exam_mode_name(@exam)} · категорія #{@exam.driving_category.code} | Мої ПДР" %>
+<% content_for :quiz_mode, "true" %>
+<% content_for :head do %><meta name="turbo-cache-control" content="no-cache"><% end %>
+<% timer_active = @exam.timed? && !@exam.completed? %>
+<% server_now = Time.current %>
+<%= tag.div data: timer_active ? { controller: "exam-timer", exam_timer_expires_at_value: @exam.expires_at.iso8601(3), exam_timer_server_now_value: server_now.iso8601(3), action: "visibilitychange@document->exam-timer#tick focus@window->exam-timer#tick" } : {} do %>
+  <header class="quiz-toolbar">
+    <%= link_to sections_path(category: @exam.driving_category.code), class: "quiz-back", aria: { label: "До підготовки" }, title: "До підготовки" do %><span aria-hidden="true">←</span><% end %>
+    <h1 class="sr-only"><%= exam_mode_name(@exam) %>: категорія <%= @exam.driving_category.code %></h1>
+    <span class="quiz-context" aria-hidden="true"><%= exam_mode_name(@exam) %> <span class="text-slate-400 ml-1"><%= @exam.driving_category.code %></span></span>
+    <p class="quiz-position" aria-label="Питання <%= @item.position %> з <%= Exam::QUESTION_COUNT %>"><%= @item.position %> / <%= Exam::QUESTION_COUNT %></p>
+    <% if timer_active %>
+      <span class="inline-flex items-center gap-1 shrink-0" title="Залишилось часу">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-slate-400" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6M12 2v3"/></svg>
+        <span role="timer" aria-label="Час до завершення" aria-live="off" class="exam-timer" data-exam-timer-target="display"><%= exam_timer_text(@exam.remaining_seconds(at: server_now)) %></span>
+      </span>
+    <% end %>
+  </header>
+  <%= render "exams/navigation", exam: @exam, items: @items, current_item: @item %>
+  <% if timer_active %>
+    <%= form_with url: expire_exam_path(@exam), data: { exam_timer_target: "form" }, html: { hidden: true } do |form| %><%= form.hidden_field :position, value: @item.position %><% end %>
+  <% end %>
+  <% if @exam.completed? %>
+    <%= render "exams/completion", exam: @exam, correct_count: @correct_count, incorrect_count: @incorrect_count, answered_count: @answered_count %>
+  <% end %>
+  <% if flash[:alert] %><p role="alert" class="notice-error mb-4"><%= flash[:alert] %></p><% end %>
+  <%= render "exams/question", exam: @exam, item: @item, next_url: @next_url %>
+<% end %>

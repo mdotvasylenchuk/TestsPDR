@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <title><%= content_for(:title) || "Мої ПДР" %></title>
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <%= csrf_meta_tags %>
+    <%= csp_meta_tag %>
+    <%= yield :head %>
+    <%= stylesheet_link_tag "tailwind", "application", "data-turbo-track": "reload" %>
+    <%= javascript_importmap_tags %>
+  </head>
+  <body class="<%= 'quiz-page' if content_for?(:quiz_mode) %>">
+    <a href="#main" class="skip-link">Перейти до вмісту</a>
+    <% unless content_for?(:quiz_mode) %>
+    <header class="bg-blue-900 text-white">
+      <div class="site-header">
+        <%= link_to root_path(category: selected_category), class: "flex items-center gap-3 font-bold text-xl shrink-0", aria: { label: "Мої ПДР — підготовка" } do %>
+          <span class="road-logo" aria-hidden="true">ПДР</span><span class="hidden sm:inline">Мої ПДР</span>
+        <% end %>
+        <nav aria-label="Основна навігація" class="flex items-center gap-1 text-sm font-semibold">
+          <% if current_user %>
+            <%= navigation_link "Підготовка", root_path(category: selected_category), active: controller_name.in?(["sections", "questions", "exams", "exam_questions"]) %>
+            <%= navigation_link "Статистика", statistics_path, active: controller_name == "statistics" %>
+            <details class="profile-menu">
+              <summary class="nav-link cursor-pointer" aria-label="Меню профілю"><span class="profile-avatar" aria-hidden="true"><%= current_user.login.first.upcase %></span><span class="hidden md:inline max-w-28 truncate"><%= current_user.login %></span></summary>
+              <div class="profile-dropdown"><p class="text-slate-500 text-xs mb-1">Твій профіль</p><p class="font-bold break-words mb-3"><%= current_user.login %></p><%= button_to "Вийти з профілю", session_path, method: :delete, class: "secondary-button w-full" %></div>
+            </details>
+          <% else %>
+            <%= navigation_link "Увійти", new_session_path, active: controller_name == "sessions" %>
+            <%= navigation_link "Новий профіль", new_registration_path, active: controller_name == "registrations" %>
+          <% end %>
+        </nav>
+      </div>
+    </header>
+    <% end %>
+    <main id="main" tabindex="-1" class="<%= content_for?(:quiz_mode) ? 'quiz-main' : 'max-w-5xl mx-auto px-4 sm:px-5 py-7 md:py-10' %>"><%= yield %></main>
+    <% unless content_for?(:quiz_mode) %>
+    <footer class="max-w-5xl mx-auto px-5 py-8 text-xs text-slate-500 border-t border-slate-200">
+      Питання та ілюстрації ГСЦ МВС. Оцифрована збірка
+      <%= link_to "PDRAnkiDeck by punjet", "https://github.com/punjet/PDRAnkiDeck", class: "underline" %>.
+      Ліцензія збірки: CC BY-NC-SA 4.0. Особистий неофіційний тренажер.
+    </footer>
+    <% end %>
+  </body>
+</html>

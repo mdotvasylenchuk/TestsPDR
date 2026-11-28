@@ -1,0 +1,43 @@
+<%= turbo_frame_tag dom_id(question) do %>
+  <article class="question-sheet">
+    <div class="flex flex-wrap gap-3 items-center text-sm text-slate-500 mb-5">
+      <span>Розділ <%= question.section.code %>, питання <%= question.number %></span>
+      <% if question.needs_review? %><span class="review-tag">Відповідь потребує звірки зі сканом</span><% end %>
+    </div>
+    <h1 class="text-xl md:text-2xl font-bold leading-snug"><%= question.body %></h1>
+    <% question.question_images.each do |image| %>
+      <%= render "shared/question_image", image: image, question: question %>
+    <% end %>
+    <% if flash[:alert] %><p role="alert" class="text-red-700 mt-4"><%= flash[:alert] %></p><% end %>
+    <% if attempt %>
+      <p role="status" class="answer-feedback <%= attempt.correct? ? 'text-green-800' : 'text-red-700' %>"><%= attempt.correct? ? "Правильно!" : "Цього разу помилка. Правильну відповідь позначено зеленим." %></p>
+      <div class="mt-6 space-y-3">
+        <% question.answer_options.each do |option| %>
+          <div class="<%= option_class(option, attempt) %>"><span class="option-number"><%= option.position %></span><span><%= option.body %><% if option.id == attempt.answer_option_id %><strong class="block text-sm mt-1">Твоя відповідь</strong><% end %><% if option.correct? %><strong class="block text-sm mt-1">Правильна відповідь</strong><% end %></span></div>
+        <% end %>
+      </div>
+      <div class="flex flex-wrap gap-3 mt-6">
+        <% if next_question %>
+          <%= link_to "Наступне питання →", question_path(next_question, category: category), class: "primary-button", data: { turbo_frame: "_top" } %>
+        <% else %>
+          <%= link_to "До питань теми →", questions_path(section_id: question.section_id, category: category), class: "primary-button", data: { turbo_frame: "_top" } %>
+        <% end %>
+        <%= link_to "Спробувати ще раз", question_path(question, category: category), class: "secondary-button" %>
+      </div>
+    <% else %>
+      <%= form_with url: question_answer_attempts_path(question), data: { controller: "answer", action: "change->answer#enable" }, class: "mt-6" do |form| %>
+        <%= form.hidden_field :category, value: category %>
+        <fieldset class="space-y-3"><legend class="sr-only">Обери одну відповідь</legend>
+          <% question.answer_options.each do |option| %>
+            <label class="answer-option cursor-pointer">
+              <%= form.radio_button :answer_option_id, option.id, required: true, data: { answer_target: "option" } %>
+              <span class="option-number"><%= option.position %></span><span><%= option.body %></span>
+            </label>
+          <% end %>
+        </fieldset>
+        <%= form.submit "Перевірити відповідь", class: "primary-button mt-6", data: { answer_target: "submit" } %>
+      <% end %>
+    <% end %>
+    <details class="mt-7 text-sm text-slate-500"><summary class="cursor-pointer">Джерело питання</summary><p class="mt-2">ГСЦ МВС, наказ №225 від 29.10.2025. Сторінка PDF: <%= question.source_page %>. Статус перевірки у PDRAnkiDeck: <%= question.verification_status %>.</p></details>
+  </article>
+<% end %>

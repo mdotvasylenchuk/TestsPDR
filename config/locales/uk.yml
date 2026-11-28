@@ -1,0 +1,18 @@
+uk:
+  activerecord:
+    attributes:
+      user:
+        login: "Логін"
+        password: "Пароль"
+        password_confirmation: "Підтвердження пароля"
+  date:
+    formats:
+      default: "%d.%m.%Y"
+  errors:
+    messages:
+      blank: "не може бути порожнім"
+      taken: "вже використовується"
+      invalid: "має неправильний формат"
+      confirmation: "не збігається з полем «%{attribute}»"
+      too_long: "занадто довгий (максимум %{count} символів)"
+      password_too_long: "занадто довгий (максимум %{count} байтів)"

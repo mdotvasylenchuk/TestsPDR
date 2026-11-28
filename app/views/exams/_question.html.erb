@@ -1,0 +1,44 @@
+<% question = item.question %>
+<article id="exam-answers" tabindex="-1" class="quiz-question <%= 'quiz-question-illustrated' if question.question_images.any? %>">
+  <div class="quiz-prompt">
+    <% if question.needs_review? %><span class="review-tag mb-2">Відповідь потребує звірки зі сканом</span><% end %>
+    <h2><%= question.body %></h2>
+  </div>
+  <% if question.question_images.any? %>
+    <div class="quiz-illustrations">
+      <% question.question_images.each do |image| %>
+        <%= render "shared/question_image", image: image, question: question, compact: true %>
+      <% end %>
+    </div>
+  <% end %>
+  <div class="quiz-answers">
+    <% if item.answered? %>
+      <p role="status" class="quiz-feedback <%= item.correct ? 'text-green-800' : 'text-red-700' %>"><%= item.correct ? "Правильно!" : "Неправильно. Правильну відповідь позначено зеленим." %></p>
+      <div class="space-y-2">
+        <% question.answer_options.each do |option| %>
+          <div class="<%= option_class(option, item) %>"><span class="option-number"><%= option.position %></span><span><%= option.body %><% if option.id == item.answer_option_id %><strong class="block text-xs mt-1">Твоя відповідь</strong><% elsif option.correct? %><strong class="block text-xs mt-1">Правильна відповідь</strong><% end %></span></div>
+        <% end %>
+      </div>
+      <% unless exam.completed? %><%= link_to "Наступне питання →", next_url, class: "primary-button quiz-next" %><% end %>
+    <% elsif exam.completed? %>
+      <p class="quiz-feedback text-slate-500">На це питання відповіді не було.</p>
+      <div class="space-y-2">
+        <% question.answer_options.each do |option| %>
+          <div class="<%= option.correct? ? 'answer-option answer-correct' : 'answer-option' %>"><span class="option-number"><%= option.position %></span><span><%= option.body %><% if option.correct? %><strong class="block text-xs mt-1">Правильна відповідь</strong><% end %></span></div>
+        <% end %>
+      </div>
+    <% else %>
+      <%= form_with url: exam_exam_question_path(exam, item), method: :patch, data: { controller: "answer", answer_auto_submit_value: true, action: "change->answer#choose" } do |form| %>
+        <fieldset class="space-y-2"><legend class="sr-only">Обери одну відповідь</legend>
+          <% question.answer_options.each do |option| %>
+            <label class="answer-option cursor-pointer">
+              <%= form.radio_button :answer_option_id, option.id, required: true, data: { answer_target: "option" } %>
+              <span class="option-number"><%= option.position %></span><span><%= option.body %></span>
+            </label>
+          <% end %>
+        </fieldset>
+        <%= form.submit "Відповісти", class: "primary-button mt-4", data: { answer_target: "submit" } %>
+      <% end %>
+    <% end %>
+  </div>
+</article>

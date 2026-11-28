@@ -1,0 +1,40 @@
+<% content_for :title, "Статистика відповідей | Мої ПДР" %>
+<div class="page-heading">
+  <div><p class="eyebrow">Твій прогрес</p><h1 class="text-3xl font-bold">Статистика відповідей</h1><p class="text-slate-600 mt-2">Повертайся до складних питань і відстежуй свої спроби.</p></div>
+  <%= link_to "До підготовки →", root_path(category: selected_category), class: "text-link" %>
+</div>
+<nav aria-label="Перегляд статистики" class="view-tabs">
+  <%= link_to "Усі відповіді", statistics_path(category: @category), class: "view-tab#{' view-tab-current' unless params[:mistakes] == '1'}", aria: { current: ("page" unless params[:mistakes] == '1') } %>
+  <%= link_to "Мої помилки", statistics_path(category: @category, mistakes: "1", sort: "mistakes"), class: "view-tab#{' view-tab-current' if params[:mistakes] == '1'}", aria: { current: ("page" if params[:mistakes] == '1') } %>
+</nav>
+<%= form_with url: statistics_path, method: :get, class: "filter-panel" do |form| %>
+  <div><%= form.label :category, "Категорія", class: "field-label" %><%= form.select :category, @categories.map { |category| [category.code, category.code] }, { include_blank: "Усі категорії", selected: @category }, class: "field w-full" %></div>
+  <div class="grow min-w-0"><%= form.label :q, "Пошук питання", class: "field-label" %><%= form.search_field :q, value: @query, placeholder: "Слово або фраза…", class: "field w-full", maxlength: 200, size: 16 %></div>
+  <div><%= form.label :sort, "Порядок", class: "field-label" %><%= form.select :sort, [["Останні відповіді", "recent"], ["Найбільше помилок", "mistakes"]], { selected: @sort }, class: "field w-full" %></div>
+  <div class="flex flex-wrap items-center gap-4 w-full"><label class="flex items-center gap-2 py-2"><%= form.check_box :mistakes, { checked: params[:mistakes] == "1" }, "1", "0" %> Лише з помилками</label><%= form.submit "Застосувати", class: "primary-button ml-auto" %><% if @category.present? || @query.present? || params[:mistakes] == "1" || @sort != "recent" %><%= link_to "Скинути", statistics_path, class: "text-link p-2" %><% end %></div>
+<% end %>
+<div class="statistics-summary" role="status" aria-label="Підсумок за обраними фільтрами">
+  <p><strong><%= @summary[:questions] %></strong><span>Опрацьовано питань</span></p>
+  <p><strong><%= @summary[:attempts] %></strong><span>Відповідей</span></p>
+  <p><strong class="text-red-700"><%= @summary[:mistakes] %></strong><span>Помилок</span></p>
+</div>
+<% if @questions.any? %>
+  <p class="text-xs text-slate-500 mb-3">Підсумок за обраними фільтрами. Відкрий питання, щоб переглянути правильну відповідь або повторити його.</p>
+  <table class="statistics-table" role="table">
+    <thead><tr><th scope="col">Питання</th><th scope="col">Відповідей</th><th scope="col">Правильно</th><th scope="col">Помилок</th><th scope="col">Остання відповідь</th></tr></thead>
+    <tbody>
+      <% @questions.each do |question| %>
+        <tr class="statistics-question-row">
+          <td class="statistics-question"><span class="block text-xs text-slate-500 mb-1">Питання <%= question.source_key %></span><%= link_to question.body, statistics_question_path(question, request.query_parameters.slice("category", "q", "sort", "mistakes", "page")), class: "font-semibold text-blue-800 hover:underline" %></td>
+          <td data-label="Відповідей"><%= question.attempts_count %></td>
+          <td data-label="Правильно" class="text-green-800"><%= question.correct_count %></td>
+          <td data-label="Помилок" class="<%= question.incorrect_count.positive? ? 'text-red-700 font-bold' : 'text-slate-500' %>"><%= question.incorrect_count %></td>
+          <td data-label="Остання відповідь" class="statistics-date"><%= question.last_answered_at.in_time_zone.strftime("%d.%m.%Y %H:%M") %></td>
+        </tr>
+      <% end %>
+    </tbody>
+  </table>
+<% else %>
+  <div class="empty-state"><p class="font-semibold">За цими умовами відповідей ще немає.</p><p class="mt-2 text-sm">Пройди кілька питань або зміни фільтри. Тут з’явиться твоя історія, зокрема помилки з навчання та іспитів.</p><%= link_to "Перейти до навчання →", root_path(category: selected_category), class: "text-link inline-flex mt-4" %></div>
+<% end %>
+<%= render "shared/pagination", page: @page, total: @summary[:questions], per_page: QuestionStatistics::PER_PAGE, path: :statistics_path, label: "Сторінки статистики" %>
