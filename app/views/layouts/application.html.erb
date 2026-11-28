@@ -15,16 +15,20 @@
     <% unless content_for?(:quiz_mode) %>
     <header class="bg-blue-900 text-white">
       <div class="site-header">
-        <%= link_to root_path(category: selected_category), class: "flex items-center gap-3 font-bold text-xl shrink-0", aria: { label: "Мої ПДР — підготовка" } do %>
+        <%= link_to root_path, class: "flex items-center gap-3 font-bold text-xl shrink-0", aria: { label: "Мої ПДР — підготовка" } do %>
           <span class="road-logo" aria-hidden="true">ПДР</span><span class="hidden sm:inline">Мої ПДР</span>
         <% end %>
         <nav aria-label="Основна навігація" class="flex items-center gap-1 text-sm font-semibold">
           <% if current_user %>
-            <%= navigation_link "Підготовка", root_path(category: selected_category), active: controller_name.in?(["sections", "questions", "exams", "exam_questions"]) %>
+            <%= navigation_link "Підготовка", root_path, active: controller_name.in?(["sections", "questions", "exams", "exam_questions"]) %>
             <%= navigation_link "Статистика", statistics_path, active: controller_name == "statistics" %>
             <details class="profile-menu">
               <summary class="nav-link cursor-pointer" aria-label="Меню профілю"><span class="profile-avatar" aria-hidden="true"><%= current_user.login.first.upcase %></span><span class="hidden md:inline max-w-28 truncate"><%= current_user.login %></span></summary>
-              <div class="profile-dropdown"><p class="text-slate-500 text-xs mb-1">Твій профіль</p><p class="font-bold break-words mb-3"><%= current_user.login %></p><%= button_to "Вийти з профілю", session_path, method: :delete, class: "secondary-button w-full" %></div>
+              <div class="profile-dropdown">
+                <p class="font-bold break-words mb-3"><%= current_user.login %></p>
+                <%= link_to "Налаштування профілю", edit_profile_path, class: "text-link inline-block mb-3 py-2" %>
+                <%= button_to "Вийти з профілю", session_path, method: :delete, class: "secondary-button w-full" %>
+              </div>
             </details>
           <% else %>
             <%= navigation_link "Увійти", new_session_path, active: controller_name == "sessions" %>

@@ -1,0 +1,16 @@
+<% content_for :title, "Налаштування профілю | Мої ПДР" %>
+<div class="max-w-md mx-auto question-sheet">
+  <h1 class="text-2xl font-bold">Налаштування профілю</h1>
+  <% if flash[:alert] %><p role="alert" class="notice-error mt-4"><%= flash[:alert] %></p><% end %>
+  <%= form_with model: @user, url: profile_path, method: :patch, class: "space-y-5 mt-6" do |form| %>
+    <div>
+      <%= form.label :study_category, "Категорія водіння", class: "field-label" %>
+      <%= form.select :study_category, Pdr::Dataset::CATEGORIES, {}, class: "field w-full", aria: { describedby: "study-category-help" } %>
+      <p id="study-category-help" class="text-sm text-slate-600 mt-2">За цією категорією відкриватимуться теми, питання, навчання та іспити.</p>
+    </div>
+    <div class="flex flex-wrap items-center gap-4">
+      <%= form.submit "Зберегти", class: "primary-button" %>
+      <%= link_to "До підготовки", root_path, class: "text-link py-3" %>
+    </div>
+  <% end %>
+</div>

@@ -21,18 +21,41 @@ class QuestionPracticeTest < ActionDispatch::IntegrationTest
     assert_select "input[type=radio]", count: 2
   end
 
-  test "category choice is remembered across preparation and questions" do
+  test "profile category persists across sessions and filters topics and questions" do
     category = DrivingCategory.create!(code: "C")
-    @question.section.driving_categories << category
-    get sections_path(category: "C")
-    assert_response :success
+    section = @question.section.question_source.sections.create!(code: "2", name: "Вантажівки", position: 2)
+    section.driving_categories << category
+    question = section.questions.create!(source_key: "2-1", number: 1, body: "Питання для C", source_page: 2, verification_status: "manual")
+
+    patch profile_path, params: { user: { study_category: "C", login: "unchanged" } }
+    assert_redirected_to root_path
+    assert_equal "C", @user.reload.study_category
+    assert_equal "tester", @user.login
+    delete session_path
+    sign_in_as(@user)
+
+    get root_path
+    assert_select "a[href=?]", edit_profile_path, text: "Категорія C · Змінити"
+    assert_select 'form[action="/exams"] input[name="category"][value="C"]', count: 2
+    assert_select ".topic-row", text: /Вантажівки/
+    assert_select ".topic-row", text: /Загальні положення/, count: 0
     get questions_path
     assert_response :success
     assert_select "h1", text: "Питання для категорії C"
-    assert_select "a[href=?]", root_path(category: "C")
-    get root_path(category: "invalid")
+    assert_select ".topic-row", count: 1, text: /Питання для C/
+    get question_path(question)
     assert_response :success
-    assert_select "select#category option[selected][value=C]"
+    get question_path(@question)
+    assert_response :not_found
+    get question_path(@question, category: "B")
+    assert_response :success
+    assert_equal "C", @user.reload.study_category
+  end
+
+  test "invalid profile category leaves the saved choice intact" do
+    patch profile_path, params: { user: { study_category: "invalid" } }
+    assert_response :unprocessable_entity
+    assert_equal "B", @user.reload.study_category
   end
 
   test "answer is checked and recorded on the server" do

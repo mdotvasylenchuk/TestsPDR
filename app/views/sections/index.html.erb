@@ -1,14 +1,12 @@
 <% content_for :title, "Підготовка | Мої ПДР" %>
 <div class="page-heading">
   <div><p class="eyebrow">Твій маршрут до посвідчення</p><h1 class="text-3xl md:text-4xl font-bold tracking-tight">Що вивчаємо сьогодні?</h1><p class="text-slate-600 mt-2">Навчайся у своєму темпі або перевір готовність до іспиту.</p></div>
-  <% if current_source %>
-    <%= form_with url: sections_path, method: :get, class: "category-picker" do |form| %>
-      <%= form.label :category, "Категорія водіння", class: "text-sm font-semibold" %>
-      <%= form.select :category, @categories.map { |category| [category.code, category.code] }, { selected: @category&.code }, class: "field font-bold", data: { controller: "autosubmit", action: "change->autosubmit#submit" } %>
-      <noscript><%= form.submit "Обрати", class: "secondary-button" %></noscript>
-    <% end %>
+  <% if @category %>
+    <%= link_to "Категорія #{@category.code} · Змінити", edit_profile_path, class: "secondary-button" %>
   <% end %>
 </div>
+
+<% if flash[:notice] %><p role="status" class="rounded-md bg-green-50 p-3 text-green-900 mb-6"><%= flash[:notice] %></p><% end %>
 
 <% if current_source && @category %>
   <% if flash[:alert] %><p role="alert" class="notice-error mb-6"><%= flash[:alert] %></p><% end %>
