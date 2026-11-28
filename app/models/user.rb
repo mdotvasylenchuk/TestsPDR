@@ -5,6 +5,7 @@ class User < ApplicationRecord
   has_many :answer_attempts, dependent: :destroy
 
   normalizes :login, with: ->(value) { value.strip.downcase }
+  validates :study_category, inclusion: { in: Pdr::Dataset::CATEGORIES }
   validates :login, presence: true, length: { maximum: 40 },
     format: { with: /\A[[:alnum:]_.-]+\z/u, message: "може містити літери, цифри, крапку, дефіс і підкреслення" },
     uniqueness: { case_sensitive: false }
