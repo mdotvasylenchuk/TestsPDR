@@ -4,6 +4,13 @@
     <title><%= content_for(:title) || "Мої ПДР" %></title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="robots" content="noindex, nofollow">
+    <link rel="manifest" href="<%= pwa_manifest_path %>">
+    <link rel="icon" href="/icon.svg" type="image/svg+xml">
+    <link rel="alternate icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" href="/icons/pdr-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" sizes="180x180">
+    <meta name="theme-color" content="#1e3a8a">
+    <meta name="apple-mobile-web-app-title" content="Мої ПДР">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
     <%= yield :head %>
@@ -41,6 +48,15 @@
     <main id="main" tabindex="-1" class="<%= content_for?(:quiz_mode) ? 'quiz-main' : 'max-w-5xl mx-auto px-4 sm:px-5 py-7 md:py-10' %>"><%= yield %></main>
     <% unless content_for?(:quiz_mode) %>
     <footer class="max-w-5xl mx-auto px-5 py-8 text-xs text-slate-500 border-t border-slate-200">
+      <details data-pwa-install class="mb-5 text-sm text-slate-700">
+        <summary class="text-link py-2">Встановити «Мої ПДР» на пристрій</summary>
+        <div class="mt-3 space-y-3">
+          <button type="button" data-pwa-install-button hidden class="secondary-button">Встановити</button>
+          <p><strong>iPhone та iPad:</strong> відкрий сайт у Safari → «Поділитися» → «На початковий екран».</p>
+          <p><strong>Android та комп’ютер:</strong> у меню браузера обери «Встановити застосунок» або «Додати на головний екран».</p>
+          <p>Після встановлення відкривай апку з її іконки. Для навчання та іспитів потрібен інтернет.</p>
+        </div>
+      </details>
       Питання та ілюстрації ГСЦ МВС. Оцифрована збірка
       <%= link_to "PDRAnkiDeck by punjet", "https://github.com/punjet/PDRAnkiDeck", class: "underline" %>.
       Ліцензія збірки: CC BY-NC-SA 4.0. Особистий неофіційний тренажер.
