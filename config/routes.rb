@@ -1,6 +1,7 @@
 Rails.application.routes.draw do
   resource :session, only: [:new, :create, :destroy]
   resource :registration, only: [:new, :create]
+  resource :profile, only: [:edit, :update]
   root "sections#index"
   resources :sections, only: :index
   resources :questions, only: [:index, :show] do
