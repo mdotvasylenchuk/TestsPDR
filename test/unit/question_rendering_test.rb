@@ -20,6 +20,7 @@ class QuestionRenderingTest < Minitest::Test
     def source_key = "1-1"
     def source_page = 1
     def verification_status = "manual"
+    def guidance = nil
     def rule_references
       { "status" => "mapped", "rationale" => "Вимоги до буксирування.", "rules" => [
         { "label" => "ПДР 23.2 б)", "url" => "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-23/punkt-2_b" }
@@ -72,6 +73,27 @@ class QuestionRenderingTest < Minitest::Test
       assert_equal "false", link["data-turbo"]
       assert_includes document.at_css(".question-feedback").text, "Потрібен вхід у Google"
     end
+  end
+
+  def test_supplementary_guidance_is_hidden_before_answer_and_distinguishes_context_from_proof
+    @question.define_singleton_method(:rule_references) { { "status" => "outside_pdr", "reason" => "Немає прямої норми." } }
+    @question.define_singleton_method(:guidance) do
+      { "coverage" => "context_only", "explanation" => "Навчальна довідка про безпечне гальмування.",
+        "warning" => "Ключ тесту не враховує особливостей ABS.", "sources" => [
+          { "title" => "Гальмівні системи", "publisher" => "Bosch", "language" => "en", "url" => "https://www.bosch-mobility.com/en/solutions/braking-systems/" }
+        ] }
+    end
+    unanswered = render_question(nil)
+    refute_includes unanswered, "bosch-mobility.com"
+    refute_includes unanswered, "особливостей ABS"
+    html = render_question(Attempt.new(1, true))
+    assert_includes html, "Довідка до питання"
+    assert_includes html, "не підтверджує точне формулювання"
+    assert_includes html, "Ключ тесту не враховує особливостей ABS"
+    assert_includes html, "англійською"
+    link = Nokogiri::HTML.fragment(html).at_css(".question-guidance a")
+    assert_equal "_blank", link["target"]
+    assert_equal "noopener noreferrer", link["rel"]
   end
 
   def test_exam_references_are_hidden_until_answered_or_completed

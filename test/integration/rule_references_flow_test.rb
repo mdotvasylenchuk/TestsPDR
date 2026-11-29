@@ -55,8 +55,9 @@ class RuleReferencesFlowTest < ActionDispatch::IntegrationTest
     question = create_question(section, @dataset.questions.find { |row| row.fetch("id") == "37-1" })
     post question_answer_attempts_path(question), params: { answer_option_id: question.correct_option.id }
     follow_redirect!
-    assert_select ".rule-references", text: /Поза прямими нормами ПДР/
-    assert_select ".rule-references a", count: 0
+    assert_select ".question-guidance", text: /Довідка до питання/
+    assert_select '.rule-references a[href*="/pdr-slider/"]', count: 0
+    assert_select ".question-guidance a", minimum: 1
   end
 
   test "a problematic Greenway point uses the verified official alternative" do

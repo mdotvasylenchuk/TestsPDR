@@ -18,4 +18,8 @@ class Question < ApplicationRecord
   def rule_references
     Pdr::RuleReferences.for(self)
   end
+
+  def guidance
+    Pdr::QuestionGuidance.for(self)
+  end
 end

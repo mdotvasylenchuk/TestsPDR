@@ -1,0 +1,1458 @@
+{
+  "sources": {
+    "mech_balance": {
+      "title": "Wheel alignment, wheel balancing: when to do it?",
+      "url": "https://www.michelin.co.uk/auto/advice/tyres-care/wheel-alignment-wheel-balancing",
+      "publisher": "Michelin",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_fitting": {
+      "title": "Fitting tyres to your car: tube types and directional markings",
+      "url": "https://www.michelin.co.uk/auto/advice/change-tyres/fitting-tyres",
+      "publisher": "Michelin",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_inflation": {
+      "title": "How to inflate tyres? Risks of underinflation",
+      "url": "https://www.michelin.co.uk/auto/advice/tyre-pressure/inflate-tyres",
+      "publisher": "Michelin",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_tpms": {
+      "title": "Tyre pressure warning light: a complete overview",
+      "url": "https://www.michelin.co.uk/auto/advice/tyre-pressure/tyre-pressure-warning-light",
+      "publisher": "Michelin",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_chain": {
+      "title": "The Importance of Pre-Ride Inspection: Drive Chain",
+      "url": "https://global.honda/en/motorcycle-aftersales/plusone/202306.html",
+      "publisher": "Honda Motor Co.",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_preride": {
+      "title": "TRANSALP XL750 Owner Manual: Pre-ride Inspection",
+      "url": "https://webom.hondamotopub.com/webom/HMEE/MLC250/html/GMT005001.html",
+      "publisher": "Honda Motor Co.",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_battery": {
+      "title": "TRANSALP XL750 Owner Manual: Battery removal and installation",
+      "url": "https://webom.hondamotopub.com/webom/HMEE/MLC250/html/GMT007001.html",
+      "publisher": "Honda Motor Co.",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_loading": {
+      "title": "TRANSALP XL750 Owner Manual: Loading",
+      "url": "https://webom.hondamotopub.com/webom/HMEE/MLC250/html/GMS010001.html",
+      "publisher": "Honda Motor Co.",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_damper": {
+      "title": "Motorcycle Steering Dampers",
+      "url": "https://www.ohlins.com/landing-pages/motorcycle/motorcycle-steering-dampers",
+      "publisher": "Öhlins",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_brakefluid": {
+      "title": "Changing the brake fluid: testing and maintenance",
+      "url": "https://www.hella.com/techworld/en/technical/brakes/changing-the-brake-fluid/",
+      "publisher": "FORVIA HELLA",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_pads": {
+      "title": "Instructions for disassembly and installation of brake pads for car and commercial vehicles",
+      "url": "https://www.bremboparts.com/america/en/support/car/car-fitting/instructions-for-disassembly-and-installation-of-brake-pads-for-car-and-commercial-vehicles-280496",
+      "publisher": "Brembo",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_ignition": {
+      "title": "Ignition coil: operation",
+      "url": "https://www.bosch-mobility.com/en/solutions/ignition/ignition-coil/",
+      "publisher": "Robert Bosch GmbH",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_gasoline": {
+      "title": "Gasoline powertrain: injection and ignition components",
+      "url": "https://www.bosch-mobility.com/en/solutions/powertrain/gasoline/",
+      "publisher": "Robert Bosch GmbH",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_starter": {
+      "title": "Starter Motors & Alternators",
+      "url": "https://ap.boschaftermarket.com/in/en/parts/starters-and-alternators",
+      "publisher": "Bosch Mobility Aftermarket",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_diesel": {
+      "title": "Glow plugs catalogue: Diesel compression ignition engine",
+      "url": "https://aa-bosch-ecat-ap.resource.bosch.com/sao_ecat/downloads/Bosch%20Glow%20Plugs.pdf",
+      "publisher": "Bosch Automotive Aftermarket",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_oilfaq": {
+      "title": "Motor Oil Product FAQ: viscosity, water contamination and oil pressure",
+      "url": "https://www.mobil.com/en/lubricants/for-personal-vehicles/auto-care/all-about-oil/motor-oil-faqs",
+      "publisher": "ExxonMobil",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_oilservice": {
+      "title": "All about oil FAQs: oil degradation and oil filters",
+      "url": "https://www.mobil.com/en/lubricants/for-personal-vehicles/auto-care/vehicle-maintenance/car-maintenance-faqs",
+      "publisher": "ExxonMobil",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_calendar": {
+      "title": "Car care calendar: follow the manufacturer oil and filter schedule",
+      "url": "https://www.mobil.com/en/lubricants/for-personal-vehicles/auto-care/vehicle-maintenance/car-care-calendar?WT.ac=CM-BCMT_TimingIsEverything",
+      "publisher": "ExxonMobil",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_indicators": {
+      "title": "Owner Manual: Warning Lamps and Indicators",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G2037090&Uid=G2037089&buildtype=web&countryCode=USA&div=f&languageCode=en&moidRef=G539493&userMarket=USA&vFilteringEnabled=True&variantid=7136",
+      "publisher": "Ford Motor Company",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_messages": {
+      "title": "Owner Manual: Information Messages (including shift from Park)",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G2028060&Uid=G2028059&buildtype=web&countryCode=USA&div=f&languageCode=en&moidRef=G539499&userMarket=USA&vFilteringEnabled=False&variantid=6885",
+      "publisher": "Ford Motor Company",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_oilcheck": {
+      "title": "2020 Edge/Galaxy/S-MAX Owner Manual: Engine Oil Check",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G1448663&Uid=G1728433&buildType=web&countryCode=USA&div=f&languageCode=EN&userMarket=CAN&vCode=&vFilteringEnabled=False&variantid=7056",
+      "publisher": "Ford Motor Company",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_coolant": {
+      "title": "Owner Manual: coolant specifications and approved orange/yellow compatibility",
+      "url": "https://www.fordservicecontent.com/Ford_Content/vdirsnet/OwnerManual/Home/Content?ProcUid=G2154333&Uid=G2154331&buildtype=web&countryCode=USA&div=f&languageCode=en&vFilteringEnabled=False&variantid=8281",
+      "publisher": "Ford Motor Company",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_waterfilter": {
+      "title": "Owner Manual CG3964 (2023): Draining the Fuel Filter Water Trap",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/CG3964en-202304-20230413135509.pdf",
+      "publisher": "Ford Motor Company",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_misfuel": {
+      "title": "Focus Owner Guide: Refuelling, incorrect fuel",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/Focus_OG.pdf",
+      "publisher": "Ford Motor Company",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_light": {
+      "title": "Light distribution: dipped beam & main beam",
+      "url": "https://www.hella.com/techworld/en/technical/automotive-lighting/light-distribution/",
+      "publisher": "FORVIA HELLA",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_jost": {
+      "title": "JOST Master Catalogue v3: coupling selection, D/Dc/V values",
+      "url": "https://www.jostaustralia.com.au/fileadmin/user_upload/JOST_Master_Catalogue-v3-web.pdf",
+      "publisher": "JOST Australia",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_vntu": {
+      "title": "Розробка технологічного процесу ТО і діагностування гальмівних систем автобуса СКІФ-5204 (Заєць М. Ю., 2021)",
+      "url": "https://iq.vntu.edu.ua/repository/getfile.php/2580.pdf",
+      "publisher": "Вінницький національний технічний університет",
+      "language": "uk",
+      "checked_on": "2026-11-29"
+    },
+    "mech_kdu": {
+      "title": "Методичні вказівки: гальмівні властивості автомобіля, §4.1.8",
+      "url": "https://document.kdu.edu.ua/metod/2021_7470.pdf",
+      "publisher": "Кременчуцький національний університет імені Михайла Остроградського",
+      "language": "uk",
+      "checked_on": "2026-11-29"
+    },
+    "mech_pavliuk": {
+      "title": "Будова та експлуатація автомобіля (Павлюк О., 2013): теми 22–23, 28, 36–37",
+      "url": "https://vpu36balin.km.ua/wp-content/uploads/2025/05/%D0%91%D1%83%D0%B4%D0%BE%D0%B2%D0%B0-%D1%82%D0%B0-%D0%B5%D0%BA%D1%81%D0%BF%D0%BB%D1%83%D0%B0%D1%82%D0%B0%D1%86%D1%96%D1%8F-%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D1%96%D0%BB%D1%8F-%D0%9F%D0%B0%D0%B2%D0%BB%D1%8E%D0%BA-%D0%9E.-2013.pdf",
+      "publisher": "ВПУ №36 с. Балин (офіційна навчальна бібліотека)",
+      "language": "uk",
+      "checked_on": "2026-11-29"
+    },
+    "mech_engine": {
+      "title": "Будова та експлуатація автомобіля. Ч.1. ДВЗ (Люлька та ін., 2023)",
+      "url": "https://epub.chnpu.edu.ua/jspui/bitstream/123456789/9015/1/%D0%91%D1%83%D0%B4%D0%BE%D0%B2%D0%B0%20%D1%82%D0%B0%20%D0%B5%D0%BA%D1%81%D0%BF%D0%BB%D1%83%D0%B0%D1%82%D0%B0%D1%86%D1%96%D1%8F%20%D0%B0%D0%B2%D1%82%D0%BE%D0%BC%D0%BE%D0%B1%D1%96%D0%BB%D1%8F.%20%D0%A7%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%B0%201.%20%D0%94%D0%B2%D0%B8%D0%B3%D1%83%D0%BD%20%D0%B2%D0%BD%D1%83%D1%82%D1%80%D1%96%D1%88%D0%BD%D1%8C%D0%BE%D0%B3%D0%BE%20%D0%B7%D0%B3%D0%BE%D1%80%D1%8F%D0%BD%D0%BD%D1%8F.pdf",
+      "publisher": "НУ «Чернігівський колегіум» імені Т. Г. Шевченка",
+      "language": "uk",
+      "checked_on": "2026-11-29"
+    },
+    "mech_bendix": {
+      "title": "Air Brake Handbook BW5057 (2009): reservoirs, front axle ratio valves, relay valves",
+      "url": "https://www.suspensionspecialists.com/techinfo/Bendix_Brake_Handbook_2009.pdf",
+      "publisher": "Bendix Commercial Vehicle Systems (копія документа виробника на сайті Suspension Specialists)",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_volvobrake": {
+      "title": "Volvo FE Product Guide: Engine brake and exhaust brake",
+      "url": "https://www.volvotrucks.com.au/content/dam/volvo-trucks/markets/australia/trucks/product-guides/volvo-fe-product-guide-euro3-5-en-en.pdf",
+      "publisher": "Volvo Trucks",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_transfer": {
+      "title": "Emergency motorcycle braking research: load transfer to the front wheel",
+      "url": "https://msf-usa.org/wp-content/uploads/2021/07/RA22-pdf.pdf",
+      "publisher": "Fondation Promocycle (матеріал дослідження на сайті Motorcycle Safety Foundation)",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "mech_steering": {
+      "title": "Діагностування рульового керування КамАЗ-5511: огляд і перевірка тиску (§1.3, магістерська робота, 2019)",
+      "url": "https://elartu.tntu.edu.ua/bitstream/lib/30144/2/%D0%9C%D0%A0%20%D0%9F%D1%80%D0%BE%D1%86%D0%B8%D0%BA.pdf",
+      "publisher": "Тернопільський національний технічний університет імені Івана Пулюя",
+      "language": "uk",
+      "checked_on": "2026-11-29"
+    },
+    "mech_diagnostic": {
+      "title": "Діагностика і технологія ремонту автомобілів (В. М. Коваленко, В. К. Щуріхін): діагностування форсунок",
+      "url": "https://tvpursit.te.ua/wp-content/uploads/2024/03/diagnost_kovalenko.pdf",
+      "publisher": "Тернопільське вище професійне училище сфери послуг та туризму (навчальна бібліотека)",
+      "language": "uk",
+      "checked_on": "2026-11-29"
+    }
+  },
+  "entries": [
+    {
+      "id": "41-3",
+      "explanation": "Справність і вільний хід зчеплення перевіряють перед поїздкою; періодичне ТО визначає виробник.",
+      "source_keys": [
+        "mech_preride"
+      ],
+      "warning": "Універсальний інтервал 6000 км не підтверджено: потрібна модель мотоцикла й таблиця ТО.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "41-4",
+      "explanation": "Додаткова маса пасажира змінює гальмування, керованість і стійкість мотоцикла.",
+      "source_keys": [
+        "mech_loading"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "41-5",
+      "explanation": "Поглинена вода знижує температуру кипіння гальмівної рідини; її вміст перевіряють тестером.",
+      "source_keys": [
+        "mech_brakefluid"
+      ],
+      "warning": "Джерело підтверджує контроль води, але описує електронне вимірювання, а не визначення густини.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "41-6",
+      "explanation": "Після очищення й висушування забрудненого ланцюга відновлюють його змащення.",
+      "source_keys": [
+        "mech_chain"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "41-7",
+      "explanation": "Забруднені ребра гірше віддають тепло повітрю, тому їх потрібно очистити.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "41-8",
+      "explanation": "Рульовий демпфер гасить швидкі коливання керма; балансування усуває вібрації колеса.",
+      "source_keys": [
+        "mech_damper",
+        "mech_balance"
+      ],
+      "warning": "Джерела пояснюють два чинники, але не доводять весь перелік і конкретне налаштування вилки.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "41-9",
+      "explanation": "Недокачана шина швидше зношується, перегрівається й може зруйнуватися на швидкості.",
+      "source_keys": [
+        "mech_inflation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "41-10",
+      "explanation": "Рівень моторної оливи входить до перевірок перед кожною поїздкою.",
+      "source_keys": [
+        "mech_preride"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "41-12",
+      "explanation": "Надмірний провис порушує зачеплення ланцюга із зірочками; зношені деталі замінюють.",
+      "source_keys": [
+        "mech_chain"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "41-13",
+      "explanation": "Під час гальмування заднє колесо розвантажується, зменшуючи доступне зчеплення.",
+      "source_keys": [
+        "mech_transfer"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-10",
+      "explanation": "Балансування вирівнює розподіл маси колеса й усуває вібрації під час обертання.",
+      "source_keys": [
+        "mech_balance"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-11",
+      "explanation": "Для штатного виходу з P блокування селектора потребує натиснутої педалі гальма.",
+      "source_keys": [
+        "mech_messages"
+      ],
+      "warning": "Пояснення стосується штатної роботи блокування; аварійне розблокування залежить від моделі.",
+      "coverage": "supported"
+    },
+    {
+      "id": "45-12",
+      "explanation": "Символ акумулятора №4 попереджає про несправність системи заряджання.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": "Це не доводить несправність самої батареї: причиною може бути генератор або його коло.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "45-13",
+      "explanation": "Маслянка №1 попереджає про недостатній тиск оливи.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-14",
+      "explanation": "Зелена фара D з похилими променями позначає ближнє світло.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-15",
+      "explanation": "Червона маслянка попереджає про недостатній тиск оливи.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-16",
+      "explanation": "Символ автомобіля з відчиненими дверима попереджає про незачинені двері.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-17",
+      "explanation": "Жовта бензоколонка попереджає про малий залишок пального.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-18",
+      "explanation": "Одночасне блимання обох стрілок супроводжує аварійну сигналізацію.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-19",
+      "explanation": "Піктограма №3 нагадує пристебнути ремінь безпеки.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-20",
+      "explanation": "Червоний знак гальм може означати стоянкове гальмо або несправність.",
+      "source_keys": [
+        "mech_messages"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-21",
+      "explanation": "Перекреслені хвилястою лінією промені позначають протитуманні фари.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-22",
+      "explanation": "Жовтий контур шини зі знаком оклику попереджає про низький тиск.",
+      "source_keys": [
+        "mech_tpms"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-23",
+      "explanation": "Червоний силует із ременем нагадує пристебнутися.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-24",
+      "explanation": "Силует із піднятою кришкою попереджає про відчинений багажник.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-25",
+      "explanation": "Постійне світіння ABS під час руху означає несправність антиблокування.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-26",
+      "explanation": "Блакитна фара з прямими променями позначає дальнє світло.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-27",
+      "explanation": "Зелена фара з похилими променями позначає ближнє світло.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-28",
+      "explanation": "Червоний термометр над хвилями попереджає про перегрів.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-29",
+      "explanation": "Червоний гальмівний символ №1 попереджає про проблеми гальм.",
+      "source_keys": [
+        "mech_messages"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-30",
+      "explanation": "Бензоколонка №2 попереджає про малий залишок пального.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-31",
+      "explanation": "Силует із відчиненими дверима №3 попереджає про незачинені двері.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-32",
+      "explanation": "Термометр над хвилями №4 попереджає про перегрів.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "45-33",
+      "explanation": "Блакитний символ із прямими променями означає дальнє світло.",
+      "source_keys": [
+        "mech_indicators"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-2",
+      "explanation": "Асиметричне ближнє світло для правостороннього руху краще освітлює правий край дороги.",
+      "source_keys": [
+        "mech_light"
+      ],
+      "warning": "Визначальне призначення фар для відповідного боку руху; саме розташування керма не гарантує типу світлорозподілу.",
+      "coverage": "supported"
+    },
+    {
+      "id": "49-3",
+      "explanation": "Нерівномірне зношення потребує перевірки геометрії коліс на обладнаному посту.",
+      "source_keys": [
+        "mech_balance"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-4",
+      "explanation": "Потрапляння охолоджувальної рідини в оливу вимагає діагностики герметичності двигуна.",
+      "source_keys": [
+        "mech_oilfaq"
+      ],
+      "warning": "Джерело підтверджує небезпеку домішки охолоджувальної рідини, але не діагноз лише за молочним кольором краплі.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-5",
+      "explanation": "Неоднакові гальмівні сили праворуч і ліворуч можуть відводити автомобіль убік.",
+      "source_keys": [
+        "mech_vntu"
+      ],
+      "warning": "Потрібна пряма перевірка саме причинного зв’язку між негерметичністю однієї камери й відведенням.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-6",
+      "explanation": "Сумісність антифризів визначають допуски виробника; сам колір не гарантує сумісності.",
+      "source_keys": [
+        "mech_coolant"
+      ],
+      "warning": "Категорична заборона лише за кольором надто широка: Ford прямо допускає визначені жовтий та помаранчевий антифризи.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-7",
+      "explanation": "Колодки замінюють комплектом на обох колесах однієї осі.",
+      "source_keys": [
+        "mech_pads"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-8",
+      "explanation": "Без придатної фрикційної накладки гальмівна колодка не забезпечує належної роботи.",
+      "source_keys": [
+        "mech_pads"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-9",
+      "explanation": "Обмежувальний клапан зменшує тиск, що подається до передніх гальм.",
+      "source_keys": [
+        "mech_bendix"
+      ],
+      "warning": "У деяких конструкціях зі зростанням натискання зменшення тиску поступово зникає; джерело описує історичні клапани передньої осі.",
+      "coverage": "supported"
+    },
+    {
+      "id": "49-10",
+      "explanation": "Прискорювальний клапан скорочує час наповнення й спорожнення виконавчих порожнин.",
+      "source_keys": [
+        "mech_bendix"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-11",
+      "explanation": "Гірське гальмо створює опір двигуном, не затискаючи колісні колодки.",
+      "source_keys": [
+        "mech_volvobrake"
+      ],
+      "warning": "Йдеться про дію самого моторного гальма; системи комбінованого гальмування можуть додатково вмикати колісні гальма.",
+      "coverage": "supported"
+    },
+    {
+      "id": "49-12",
+      "explanation": "Ресивер накопичує запас стисненого повітря для пневматичного гальмівного приводу.",
+      "source_keys": [
+        "mech_bendix"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-13",
+      "explanation": "Під час розгальмовування повітря з робочих порожнин випускається в атмосферу.",
+      "source_keys": [
+        "mech_vntu"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-14",
+      "explanation": "Причину важкого керма шукають оглядом гідропідсилювача й перевіркою його робочого тиску.",
+      "source_keys": [
+        "mech_steering"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-15",
+      "explanation": "Коли стартер обертається, перевіряють умови запуску й несправності систем двигуна.",
+      "source_keys": [
+        "mech_starter"
+      ],
+      "warning": "Джерело пояснює перевірку електроз’єднань стартера, але не підтверджує всі три методи для двигуна, який уже прокручується.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-16",
+      "explanation": "Нерівномірна робота форсунок може спричиняти нестійкий холостий хід; потрібна діагностика.",
+      "source_keys": [
+        "mech_diagnostic"
+      ],
+      "warning": "Джерело пояснює зв’язок форсунок із нестійким холостим ходом та їх тестування, але не підтверджує саме послідовне відключення як відповідь ключа.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-17",
+      "explanation": "Інжектор дозує паливо форсунками, карбюратор готує суміш у своєму змішувальному пристрої.",
+      "source_keys": [
+        "mech_gasoline",
+        "mech_engine"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-18",
+      "explanation": "У дизелі впорснуте паливо займається від нагрітого стисканням повітря.",
+      "source_keys": [
+        "mech_diesel"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-19",
+      "explanation": "У бензиновому двигуні іскра свічки запалює стиснену паливоповітряну суміш.",
+      "source_keys": [
+        "mech_ignition"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-20",
+      "explanation": "Випаровування води з антифризу змінює його концентрацію та зменшує рівень.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": "Окремого доказу діагнозу саме за підвищеною густиною в джерелі немає.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-21",
+      "explanation": "Зниження рівня охолоджувальної рідини потребує перевірки системи на витоки.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": "Нормальна густина сама по собі не встановлює місце або причину втрати рідини.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-22",
+      "explanation": "Зчіпний пристрій підбирають за навантаженням, приєднувальними розмірами й характеристиками автопоїзда.",
+      "source_keys": [
+        "mech_jost"
+      ],
+      "warning": "Загальне твердження про незалежність від довжини непідтверджене: у розрахунку V для центральновісного причепа JOST використовує довжини.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-23",
+      "explanation": "Конструкцію гакового пристрою потрібно зіставити зі схемою конкретної моделі.",
+      "source_keys": [],
+      "warning": "Не знайдено перевіреної схеми, яка доводить відсутність напрямного фланця.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "49-24",
+      "explanation": "Причіп з’єднують тягово-зчіпним пристроєм, напівпричіп — сідельно-зчіпним.",
+      "source_keys": [
+        "mech_jost"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-25",
+      "explanation": "Сумісність антифризів визначають допуски виробника; сам колір не гарантує сумісності.",
+      "source_keys": [
+        "mech_coolant"
+      ],
+      "warning": "Категорична заборона лише за кольором надто широка: Ford прямо допускає визначені жовтий та помаранчевий антифризи.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-26",
+      "explanation": "Оливу доливають у допустимому діапазоні; перевищення MAX може пошкодити двигун.",
+      "source_keys": [
+        "mech_oilcheck"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-27",
+      "explanation": "Воду з відстійника зливають за регламентом і за сигналом датчика.",
+      "source_keys": [
+        "mech_waterfilter"
+      ],
+      "warning": "Універсальний інтервал лише при заміні фільтра не підтверджено; Ford вимагає зливання також за попередженням про воду.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-28",
+      "explanation": "Педаль пневматичних гальм керує гальмівним краном, який регулює подачу повітря.",
+      "source_keys": [
+        "mech_pavliuk"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-29",
+      "explanation": "Гідравлічний привід зазвичай має меншу затримку спрацьовування, ніж пневматичний.",
+      "source_keys": [
+        "mech_kdu"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-30",
+      "explanation": "Стартер забезпечує початкове прокручування двигуна для його запуску.",
+      "source_keys": [
+        "mech_starter"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-31",
+      "explanation": "Система охолодження підтримує потрібний тепловий режим працюючого двигуна.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-32",
+      "explanation": "Закрита система охолодження сполучається з атмосферою через клапани.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-33",
+      "explanation": "Олива зменшує тертя, відводить тепло та продукти спрацювання деталей.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": "Слово «тільки» у варіанті про охолодження неточне: олива виконує кілька функцій.",
+      "coverage": "supported"
+    },
+    {
+      "id": "49-34",
+      "explanation": "На холоді олива густішає; зимова придатність залежить від її класу в’язкості.",
+      "source_keys": [
+        "mech_oilfaq"
+      ],
+      "warning": "Сам прихід зими не вимагає заміни придатної всесезонної оливи поза регламентом виробника.",
+      "coverage": "supported"
+    },
+    {
+      "id": "49-35",
+      "explanation": "Відокремлену від дизельного палива воду видаляють із паливного фільтра-відстійника.",
+      "source_keys": [
+        "mech_waterfilter"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-36",
+      "explanation": "Після заправлення неправильним паливом двигун не запускають; систему перевіряє фахівець.",
+      "source_keys": [
+        "mech_misfuel"
+      ],
+      "warning": "Промивання бака гасом у ключі не підтверджене виробником і не подається як універсальна практична інструкція.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-37",
+      "explanation": "Бензиновий двигун використовує іскру, дизель — самозаймання від стискання.",
+      "source_keys": [
+        "mech_ignition",
+        "mech_diesel"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-38",
+      "explanation": "Розподільний вал через клапанний механізм керує газообміном циліндрів.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-39",
+      "explanation": "Основні вузли включають головку, блок циліндрів, рухомі механізми й піддон.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-40",
+      "explanation": "Енергія згоряння палива в циліндрах перетворюється на механічну роботу.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-41",
+      "explanation": "У бензиновому двигуні іскра свічки запалює стиснену паливоповітряну суміш.",
+      "source_keys": [
+        "mech_ignition"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-42",
+      "explanation": "Звичайному дизелю не потрібне іскрове запалювання: паливо самозаймається.",
+      "source_keys": [
+        "mech_diesel"
+      ],
+      "warning": "Свічки розжарювання для холодного пуску не є іскровою системою запалювання.",
+      "coverage": "supported"
+    },
+    {
+      "id": "49-43",
+      "explanation": "Зчеплення роз’єднує двигун із трансмісією та плавно з’єднує їх.",
+      "source_keys": [
+        "mech_pavliuk"
+      ],
+      "warning": "Прочитаний фрагмент підтверджує роз’єднання й плавне з’єднання; гасіння коливань окремим демпфером тут не доведено.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-44",
+      "explanation": "У важких автомобілях застосовують привід гальм енергією стисненого повітря.",
+      "source_keys": [
+        "mech_vntu"
+      ],
+      "warning": "Джерело описує автобусний пневмопривід; статистичну перевагу типу не наводить.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-45",
+      "explanation": "Стрілка на боковині направленої шини показує потрібний напрям обертання.",
+      "source_keys": [
+        "mech_fitting"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-46",
+      "explanation": "Балансування вирівнює розподіл маси колеса й усуває вібрації під час обертання.",
+      "source_keys": [
+        "mech_balance"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-47",
+      "explanation": "Камерна шина утримує повітря в камері, безкамерна — герметично з ободом.",
+      "source_keys": [
+        "mech_fitting"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-48",
+      "explanation": "Фільтр утримує забруднення; оливу й фільтр обслуговують за регламентом виробника.",
+      "source_keys": [
+        "mech_oilservice",
+        "mech_calendar"
+      ],
+      "warning": "Рекомендація замінювати фільтр разом з оливою доречна, але слово «завжди» вимагає перевірки конкретного регламенту.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-49",
+      "explanation": "Надлишок оливи небезпечний; її спінювання може порушити належне змащування.",
+      "source_keys": [
+        "mech_oilcheck",
+        "mech_oilfaq"
+      ],
+      "warning": "Джерела окремо підтверджують шкоду переливу та небезпеку спінювання, але прямо не доводять повний причинний ланцюг ключа.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-50",
+      "explanation": "5W-30 — клас в’язкості: зимова частина й високотемпературний клас.",
+      "source_keys": [
+        "mech_oilfaq"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-51",
+      "explanation": "Сумісність антифризів визначають допуски виробника; сам колір не гарантує сумісності.",
+      "source_keys": [
+        "mech_coolant"
+      ],
+      "warning": "Категорична заборона лише за кольором надто широка: Ford прямо допускає визначені жовтий та помаранчевий антифризи.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "49-52",
+      "explanation": "Диференціал дозволяє ведучим колесам обертатися з різними швидкостями на повороті.",
+      "source_keys": [
+        "mech_pavliuk"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-53",
+      "explanation": "Неповне вимкнення зчеплення ускладнює перемикання й пошкоджує синхронізатори та шестерні.",
+      "source_keys": [
+        "mech_pavliuk"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "49-54",
+      "explanation": "«Зчеплення веде» означає, що воно вимикається неповністю.",
+      "source_keys": [
+        "mech_pavliuk"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-2",
+      "explanation": "Колодки замінюють комплектом на обох колесах однієї осі.",
+      "source_keys": [
+        "mech_pads"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-3",
+      "explanation": "Без придатної фрикційної накладки гальмівна колодка не забезпечує належної роботи.",
+      "source_keys": [
+        "mech_pads"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-4",
+      "explanation": "Обмежувальний клапан зменшує тиск, що подається до передніх гальм.",
+      "source_keys": [
+        "mech_bendix"
+      ],
+      "warning": "У деяких конструкціях зі зростанням натискання зменшення тиску поступово зникає; джерело описує історичні клапани передньої осі.",
+      "coverage": "supported"
+    },
+    {
+      "id": "53-5",
+      "explanation": "Прискорювальний клапан скорочує час наповнення й спорожнення виконавчих порожнин.",
+      "source_keys": [
+        "mech_bendix"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-6",
+      "explanation": "Гірське гальмо створює опір двигуном, не затискаючи колісні колодки.",
+      "source_keys": [
+        "mech_volvobrake"
+      ],
+      "warning": "Йдеться про дію самого моторного гальма; системи комбінованого гальмування можуть додатково вмикати колісні гальма.",
+      "coverage": "supported"
+    },
+    {
+      "id": "53-7",
+      "explanation": "Ресивер накопичує запас стисненого повітря для пневматичного гальмівного приводу.",
+      "source_keys": [
+        "mech_bendix"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-8",
+      "explanation": "Під час розгальмовування повітря з робочих порожнин випускається в атмосферу.",
+      "source_keys": [
+        "mech_vntu"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-9",
+      "explanation": "Педаль пневматичних гальм керує гальмівним краном, який регулює подачу повітря.",
+      "source_keys": [
+        "mech_pavliuk"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-10",
+      "explanation": "Гідравлічний привід зазвичай має меншу затримку спрацьовування, ніж пневматичний.",
+      "source_keys": [
+        "mech_kdu"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-11",
+      "explanation": "Сумісність антифризів визначають допуски виробника; сам колір не гарантує сумісності.",
+      "source_keys": [
+        "mech_coolant"
+      ],
+      "warning": "Категорична заборона лише за кольором надто широка: Ford прямо допускає визначені жовтий та помаранчевий антифризи.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-12",
+      "explanation": "Неоднакові гальмівні сили праворуч і ліворуч можуть відводити автомобіль убік.",
+      "source_keys": [
+        "mech_vntu"
+      ],
+      "warning": "Потрібна пряма перевірка саме причинного зв’язку між негерметичністю однієї камери й відведенням.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-13",
+      "explanation": "Потрапляння охолоджувальної рідини в оливу вимагає діагностики герметичності двигуна.",
+      "source_keys": [
+        "mech_oilfaq"
+      ],
+      "warning": "Джерело підтверджує небезпеку домішки охолоджувальної рідини, але не діагноз лише за молочним кольором краплі.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-16",
+      "explanation": "Оливу доливають у допустимому діапазоні; перевищення MAX може пошкодити двигун.",
+      "source_keys": [
+        "mech_oilcheck"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-17",
+      "explanation": "Воду з відстійника зливають за регламентом і за сигналом датчика.",
+      "source_keys": [
+        "mech_waterfilter"
+      ],
+      "warning": "Універсальний інтервал лише при заміні фільтра не підтверджено; Ford вимагає зливання також за попередженням про воду.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-18",
+      "explanation": "Нерівномірна робота форсунок може спричиняти нестійкий холостий хід; потрібна діагностика.",
+      "source_keys": [
+        "mech_diagnostic"
+      ],
+      "warning": "Джерело пояснює зв’язок форсунок із нестійким холостим ходом та їх тестування, але не підтверджує саме послідовне відключення як відповідь ключа.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-19",
+      "explanation": "Коли стартер обертається, перевіряють умови запуску й несправності систем двигуна.",
+      "source_keys": [
+        "mech_starter"
+      ],
+      "warning": "Джерело пояснює перевірку електроз’єднань стартера, але не підтверджує всі три методи для двигуна, який уже прокручується.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-20",
+      "explanation": "Причину важкого керма шукають оглядом гідропідсилювача й перевіркою його робочого тиску.",
+      "source_keys": [
+        "mech_steering"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-21",
+      "explanation": "Нерівномірне зношення потребує перевірки геометрії коліс на обладнаному посту.",
+      "source_keys": [
+        "mech_balance"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-22",
+      "explanation": "Зношення підтверджують оглядом і вимірюванням; сторонній шум потребує перевірки.",
+      "source_keys": [
+        "mech_pads"
+      ],
+      "warning": "Підтвердження всіх варіантів, особливо діагнозу однобічного зношення лише на слух, у джерелі немає.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-23",
+      "explanation": "У важких автомобілях застосовують привід гальм енергією стисненого повітря.",
+      "source_keys": [
+        "mech_vntu"
+      ],
+      "warning": "Джерело описує автобусний пневмопривід; статистичну перевагу типу не наводить.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-24",
+      "explanation": "Стрілка на боковині направленої шини показує потрібний напрям обертання.",
+      "source_keys": [
+        "mech_fitting"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-25",
+      "explanation": "У бензиновому двигуні іскра свічки запалює стиснену паливоповітряну суміш.",
+      "source_keys": [
+        "mech_ignition"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-26",
+      "explanation": "Стартер забезпечує початкове прокручування двигуна для його запуску.",
+      "source_keys": [
+        "mech_starter"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-27",
+      "explanation": "Акумулятор від’єднують спочатку від мінусової клеми, потім від плюсової.",
+      "source_keys": [
+        "mech_battery"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-28",
+      "explanation": "Система охолодження підтримує потрібний тепловий режим працюючого двигуна.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-29",
+      "explanation": "Олива зменшує тертя, відводить тепло та продукти спрацювання деталей.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": "Слово «тільки» у варіанті про охолодження неточне: олива виконує кілька функцій.",
+      "coverage": "supported"
+    },
+    {
+      "id": "53-30",
+      "explanation": "На холоді олива густішає; зимова придатність залежить від її класу в’язкості.",
+      "source_keys": [
+        "mech_oilfaq"
+      ],
+      "warning": "Сам прихід зими не вимагає заміни придатної всесезонної оливи поза регламентом виробника.",
+      "coverage": "supported"
+    },
+    {
+      "id": "53-31",
+      "explanation": "Відокремлену від дизельного палива воду видаляють із паливного фільтра-відстійника.",
+      "source_keys": [
+        "mech_waterfilter"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-32",
+      "explanation": "Розподільний вал через клапанний механізм керує газообміном циліндрів.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-33",
+      "explanation": "Основні вузли включають головку, блок циліндрів, рухомі механізми й піддон.",
+      "source_keys": [
+        "mech_engine"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-34",
+      "explanation": "Звичайному дизелю не потрібне іскрове запалювання: паливо самозаймається.",
+      "source_keys": [
+        "mech_diesel"
+      ],
+      "warning": "Свічки розжарювання для холодного пуску не є іскровою системою запалювання.",
+      "coverage": "supported"
+    },
+    {
+      "id": "53-35",
+      "explanation": "Зчеплення роз’єднує двигун із трансмісією та плавно з’єднує їх.",
+      "source_keys": [
+        "mech_pavliuk"
+      ],
+      "warning": "Прочитаний фрагмент підтверджує роз’єднання й плавне з’єднання; гасіння коливань окремим демпфером тут не доведено.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-36",
+      "explanation": "Балансування вирівнює розподіл маси колеса й усуває вібрації під час обертання.",
+      "source_keys": [
+        "mech_balance"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-37",
+      "explanation": "Камерна шина утримує повітря в камері, безкамерна — герметично з ободом.",
+      "source_keys": [
+        "mech_fitting"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-38",
+      "explanation": "Фільтр утримує забруднення; оливу й фільтр обслуговують за регламентом виробника.",
+      "source_keys": [
+        "mech_oilservice",
+        "mech_calendar"
+      ],
+      "warning": "Рекомендація замінювати фільтр разом з оливою доречна, але слово «завжди» вимагає перевірки конкретного регламенту.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-39",
+      "explanation": "Надмірний рівень оливи може пошкодити двигун; перелив потребує усунення.",
+      "source_keys": [
+        "mech_oilcheck"
+      ],
+      "warning": "Збережений ключ «Нічого не буде, зайва олива вигорить» суперечить виробнику й ключу дубліката 49-49; потрібна окрема перевірка правильної відповіді.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-40",
+      "explanation": "5W-30 — клас в’язкості: зимова частина й високотемпературний клас.",
+      "source_keys": [
+        "mech_oilfaq"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-41",
+      "explanation": "Сумісність антифризів визначають допуски виробника; сам колір не гарантує сумісності.",
+      "source_keys": [
+        "mech_coolant"
+      ],
+      "warning": "Категорична заборона лише за кольором надто широка: Ford прямо допускає визначені жовтий та помаранчевий антифризи.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "53-42",
+      "explanation": "Диференціал дозволяє ведучим колесам обертатися з різними швидкостями на повороті.",
+      "source_keys": [
+        "mech_pavliuk"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-43",
+      "explanation": "Неповне вимкнення зчеплення ускладнює перемикання й пошкоджує синхронізатори та шестерні.",
+      "source_keys": [
+        "mech_pavliuk"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "53-44",
+      "explanation": "«Зчеплення веде» означає, що воно вимикається неповністю.",
+      "source_keys": [
+        "mech_pavliuk"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "57-2",
+      "explanation": "Гакові й шкворневі пристрої є різними конструкціями тягового з’єднання.",
+      "source_keys": [],
+      "warning": "Не підтверджено первинним джерелом саме заявлену поширеність цих двох конструкцій.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "61-1",
+      "explanation": "Поточний ремонт відновлює працездатність заміною або ремонтом несправних складових.",
+      "source_keys": [],
+      "warning": "Галузеве джерело для міського електротранспорту має бути додано після окремої нормативної перевірки.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "61-2",
+      "explanation": "Поточний ремонт відновлює працездатність заміною або ремонтом несправних складових.",
+      "source_keys": [],
+      "warning": "Галузеве джерело для міського електротранспорту має бути додано після окремої нормативної перевірки.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "61-3",
+      "explanation": "Противідкотні упори запобігають самовільному руху нерухомого тролейбуса.",
+      "source_keys": [],
+      "warning": "Кількість саме для тролейбуса понад 3,5 т потребує перевірки галузевих правил.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "61-6",
+      "explanation": "Вогнегасники мають бути доступними водієві та в пасажирському салоні.",
+      "source_keys": [],
+      "warning": "Кількість і місця кріплення потребують підтвердження чинними галузевими правилами електротранспорту.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "61-7",
+      "explanation": "Вогнегасники мають бути доступними водієві та в пасажирському салоні.",
+      "source_keys": [],
+      "warning": "Кількість і місця кріплення потребують підтвердження чинними галузевими правилами електротранспорту.",
+      "coverage": "unresolved"
+    }
+  ],
+  "review_notes": [
+    "Всі зображення 45-11–45-33 переглянуто у локальному контактному аркуші mech-icons.png; нумерацію й літери зіставлено з оригіналами.",
+    "Джерела прочитано через web.open/click; Ford CG3964 та Focus_OG успішно відкрито як PDF. Джерела з помилками завантаження без доступного вмісту не використані.",
+    "Підручник ТДАТУ (2021) знайдено, але PDF не завантажився, тому його не включено як доказ.",
+    "PDF НУЧК має сторінкову текстову індексацію: ГРМ с.44–50; охолодження с.64–73; мащення с.78–90. Фрагменти PDF перевірено читанням тексту; візуальна перевірка PDF обмежена доступністю скріншотів, координати не використовуються.",
+    "Павлюк (2013) розміщений в офіційній бібліотеці ВПУ36; домен закладу .km.ua, не .edu.ua. Використано тільки реально прочитані теми зчеплення, диференціала, пневмогальм.",
+    "Модельні інструкції Honda/Ford використано для пояснення загального принципу; універсальні інтервали та категоричні твердження без доказу мають context_only або unresolved.",
+    "Ключі відповідей, тексти питань і код застосунку не змінювалися."
+  ]
+}

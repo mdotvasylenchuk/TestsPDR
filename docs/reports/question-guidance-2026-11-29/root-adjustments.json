@@ -1,0 +1,90 @@
+{
+  "sources": {
+    "root_speed_perception": {
+      "title": "Сприйняття швидкості після швидкісної їзди — правило 274",
+      "url": "https://www.gov.uk/guidance/the-highway-code/motorways-253-to-273",
+      "publisher": "Department for Transport, Велика Британія",
+      "language": "en",
+      "checked_on": "2026-11-30"
+    },
+    "root_reverse_lamps": {
+      "title": "Призначення та колір ліхтарів заднього ходу",
+      "url": "https://www.nzta.govt.nz/resources/get-your-lights-right/get-your-lights-right.html",
+      "publisher": "NZ Transport Agency Waka Kotahi",
+      "language": "en",
+      "checked_on": "2026-11-30"
+    },
+    "root_clutch_foot": {
+      "title": "Користування зчепленням у механічній коробці передач",
+      "url": "https://www.fordservicecontent.com/Ford_Content/Catalog/owner_information/F250.pdf",
+      "publisher": "Ford Motor Company",
+      "language": "en",
+      "checked_on": "2026-11-30"
+    },
+    "root_hill_start": {
+      "title": "Керування автомобілем: початок руху та рушання на підйомі",
+      "url": "https://www.gov.uk/guidance/national-standard-for-driving-cars-and-light-vans-category-b/role-2-guide-and-control-the-vehicle",
+      "publisher": "Driver and Vehicle Standards Agency, Велика Британія",
+      "language": "en",
+      "checked_on": "2026-11-30"
+    },
+    "root_day_lights": {
+      "title": "ПДР 9.8 — ближнє світло та денні ходові вогні",
+      "url": "https://zakon.rada.gov.ua/laws/show/1306-2001-%D0%BF#n432",
+      "publisher": "Верховна Рада України",
+      "language": "uk",
+      "checked_on": "2026-11-29"
+    }
+  },
+  "entries": [
+    {
+      "id": "35-19",
+      "explanation": "Після тривалого руху з великою швидкістю водій може недооцінювати свою фактичну швидкість. Перевіряй спідометр замість того, щоб покладатися лише на відчуття руху.",
+      "source_keys": ["root_speed_perception"],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-145",
+      "explanation": "Після тривалої швидкісної їзди звичний темп руху може здаватися повільнішим, ніж він є. Об’єктивний орієнтир для вибору швидкості — показання спідометра та дорожня обстановка.",
+      "source_keys": ["root_speed_perception"],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-75",
+      "explanation": "Білі ліхтарі ззаду позначають увімкнений задній хід і попереджають про рух назад або намір його почати. Саме ввімкнення ліхтарів ще не доводить, що автомобіль уже переміщується.",
+      "source_keys": ["root_reverse_lamps"],
+      "warning": "Ключ спрощує значення сигналу: задню передачу можна ввімкнути ще до початку руху.",
+      "coverage": "supported"
+    },
+    {
+      "id": "35-60",
+      "explanation": "На ілюстрації напрямок можливого руху визначають за білими ліхтарями заднього ходу. Вони вмикаються при виборі задньої передачі й попереджають інших про рух назад або готовність до нього.",
+      "source_keys": ["root_reverse_lamps"],
+      "warning": "Нерухоме зображення ліхтарів не встановлює фактичної швидкості автомобіля; воно показує вибраний режим або намір водія.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-12",
+      "explanation": "Коли перемикання передач завершено, прибери ліву ногу з педалі зчеплення. Постійне притискання педалі може прискорити зношування; користуйся передбаченим виробником місцем для відпочинку ноги.",
+      "source_keys": ["root_clutch_foot"],
+      "warning": "Посібник підтверджує, що ногу не слід тримати на педалі, але не задає універсальної конструкції майданчика в кожному автомобілі.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-30",
+      "explanation": "На підйомі узгоджуй зчеплення, акселератор і стоянкове гальмо так, щоб автомобіль почав рух без відкочування. Порядок дій також залежить від типу стоянкового гальма й системи допомоги на підйомі.",
+      "source_keys": ["root_hill_start"],
+      "warning": "Джерело пояснює координацію органів керування; точне формулювання моменту відпускання гальма з ключа окремо не підтверджене.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "55-4",
+      "explanation": "ПДР вимагають ближнього світла під час перевезення організованих груп дітей. Поза населеними пунктами також потрібні денні ходові вогні, а за їх відсутності — ближнє світло.",
+      "source_keys": ["root_day_lights"],
+      "warning": "У варіантах наведено обидві ці умови, але ключ позначає лише перевезення дітей. Питання потребує звірки з чинною вимогою 9.8.",
+      "coverage": "context_only"
+    }
+  ]
+}

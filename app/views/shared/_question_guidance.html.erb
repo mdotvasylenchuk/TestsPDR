@@ -1,0 +1,23 @@
+<div class="question-guidance">
+  <p class="font-bold"><%= guidance.fetch("coverage") == "unresolved" ? "Довідка ще уточнюється" : "Довідка до питання" %></p>
+  <p class="mt-2 text-slate-600"><%= guidance.fetch("explanation") %></p>
+  <% if guidance.fetch("warning").present? %>
+    <div role="note" class="mt-3 rounded-lg border border-amber-300 bg-amber-50 p-3 text-amber-950">
+      <p class="font-bold">Зверни увагу</p>
+      <p class="mt-1"><%= guidance.fetch("warning") %></p>
+    </div>
+  <% end %>
+  <% if guidance.fetch("sources").any? %>
+    <ul class="mt-3 space-y-2">
+      <% guidance.fetch("sources").each do |source| %>
+        <li>
+          <%= link_to "#{source.fetch('title')} · #{source.fetch('publisher')} ↗", source.fetch("url"), class: "text-link break-words", target: "_blank", rel: "noopener noreferrer", data: { turbo: false } %>
+          <% if source.fetch("language") != "uk" %><span class="text-xs text-slate-500">(<%= { "en" => "англійською", "de" => "німецькою", "fr" => "французькою" }.fetch(source.fetch("language")) %>)</span><% end %>
+        </li>
+      <% end %>
+    </ul>
+  <% end %>
+  <% if guidance.fetch("coverage") == "context_only" %>
+    <p class="mt-3 text-xs text-slate-500">Джерело пояснює тему, але не підтверджує точне формулювання відповіді в тесті.</p>
+  <% end %>
+</div>

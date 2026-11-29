@@ -1,0 +1,1886 @@
+{
+  "sources": {
+    "safety_braking": {
+      "title": "Highway Code: гальмування, занесення, ABS, мокрі гальма (117–122)",
+      "url": "https://www.gov.uk/guidance/the-highway-code/general-rules-techniques-and-advice-for-all-drivers-and-riders-103-to-158",
+      "publisher": "Department for Transport (Велика Британія)",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_weather": {
+      "title": "Highway Code: дощ, сніг, лід, вітер і туман (226–237)",
+      "url": "https://www.gov.uk/guidance/the-highway-code/driving-in-adverse-weather-conditions-226-to-237",
+      "publisher": "Department for Transport (Велика Британія)",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_preparation": {
+      "title": "Highway Code: підготовка, втома, алкоголь, буксирування (89–102)",
+      "url": "https://www.gov.uk/guidance/the-highway-code/rules-for-drivers-and-motorcyclists-89-to-102",
+      "publisher": "Department for Transport (Велика Британія)",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_maintenance": {
+      "title": "Highway Code: обслуговування, шини, перегрів і пожежа",
+      "url": "https://www.gov.uk/guidance/the-highway-code/annex-6-vehicle-maintenance-safety-and-security",
+      "publisher": "Department for Transport (Велика Британія)",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_mirrors": {
+      "title": "Highway Code: дзеркала перед зміною швидкості та маневром (161)",
+      "url": "https://www.gov.uk/guidance/the-highway-code/using-the-road-159-to-203",
+      "publisher": "Department for Transport (Велика Британія)",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_vulnerable": {
+      "title": "Highway Code: приховані пішоходи, мотоцикли та великі автомобілі (204–225)",
+      "url": "https://www.gov.uk/guidance/the-highway-code/road-users-requiring-extra-care-204-to-225",
+      "publisher": "Department for Transport (Велика Британія)",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_dmvdriving": {
+      "title": "California Driver’s Handbook: огляд, дистанція, ніч, вода та вітер",
+      "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving/",
+      "publisher": "California Department of Motor Vehicles",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_dmvbelts": {
+      "title": "California Driver’s Handbook: ремені та положення відносно подушки",
+      "url": "https://www.dmv.ca.gov/portal/handbook/california-driver-handbook/safe-driving-cont1/",
+      "publisher": "California Department of Motor Vehicles",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_belts": {
+      "title": "Seat Belt Safety: правильне прилягання та захист",
+      "url": "https://www.nhtsa.gov/vehicle-safety/seat-belts",
+      "publisher": "National Highway Traffic Safety Administration",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_recline": {
+      "title": "Інструкція виробника: небезпека відкинутої спинки, с. 1-7",
+      "url": "https://static.nhtsa.gov/odi/inv/2020/INRD-PE20011-10405.pdf#page=11",
+      "publisher": "General Motors; архів NHTSA",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_tyres": {
+      "title": "What tyre pressure for my car?",
+      "url": "https://www.michelin.co.uk/auto/advice/tyre-pressure/what-tyre-pressure",
+      "publisher": "Michelin",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_esp": {
+      "title": "Electronic stability program: функції та фізичні межі",
+      "url": "https://www.bosch-mobility.com/en/solutions/braking-systems/electronic-stability-program/",
+      "publisher": "Bosch Mobility",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_fuel": {
+      "title": "Your Mileage May Vary: чинники витрати пального",
+      "url": "https://www.epa.gov/greenvehicles/your-mileage-may-vary",
+      "publisher": "United States Environmental Protection Agency",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_ac": {
+      "title": "Klimaanlage im Auto: порівняльний тест витрати пального",
+      "url": "https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/ausstattung/auto-klimaanlagen/",
+      "publisher": "ADAC",
+      "language": "de",
+      "checked_on": "2026-11-29"
+    },
+    "safety_towing": {
+      "title": "Towing: гальмування, обгін, спуск, навчання заднього ходу",
+      "url": "https://www.safedrivingforlife.info/advice/car-driving/develop-practical-driving-skills/towing-with-car/",
+      "publisher": "Driver and Vehicle Standards Agency / Safe Driving for Life",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_trailerreverse": {
+      "title": "Recreational Vehicles and Trailers Handbook: Trailer Backing, друк. с. 36",
+      "url": "https://www.dmv.ca.gov/portal/uploads/2020/06/dl648.pdf#page=41",
+      "publisher": "California Department of Motor Vehicles",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_offtracking": {
+      "title": "Engineering Basis: Off-Tracking",
+      "url": "https://dot.ca.gov/programs/traffic-operations/legal-truck-access/ta-process-background",
+      "publisher": "California Department of Transportation",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_load": {
+      "title": "Load securing: the basics — розміщення і сили",
+      "url": "https://www.gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/2-load-securing-the-basics",
+      "publisher": "Driver and Vehicle Standards Agency",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_loadgaps": {
+      "title": "How to load different vehicles: проміжки та стабільність",
+      "url": "https://www.gov.uk/guidance/securing-loads-on-hgvs-and-goods-vehicles/5-how-to-load-different-hgvs-light-goods-vehicles-small-vans-and-cars",
+      "publisher": "Driver and Vehicle Standards Agency",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_jack": {
+      "title": "Working under vehicles: упори коліс і надійні опори",
+      "url": "https://www.hse.gov.uk/MVR/mechanical-repair/under-vehicles.htm",
+      "publisher": "Health and Safety Executive",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_repair": {
+      "title": "Introduction to safe motor vehicle repair: кислота, упори, пожежі",
+      "url": "https://www.hse.gov.uk/mvr/introduction.htm",
+      "publisher": "Health and Safety Executive",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_antifreeze": {
+      "title": "Ethylene Glycol: Systemic Agent",
+      "url": "https://www.cdc.gov/niosh/ershdb/emergencyresponsecard_29750031.html",
+      "publisher": "CDC / NIOSH",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_tunnel": {
+      "title": "Safe Driving: Tunnels — затор і аварійна сигналізація",
+      "url": "https://traffic.wales/wales-motorway-trunk-road-tunnels",
+      "publisher": "Welsh Government / Traffic Wales",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_motosurface": {
+      "title": "California Motorcycle Handbook: небезпечні поверхні, друк. с. 31–33",
+      "url": "https://www.dmv.ca.gov/portal/file/motorcycle-driver-handbook-pdf/#page=36",
+      "publisher": "California Department of Motor Vehicles",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_mototurn": {
+      "title": "California Motorcycle Handbook: поворот і контркермування, друк. с. 15–16",
+      "url": "https://www.dmv.ca.gov/portal/file/motorcycle-driver-handbook-pdf/#page=20",
+      "publisher": "California Department of Motor Vehicles",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_motogear": {
+      "title": "California Motorcycle Handbook: захисний одяг, друк. с. 10–11",
+      "url": "https://www.dmv.ca.gov/portal/file/motorcycle-driver-handbook-pdf/#page=15",
+      "publisher": "California Department of Motor Vehicles",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_sidecar": {
+      "title": "Motorcycle Manual: Unique Operating Characteristics of a Motorcycle with a Sidecar",
+      "url": "https://www.oregon.gov/odot/dmv/pages/online_motorcycle_moped_manual/section_9.aspx",
+      "publisher": "Oregon Department of Transportation / DMV",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_following": {
+      "title": "Road Code: Following distance — двосекундне правило",
+      "url": "https://www.nzta.govt.nz/driving-skills/learn-to-drive/roadcode/general-road-code/about-driving/key-driving-skills/following-distance",
+      "publisher": "NZ Transport Agency Waka Kotahi",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_stability": {
+      "title": "Heavy vehicle stability guide: кінетична енергія, поворот, центр ваги",
+      "url": "https://www.nzta.govt.nz/assets/resources/heavy-vehicle-stability-guide/docs/heavy-vehicle-stability-guide.pdf",
+      "publisher": "NZ Transport Agency Waka Kotahi",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    },
+    "safety_vision": {
+      "title": "Driver Training Instructor Manual: Peripheral Vision, друк. с. 82",
+      "url": "https://post.ca.gov/portals/0/post_docs/publications/driver_training.pdf",
+      "publisher": "California Commission on Peace Officer Standards and Training",
+      "language": "en",
+      "checked_on": "2026-11-29"
+    }
+  },
+  "entries": [
+    {
+      "id": "35-1",
+      "explanation": "Під час тривалого очікування нейтральна передача дає змогу не утримувати педаль зчеплення. Проте точний момент увімкнення першої передачі залежить від ситуації; жовтий сигнал сам собою не дозволяє починати рух.",
+      "source_keys": [
+        "safety_preparation"
+      ],
+      "warning": "Джерело не встановлює запропонованої послідовності нейтраль → перша саме на жовтий сигнал.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-2",
+      "explanation": "Двосекундний інтервал дає запас часу на реакцію за добрих умов. У дощ, на слизькій дорозі або з причепом інтервал потрібно збільшувати.",
+      "source_keys": [
+        "safety_following"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-3",
+      "explanation": "Блокування коліс погіршує керованість, тому під час гальмування слід уникати юзу. Техніка залежить від наявності ABS: із справною ABS під час екстреного гальмування педаль утримують натиснутою.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": "Переривчасте натискання не є універсальною технікою скорочення шляху; не застосовувати цю пораду до ABS.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-5",
+      "explanation": "Час реакції — проміжок між поміченою небезпекою та початком дії водія. Увесь час до зупинки включає також подальше гальмування.",
+      "source_keys": [
+        "safety_following"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-7",
+      "explanation": "У глибокому снігу важливо уникати пробуксовування та різких змін тяги. Низька передача й плавний газ допомагають рушати, але універсальну пораду їхати без зупинок джерело не встановлює.",
+      "source_keys": [
+        "safety_dmvdriving"
+      ],
+      "warning": "Рекомендація для глибокого снігу відрізняється від поради вибирати вищу передачу на льоду; враховуйте інструкцію автомобіля.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-8",
+      "explanation": "ABS запобігає блокуванню коліс під час гальмування, але не усуває всі причини втрати стійкості. Навіть ESP працює лише в межах доступного зчеплення шин із дорогою.",
+      "source_keys": [
+        "safety_esp",
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-9",
+      "explanation": "На короткій слизькій ділянці різка зміна гальмування, тяги чи напряму може зірвати зчеплення. Потрібні спокійні дії та плавне керування.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": "Джерело підтверджує уникнення різких дій, але не безумовне збереження 50 км/год у будь-якій ситуації.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-10",
+      "explanation": "Дальнє світло відбивається від крапель і сніжинок та може погіршувати огляд. Ближнє світло доречніше за поганої видимості; використання протитуманних фар залежить від умов.",
+      "source_keys": [
+        "safety_dmvdriving"
+      ],
+      "warning": "Джерело пояснює перевагу ближнього світла, але не доводить обов’язковість саме поєднання з протитуманними фарами.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-11",
+      "explanation": "Перед зниженням швидкості перевіряють дзеркала, щоб оцінити ризик удару ззаду. Під час невідкладної небезпеки цей огляд не повинен затримувати гальмування.",
+      "source_keys": [
+        "safety_mirrors"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-12",
+      "explanation": "Ліву ногу між перемиканнями прибирають із педалі зчеплення, щоб не натискати її ненавмисно. Точне положення ступні має відповідати органам керування конкретного автомобіля.",
+      "source_keys": [],
+      "warning": "Не знайдено перевіреного первинного джерела, яке прямо встановлює зазначене положення лівої ступні.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "35-13",
+      "explanation": "Спочатку налаштовують посадку, від якої залежать досяжність керма та огляд у дзеркалах. Після регулювань перевіряють дзеркала й правильно пристібаються.",
+      "source_keys": [
+        "safety_preparation",
+        "safety_maintenance"
+      ],
+      "warning": "Джерела підтверджують необхідність регулювання, але не єдиний обов’язковий порядок усіх чотирьох дій.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-14",
+      "explanation": "Граничну масу причепа визначає виробник автомобіля. Її потрібно перевіряти в документації конкретної моделі разом із допустимим навантаженням на зчіпний пристрій.",
+      "source_keys": [
+        "safety_towing"
+      ],
+      "warning": "Британське джерело посилається на інструкцію виробника, а не доводить наявність цих даних в українському техпаспорті.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-15",
+      "explanation": "Аварійна сигналізація завчасно попереджає водіїв позаду про кінець затору в тунелі. Одночасно потрібно плавно знизити швидкість і зберігати дистанцію.",
+      "source_keys": [
+        "safety_tunnel"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-18",
+      "explanation": "За 50 км/год автомобіль за дві секунди долає приблизно 28 м. Отже, часовий орієнтир точніший за округлені 25 м; за гірших умов потрібна більша дистанція.",
+      "source_keys": [
+        "safety_following"
+      ],
+      "warning": "25 м при 50 км/год — лише 1,8 с; це не точний еквівалент двох секунд.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-19",
+      "explanation": "Після тривалого швидкого руху водій може звикнути до темпу й недооцінити фактичну швидкість. Оцінку варто перевіряти за спідометром.",
+      "source_keys": [],
+      "warning": "Не знайдено перевіреного первинного джерела саме про адаптацію сприйняття швидкості на рівнинній дорозі.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "35-20",
+      "explanation": "Реакція автомобіля на тягу під час занесення залежить від приводу, шин та електронних систем. Загальної поради прискорюватися для виходу із занесення недостатньо для безпечної практики.",
+      "source_keys": [
+        "safety_braking",
+        "safety_esp"
+      ],
+      "warning": "Джерела не підтверджують натискання газу як універсальне виправлення занесення передньопривідного авто; потрібна фахова перевірка ключа.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-21",
+      "explanation": "Після води мокрі гальма можуть працювати слабше. У безпечному місці на малій швидкості їх перевіряють і просушують легким пригальмовуванням.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-22",
+      "explanation": "Нижча передача дає сильніше гальмування двигуном і зменшує навантаження на робочі гальма. Передачу добирають до крутизни спуску, швидкості й рекомендацій виробника.",
+      "source_keys": [
+        "safety_towing"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-23",
+      "explanation": "При акваплануванні плавно відпускають акселератор і дають швидкості зменшитися. Різке гальмування та різкі рухи кермом підвищують ризик втрати контролю.",
+      "source_keys": [
+        "safety_weather",
+        "safety_dmvdriving"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-24",
+      "explanation": "На спуску з вимкненим зчепленням зникає гальмування двигуном. Тривале навантаження на колісні гальма перегріває їх і може спричинити втрату ефективності.",
+      "source_keys": [
+        "safety_towing"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-25",
+      "explanation": "Туман приховує деталі та ускладнює оцінку відстані й швидкості інших автомобілів. Потрібно знизити швидкість і залишати запас для зупинки в межах видимості.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": "Джерело не доводить, що відстань завжди здається більшою, а швидкість завжди меншою; слово «завжди» потребує перегляду.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-26",
+      "explanation": "Зупинний шлях охоплює рух за час реакції та подальший гальмовий шлях. Відлік починається з виявлення небезпеки, а завершується повною зупинкою.",
+      "source_keys": [
+        "safety_following"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-28",
+      "explanation": "Стійкість проти перекидання залежить передусім від висоти центра ваги та розміщення навантаження. Високо розміщений вантаж може погіршити її.",
+      "source_keys": [
+        "safety_stability",
+        "safety_load"
+      ],
+      "warning": "Джерела не доводять, що будь-який легковий автомобіль без пасажирів стійкіший за всі можливі варіанти завантаження.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-29",
+      "explanation": "Основне уповільнення виконують до повороту. У самому повороті керують плавно, без різкого газу чи гальмування, щоб не вичерпати запас зчеплення.",
+      "source_keys": [
+        "safety_weather",
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-30",
+      "explanation": "Стоянкове гальмо допомагає утримувати автомобіль від відкочування. Його відпускають узгоджено з появою достатньої тяги для руху вперед.",
+      "source_keys": [],
+      "warning": "Перевірене джерело з точною послідовністю рушання на підйомі не знайдено; системи hill-hold мають інший порядок роботи.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "35-31",
+      "explanation": "Після виїзду з укриття сила бокового вітру може зрости раптово. Особливо уважно проходять відкриті місця, розриви в огорожах і ділянки біля мостів.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-33",
+      "explanation": "На високій швидкості увага сильніше зосереджується попереду, а периферійні небезпеки легше пропустити. Тому зростає потреба завчасно оглядати ситуацію.",
+      "source_keys": [
+        "safety_vision"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-34",
+      "explanation": "Плавний розгін, завчасне уповільнення й уникнення зайвих зупинок зменшують витрату пального. Різкі прискорення та гальмування витрачають більше енергії.",
+      "source_keys": [
+        "safety_fuel"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-35",
+      "explanation": "Причіп збільшує масу, яку потрібно сповільнити. Якщо власних гальм у нього немає, гальмам автомобіля доводиться зупиняти весь склад, тому потрібні більший запас дистанції та раніше гальмування.",
+      "source_keys": [
+        "safety_towing",
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-37",
+      "explanation": "Якщо занесення спричинило блокування коліс без ABS, спочатку усувають причину — відпускають гальмо. Для автомобіля з ABS порядок екстреного гальмування інший: педаль утримують натиснутою згідно з інструкцією.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": "Відповідь не слід переносити на штатну роботу ABS.",
+      "coverage": "supported"
+    },
+    {
+      "id": "35-38",
+      "explanation": "У темряві гірше видно орієнтири, тому оцінка швидкості зустрічного автомобіля ненадійна. Маневр потрібно планувати із запасом, а не лише за суб’єктивним враженням.",
+      "source_keys": [
+        "safety_dmvdriving"
+      ],
+      "warning": "Джерело не підтверджує єдиного напряму помилки — що швидкість неодмінно здається нижчою.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-40",
+      "explanation": "На льоду запас зчеплення малий. Різке гальмування, прискорення чи поворот керма можуть спричинити ковзання, тому дії мають бути плавними.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-41",
+      "explanation": "Перед поїздкою очищають усі вікна, дзеркала, світлові прилади та сніг, який може впасти з кузова. Сніг із даху здатний перекрити огляд або потрапити на інші автомобілі.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-42",
+      "explanation": "Для необхідної зимової поїздки беруть лопату, засоби очищення скла й теплі речі та перевіряють запас пального. Це допомагає пережити вимушену зупинку або застрягання.",
+      "source_keys": [
+        "safety_weather",
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-43",
+      "explanation": "Уночі важче помітити пішоходів, велосипедистів та інші перешкоди. Менша кількість автомобілів не компенсує погіршення видимості та ризик втоми.",
+      "source_keys": [
+        "safety_dmvdriving",
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-44",
+      "explanation": "Алкоголь погіршує керування навіть у невеликих дозах. Числовий поріг для українського огляду слід пояснювати за чинною Інструкцією МВС/МОЗ, а не за іноземними правилами.",
+      "source_keys": [],
+      "warning": "Потрібна окрема перевірка української Інструкції №1452/735: поріг встановлення сп’яніння не слід називати безпечною дозволеною дозою.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "35-45",
+      "explanation": "Перед поїздкою очищають усі вікна, дзеркала, світлові прилади та сніг, який може впасти з кузова. Сніг із даху здатний перекрити огляд або потрапити на інші автомобілі.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-46",
+      "explanation": "Уночі важче помітити пішоходів, велосипедистів та інші перешкоди. Менша кількість автомобілів не компенсує погіршення видимості та ризик втоми.",
+      "source_keys": [
+        "safety_dmvdriving",
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-47",
+      "explanation": "Туман приховує деталі та ускладнює оцінку відстані й швидкості інших автомобілів. Потрібно знизити швидкість і залишати запас для зупинки в межах видимості.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": "Джерело не доводить, що відстань завжди здається більшою, а швидкість завжди меншою; слово «завжди» потребує перегляду.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-49",
+      "explanation": "Перед поїздкою очищають усі вікна, дзеркала, світлові прилади та сніг, який може впасти з кузова. Сніг із даху здатний перекрити огляд або потрапити на інші автомобілі.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-50",
+      "explanation": "На льоду запас зчеплення малий. Різке гальмування, прискорення чи поворот керма можуть спричинити ковзання, тому дії мають бути плавними.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-53",
+      "explanation": "Перед поїздкою очищають усі вікна, дзеркала, світлові прилади та сніг, який може впасти з кузова. Сніг із даху здатний перекрити огляд або потрапити на інші автомобілі.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-55",
+      "explanation": "За незмінного зчеплення та ефективності гальм гальмовий шлях приблизно пропорційний квадрату швидкості. Тому подвоєння швидкості дає близько чотирикратного збільшення саме гальмового шляху.",
+      "source_keys": [
+        "safety_stability"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-57",
+      "explanation": "Алкоголь погіршує керування навіть у невеликих дозах. Числовий поріг для українського огляду слід пояснювати за чинною Інструкцією МВС/МОЗ, а не за іноземними правилами.",
+      "source_keys": [],
+      "warning": "Потрібна окрема перевірка української Інструкції №1452/735: поріг встановлення сп’яніння не слід називати безпечною дозволеною дозою.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "35-60",
+      "explanation": "Білі вогні ззаду — ознака ввімкненого заднього ходу, тому до такого автомобіля не слід наближатися. Саме світло показує намір або режим трансмісії, а не доводить фактичний рух.",
+      "source_keys": [],
+      "warning": "Не знайдено прочитаного первинного джерела про колір вогнів; формулювання «рухається» надто категоричне для нерухомого фото.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "35-69",
+      "explanation": "Новачкові корисно заздалегідь вивчити маршрут удень, щоб уночі менше відволікатися на навігацію. Нічна поїздка вимагає додаткового запасу часу й обережності.",
+      "source_keys": [
+        "safety_preparation",
+        "safety_dmvdriving"
+      ],
+      "warning": "Джерела підтверджують планування маршруту та складність нічного руху, але не встановлюють саме цей навчальний метод.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-70",
+      "explanation": "Тривалу подорож планують із перервами та достатнім сном перед виїздом. Якщо з’явилася сонливість, потрібно зупинитися в безпечному місці й відпочити; вода не замінює сон.",
+      "source_keys": [
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-71",
+      "explanation": "Ремінь утримує тіло під час зіткнення та зменшує ризик удару об салон або викидання з автомобіля. Його ефективність залежить від правильної посадки й прилягання.",
+      "source_keys": [
+        "safety_belts",
+        "safety_dmvbelts"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-73",
+      "explanation": "Не дивіться прямо у зустрічні фари: орієнтуйте погляд на правий край своєї смуги, контролюючи автомобіль периферійним зором. Якщо огляд втрачено, знижуйте швидкість до безпечної зупинки.",
+      "source_keys": [
+        "safety_dmvdriving",
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-74",
+      "explanation": "Правильно налаштований підголівник обмежує різкий рух голови відносно тулуба. Це зменшує ризик травм шиї під час зіткнення.",
+      "source_keys": [
+        "safety_preparation",
+        "safety_recline"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-75",
+      "explanation": "Білі вогні ззаду — ознака ввімкненого заднього ходу, тому до такого автомобіля не слід наближатися. Саме світло показує намір або режим трансмісії, а не доводить фактичний рух.",
+      "source_keys": [],
+      "warning": "Не знайдено прочитаного первинного джерела про колір вогнів; формулювання «рухається» надто категоричне для нерухомого фото.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "35-76",
+      "explanation": "Недостатній тиск погіршує роботу шини та може подовжити гальмовий шлях. Тиск перевіряють за рекомендаціями виробника для фактичного навантаження.",
+      "source_keys": [
+        "safety_tyres"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-77",
+      "explanation": "Спущені шини сильніше деформуються та мають більший опір коченню. Через це витрата пального зростає, а не зменшується.",
+      "source_keys": [
+        "safety_tyres"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-78",
+      "explanation": "У великого автомобіля є ділянки навколо кузова, які водій не бачить у дзеркалах. Мотоциклісту особливо важливо не затримуватися в цих сліпих зонах.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-82",
+      "explanation": "Ремінь утримує тіло під час зіткнення та зменшує ризик удару об салон або викидання з автомобіля. Його ефективність залежить від правильної посадки й прилягання.",
+      "source_keys": [
+        "safety_belts",
+        "safety_dmvbelts"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-85",
+      "explanation": "Не дивіться прямо у зустрічні фари: орієнтуйте погляд на правий край своєї смуги, контролюючи автомобіль периферійним зором. Якщо огляд втрачено, знижуйте швидкість до безпечної зупинки.",
+      "source_keys": [
+        "safety_dmvdriving",
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-87",
+      "explanation": "Компресор кондиціонера потребує енергії, тому його робота збільшує витрату пального в автомобілі з ДВЗ. Величина приросту залежить від температури, режиму руху та системи.",
+      "source_keys": [
+        "safety_ac"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-88",
+      "explanation": "Компресор кондиціонера потребує енергії, тому його робота збільшує витрату пального в автомобілі з ДВЗ. Величина приросту залежить від температури, режиму руху та системи.",
+      "source_keys": [
+        "safety_ac"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-93",
+      "explanation": "На зображенні водій надмірно нахилився вперед і наблизився до керма. Посадка має давати повний контроль органів керування та достатню відстань до подушки безпеки.",
+      "source_keys": [
+        "safety_preparation",
+        "safety_dmvbelts"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-94",
+      "explanation": "На зображенні водій надмірно нахилився вперед і наблизився до керма. Посадка має давати повний контроль органів керування та достатню відстань до подушки безпеки.",
+      "source_keys": [
+        "safety_preparation",
+        "safety_dmvbelts"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-95",
+      "explanation": "Потік бризок від вантажівки може раптово закрити лобове скло навіть за слабкого дощу. Склоочисник налаштовують так, щоб зберігався чіткий огляд.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": "Джерело підтверджує небезпеку бризок, але не встановлює обов’язкове збільшення швидкості склоочисника в кожному обгоні.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-99",
+      "explanation": "Мокре покриття зменшує зчеплення шин із дорогою, тому шлях зупинки збільшується. На початку дощу особливо небезпечні пил і забруднення на покритті.",
+      "source_keys": [
+        "safety_weather",
+        "safety_dmvdriving"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-104",
+      "explanation": "Поясна частина ременя має щільно лежати низько на кістках таза, а не на животі. На зображенні її положення не забезпечує належного розподілу навантаження.",
+      "source_keys": [
+        "safety_dmvbelts"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-106",
+      "explanation": "У лежачому положенні ремінь не прилягає до призначених ділянок тіла й може зміститися на живіт або шию. Для захисту спинку встановлюють вертикальніше й сидять із правильно пристебнутим ременем.",
+      "source_keys": [
+        "safety_recline"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-107",
+      "explanation": "Після зміни водія сидіння й дзеркала налаштовують під його зріст і посадку. Це потрібно для впевненого керування та повного доступного огляду.",
+      "source_keys": [
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-109",
+      "explanation": "На зображенні плечова лямка проходить під рукою. Таке використання ременя не утримує верхню частину тіла належним чином і підвищує ризик травми.",
+      "source_keys": [
+        "safety_dmvbelts",
+        "safety_belts"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-112",
+      "explanation": "З більшої швидкості довше гальмують, а мокре або слизьке покриття зменшує зчеплення. Тому і швидкість, і погодні умови впливають на гальмовий шлях.",
+      "source_keys": [
+        "safety_weather",
+        "safety_stability"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-113",
+      "explanation": "Витрата пального залежить від швидкості та маси, яку автомобіль переміщує. Зайвий вантаж і швидкий рух зазвичай підвищують енергетичні витрати.",
+      "source_keys": [
+        "safety_fuel"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-124",
+      "explanation": "Алкоголь сповільнює реакцію, погіршує координацію та оцінку ризику. Навіть мала доза може знизити здатність безпечно керувати.",
+      "source_keys": [
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-125",
+      "explanation": "Алкоголь погіршує реакцію та оцінку швидкості й небезпеки, тому підвищує ризик серйозної аварії. Числове порівняння тяжкості наслідків потребує окремої статистики.",
+      "source_keys": [
+        "safety_preparation"
+      ],
+      "warning": "Джерело підтверджує погіршення навичок, але не статистичне твердження «як правило більш важкі наслідки».",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-141",
+      "explanation": "Безпечний водій передбачає наслідки своїх дій для пасажирів та інших учасників руху. Особливої уваги потребують ті, хто менш захищений у зіткненні.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-143",
+      "explanation": "Тривалу подорож планують із перервами та достатнім сном перед виїздом. Якщо з’явилася сонливість, потрібно зупинитися в безпечному місці й відпочити; вода не замінює сон.",
+      "source_keys": [
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-145",
+      "explanation": "Після тривалого швидкого руху водій може звикнути до темпу й недооцінити фактичну швидкість. Оцінку варто перевіряти за спідометром.",
+      "source_keys": [],
+      "warning": "Не знайдено перевіреного первинного джерела саме про адаптацію сприйняття швидкості на рівнинній дорозі.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "35-146",
+      "explanation": "Плавний розгін, завчасне уповільнення й уникнення зайвих зупинок зменшують витрату пального. Різкі прискорення та гальмування витрачають більше енергії.",
+      "source_keys": [
+        "safety_fuel"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-147",
+      "explanation": "У темряві гірше видно орієнтири, тому оцінка швидкості зустрічного автомобіля ненадійна. Маневр потрібно планувати із запасом, а не лише за суб’єктивним враженням.",
+      "source_keys": [
+        "safety_dmvdriving"
+      ],
+      "warning": "Джерело не підтверджує єдиного напряму помилки — що швидкість неодмінно здається нижчою.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "35-148",
+      "explanation": "Не дивіться прямо у зустрічні фари: орієнтуйте погляд на правий край своєї смуги, контролюючи автомобіль периферійним зором. Якщо огляд втрачено, знижуйте швидкість до безпечної зупинки.",
+      "source_keys": [
+        "safety_dmvdriving",
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-149",
+      "explanation": "Мокре покриття зменшує зчеплення шин із дорогою, тому шлях зупинки збільшується. На початку дощу особливо небезпечні пил і забруднення на покритті.",
+      "source_keys": [
+        "safety_weather",
+        "safety_dmvdriving"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-156",
+      "explanation": "У зоні В автобус закриває огляд ділянки біля зупинки: звідти можуть раптово вийти пішоходи. Потрібно заздалегідь знизити швидкість і бути готовим зупинитися.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-157",
+      "explanation": "У зоні С людина біля припаркованого автомобіля може опинитися на траєкторії руху. Її дії потребують підвищеної уваги та запасу простору.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "35-159",
+      "explanation": "Новачкові складніше завчасно розпізнавати небезпеки й обирати відповідну дію. Менша швидкість залишає більше часу на огляд та рішення.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": "Джерело не підтверджує, що фізіологічний час реакції кожного новачка обов’язково довший.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "38-4",
+      "explanation": "Стоп-сигнали попереджають про уповільнення автомобіля попереду. На них слід реагувати збільшенням запасу дистанції, не покладаючись на умовний неофіційний зміст сигналу.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": "Джерело не підтверджує усталеного значення «прохання збільшити дистанцію» для короткого натискання гальма.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "38-7",
+      "explanation": "Під час перестроювання небезпеку створюють сліпі зони та раптові зміни швидкості сусідніх автомобілів. Перед маневром перевіряють огляд, дистанцію та вільний простір.",
+      "source_keys": [
+        "safety_dmvdriving",
+        "safety_mirrors"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "38-8",
+      "explanation": "Незвичний сигнал вантажівки може вказувати на небезпеку, яку ви ще не бачите. Відкладіть обгін, доки самостійно не переконаєтеся в його безпеці.",
+      "source_keys": [
+        "safety_braking",
+        "safety_mirrors"
+      ],
+      "warning": "Одноразове ввімкнення лівого повороту не має гарантованого неофіційного значення; воно може означати й намір повороту.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "38-10",
+      "explanation": "Не дивіться прямо у зустрічні фари: орієнтуйте погляд на правий край своєї смуги, контролюючи автомобіль периферійним зором. Якщо огляд втрачено, знижуйте швидкість до безпечної зупинки.",
+      "source_keys": [
+        "safety_dmvdriving",
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "38-11",
+      "explanation": "Не дивіться прямо у зустрічні фари: орієнтуйте погляд на правий край своєї смуги, контролюючи автомобіль периферійним зором. Якщо огляд втрачено, знижуйте швидкість до безпечної зупинки.",
+      "source_keys": [
+        "safety_dmvdriving",
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "38-12",
+      "explanation": "На високій швидкості увага сильніше зосереджується попереду, а периферійні небезпеки легше пропустити. Тому зростає потреба завчасно оглядати ситуацію.",
+      "source_keys": [
+        "safety_vision"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "38-13",
+      "explanation": "Мокре покриття зменшує зчеплення шин із дорогою, тому шлях зупинки збільшується. На початку дощу особливо небезпечні пил і забруднення на покритті.",
+      "source_keys": [
+        "safety_weather",
+        "safety_dmvdriving"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "43-4",
+      "explanation": "Порив вітру може відхилити мотоцикл від курсу. Потрібні впевнене утримання керма, запас простору та контрольована корекція траєкторії.",
+      "source_keys": [
+        "safety_weather"
+      ],
+      "warning": "Джерело підтверджує небезпеку поривів, але не точну комбінацію нахилу проти вітру й перенесення ваги на підніжки.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "43-5",
+      "explanation": "На мокрому чи гравійному покритті гальмують обома гальмами плавно, поступово нарощуючи зусилля. Різке натискання може заблокувати колесо та спричинити падіння.",
+      "source_keys": [
+        "safety_motosurface"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "43-6",
+      "explanation": "На мокрому чи гравійному покритті гальмують обома гальмами плавно, поступово нарощуючи зусилля. Різке натискання може заблокувати колесо та спричинити падіння.",
+      "source_keys": [
+        "safety_motosurface"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "43-7",
+      "explanation": "На гравії знижують швидкість і заздалегідь шукають безпечну траєкторію, не зосереджуючись лише на колесі. Це дає більше часу об’їхати небезпечні ділянки.",
+      "source_keys": [
+        "safety_motosurface",
+        "safety_dmvdriving"
+      ],
+      "warning": "Джерела підтверджують завчасний огляд і зниження швидкості, але не точне порівняння «дивитися далі, ніж зазвичай».",
+      "coverage": "context_only"
+    },
+    {
+      "id": "43-8",
+      "explanation": "На мокрому чи гравійному покритті гальмують обома гальмами плавно, поступово нарощуючи зусилля. Різке натискання може заблокувати колесо та спричинити падіння.",
+      "source_keys": [
+        "safety_motosurface"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "43-9",
+      "explanation": "Пісок і гравій у повороті різко зменшують запас зчеплення. Слід уникати раптового гальмування та зміни напряму; швидкість краще знижувати до входу в поворот.",
+      "source_keys": [
+        "safety_motosurface"
+      ],
+      "warning": "Абсолютне «не застосовувати гальма» джерелом не встановлено: воно рекомендує плавне використання гальм з урахуванням зчеплення.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "43-10",
+      "explanation": "На швидкості натискання лівої ручки керма вперед створює нахил мотоцикла вліво — це контркермування. Нахил допомагає швидко змінити траєкторію для об’їзду перешкоди.",
+      "source_keys": [
+        "safety_mototurn"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "43-11",
+      "explanation": "Після наїзду на сміття безпечно зупиніться й перевірте шини та ободи. Також переконайтеся, що сторонні предмети не застрягли в приводі чи біля коліс.",
+      "source_keys": [
+        "safety_motosurface"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "43-12",
+      "explanation": "Рейки перетинають стійко, без різких маневрів і з безпечною швидкістю. Не слід виїжджати з власної смуги тільки заради прямого кута.",
+      "source_keys": [
+        "safety_motosurface"
+      ],
+      "warning": "DMV прямо застерігає: універсальна вимога 90° може бути небезпечнішою; для паралельних рейок радить кут щонайменше 45°. Потрібна перевірка формулювання.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "43-13",
+      "explanation": "Металеве покриття, особливо мокре, має низьке зчеплення. Швидкість зменшують заздалегідь, а ділянку проходять плавно, без різкого газу та гальмування.",
+      "source_keys": [
+        "safety_motosurface"
+      ],
+      "warning": "Джерело не підтверджує, що всяке металеве покриття обов’язково слизьке навіть у суху погоду.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "43-14",
+      "explanation": "На фрезерованому або нерівному покритті можливі невеликі поперечні коливання мотоцикла. Знизьте швидкість завчасно, керуйте спокійно та не намагайтеся виправляти кожне коливання різким рухом.",
+      "source_keys": [
+        "safety_motosurface"
+      ],
+      "warning": "Джерело описує канавки й решітки, але не доводить усі деталі ключа саме для знятого асфальту.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "43-15",
+      "explanation": "Мокра фарба розмітки може бути слизькішою за асфальт. На ній уникають різкого нахилу та гальмування, а траєкторію обирають із запасом зчеплення.",
+      "source_keys": [
+        "safety_motosurface"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "43-21",
+      "explanation": "Міцне взуття, рукавички й захисний одяг допомагають зменшити травми від падіння, тертя та уламків. Екіпірування має не заважати керуванню.",
+      "source_keys": [
+        "safety_motogear"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "43-25",
+      "explanation": "У великого автомобіля є ділянки навколо кузова, які водій не бачить у дзеркалах. Мотоциклісту особливо важливо не затримуватися в цих сліпих зонах.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "43-26",
+      "explanation": "У великого автомобіля є ділянки навколо кузова, які водій не бачить у дзеркалах. Мотоциклісту особливо важливо не затримуватися в цих сліпих зонах.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "43-34",
+      "explanation": "Коляска справа без власного гальма може спричиняти відхилення вліво під час гальмування. Ризик підняття її колеса характерний для правого, а не лівого повороту.",
+      "source_keys": [
+        "safety_sidecar"
+      ],
+      "warning": "Ключ «відповіді 1 і 2» суперечить офіційному Oregon DMV: перше твердження про лівий поворот помилкове. Оцінювання не змінено.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "47-2",
+      "explanation": "Якщо позаду їдуть надто близько, збільште запас простору перед собою. Так можна буде сповільнюватися плавніше й зменшити ризик удару ззаду.",
+      "source_keys": [
+        "safety_dmvdriving"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "47-3",
+      "explanation": "Дим із моторного відсіку може означати пожежу: зупиніться, вимкніть двигун і відведіть людей у безпечне місце. Відкривання капота може посилити полум’я через приплив повітря.",
+      "source_keys": [
+        "safety_maintenance"
+      ],
+      "warning": "Перелік «усе перераховане» не можна трактувати як рекомендацію водієві відкривати капот при пожежі; офіційний посібник радить цього не робити.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "47-4",
+      "explanation": "Передбачувана швидкість без різких перепадів зменшує кількість небезпечних зближень у потоці. Водночас її завжди обмежують видимість, стан дороги й дозволена швидкість.",
+      "source_keys": [
+        "safety_dmvdriving"
+      ],
+      "warning": "Джерело не підтверджує універсальне правило, що швидкість потоку завжди найбезпечніша.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "47-6",
+      "explanation": "Реакцію погіршують втома, алкоголь, відволікання та складність ситуації. Освіта сама по собі не є безпосереднім фізіологічним показником швидкості реагування.",
+      "source_keys": [
+        "safety_preparation"
+      ],
+      "warning": "Джерело перелічує чинники погіршення реакції, але не доводить відсутність будь-якого впливу освіти.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "51-2",
+      "explanation": "Незакріплений вантаж за інерцією прагне зберегти попередній напрямок, тому відносно кузова зміщується назовні повороту. Самої ваги вантажу недостатньо, щоб утримати його на місці.",
+      "source_keys": [
+        "safety_load"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "51-3",
+      "explanation": "Для важких вантажів і піднімання на висоту застосовують відповідні засоби механізації та безпечний план робіт. Точний поріг маси й висоти має визначатися чинними галузевими вимогами.",
+      "source_keys": [],
+      "warning": "Не перевірено українське первинне джерело для чисел понад 2 м і понад 50 кг.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "51-4",
+      "explanation": "Важкі місця розташовують унизу, а легші — зверху. Це знижує центр ваги та допомагає зберегти стійкість вантажу й автомобіля.",
+      "source_keys": [
+        "safety_load"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "51-10",
+      "explanation": "На дуже малій швидкості робота ABS залежить від її конструкції та калібрування. Потрібно керуватися інструкцією саме цього автомобіля.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": "Універсальний поріг «до 10 км/год» перевіреним джерелом не підтверджений; можливі інші пороги.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "51-13",
+      "explanation": "Високий кузов може закривати світлофор та інші важливі орієнтири тим, хто їде позаду. Водій великого транспорту має враховувати цю обмеженість огляду й діяти передбачувано.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": "Джерело підтверджує перекриття огляду великим транспортом загалом, але не містить саме прикладу зі світлофором.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "51-14",
+      "explanation": "Під час гальмування незакріплений вантаж за інерцією продовжує рух уперед відносно кузова. Тому кріплення та передній упор мають протидіяти цьому зміщенню.",
+      "source_keys": [
+        "safety_load"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "51-15",
+      "explanation": "Високий кузов може закривати світлофор та інші важливі орієнтири тим, хто їде позаду. Водій великого транспорту має враховувати цю обмеженість огляду й діяти передбачувано.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": "Джерело підтверджує перекриття огляду великим транспортом загалом, але не містить саме прикладу зі світлофором.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "51-16",
+      "explanation": "Перед підніманням автомобіля запобігають його відкочуванню: фіксують колеса, що залишаються на землі. Домкрат використовують на твердій рівній основі та не покладаються лише на нього під час роботи під автомобілем.",
+      "source_keys": [
+        "safety_jack"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "51-19",
+      "explanation": "Проміжки дають вантажу місце для розгону й удару під час руху. Їх заповнюють відповідними матеріалами або обмежують зміщення упорами й надійними кріпленнями.",
+      "source_keys": [
+        "safety_loadgaps"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "51-22",
+      "explanation": "ABS регулює тиск під час гальмування й не потребує спеціальної паузи лише через факт свого спрацювання. Перед продовженням руху все одно оцінюють небезпеку та стан автомобіля.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": "Джерело не встановлює спеціального правила «можна відразу рушати» для всіх вантажних пневматичних систем; можливі вимоги щодо тиску повітря.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "51-23",
+      "explanation": "Вода на гальмівних поверхнях тимчасово знижує тертя та ефективність гальм. Після глибокої води перевірте гальма в безпечному місці й за потреби просушіть легким пригальмовуванням.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "51-35",
+      "explanation": "Гаряча охолоджувальна рідина перебуває під тиском і може спричинити тяжкі опіки. Безпечний загальний порядок — дочекатися охолодження двигуна та виконувати інструкцію виробника.",
+      "source_keys": [
+        "safety_maintenance"
+      ],
+      "warning": "Ключ радить трохи відкривати кришку гарячого радіатора; це суперечить загальній офіційній пораді спочатку дочекатися охолодження. Потрібна перевірка питання.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "51-36",
+      "explanation": "Багато автомобільних антифризів містять етиленгліколь, який після ковтання утворює токсичні сполуки та може тяжко пошкодити органи. Не допускайте його потрапляння до рота та зберігайте в належній тарі.",
+      "source_keys": [
+        "safety_antifreeze"
+      ],
+      "warning": "Токсичність залежить від складу; джерело стосується саме етиленгліколю, а не кожного можливого теплоносія.",
+      "coverage": "supported"
+    },
+    {
+      "id": "51-37",
+      "explanation": "Електроліт свинцево-кислотної батареї містить кислоту, небезпечну для очей і шкіри. Під час обслуговування потрібний захист; також існують ризики короткого замикання й вибуху газів.",
+      "source_keys": [
+        "safety_repair"
+      ],
+      "warning": "Джерело підтверджує небезпеку кислоти, але не ранжує її як найбільшу серед усіх небезпек батареї.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "55-4",
+      "explanation": "Ближнє світло підвищує помітність автобуса, який перевозить організовану групу дітей. Точні умови ввімкнення та розпізнавального знака визначають українські ПДР.",
+      "source_keys": [],
+      "warning": "Питання має прямий правовий аспект: потрібна перевірка відповідного пункту ПДР України, а не іноземна рекомендація.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "55-9",
+      "explanation": "Перед підніманням автомобіля запобігають його відкочуванню: фіксують колеса, що залишаються на землі. Домкрат використовують на твердій рівній основі та не покладаються лише на нього під час роботи під автомобілем.",
+      "source_keys": [
+        "safety_jack"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "55-10",
+      "explanation": "Високий кузов може закривати світлофор та інші важливі орієнтири тим, хто їде позаду. Водій великого транспорту має враховувати цю обмеженість огляду й діяти передбачувано.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": "Джерело підтверджує перекриття огляду великим транспортом загалом, але не містить саме прикладу зі світлофором.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "55-12",
+      "explanation": "Плавні рушання та гальмування зменшують ризик падіння пасажирів. Зупинка близько до бордюру також полегшує посадку й висадку, але цей другий елемент потребує окремого галузевого підтвердження.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": "Джерело підтверджує плавне гальмування, але не точний елемент відповіді про зупинку якомога ближче до бордюру.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "55-16",
+      "explanation": "Після ДТП оцінюють загрози для пасажирів і організовують їхній безпечний вихід, якщо залишатися в автобусі небезпечно. Переміщення травмованих і місце збору обирають з урахуванням обстановки.",
+      "source_keys": [],
+      "warning": "Безумовне «евакуювати у будь-якому випадку» не підтверджене перевіреним галузевим джерелом; потрібна перевірка української інструкції.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "55-18",
+      "explanation": "Пасажирів виводять із автобуса перед заправкою, щоб зменшити наслідки можливої пожежі та не ускладнювати евакуацію. Виконують правила безпеки заправного пункту й перевізника.",
+      "source_keys": [],
+      "warning": "Не знайдено прочитаного первинного українського галузевого джерела з цією вимогою.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "55-22",
+      "explanation": "Електроліт свинцево-кислотної батареї містить кислоту, небезпечну для очей і шкіри. Під час обслуговування потрібний захист; також існують ризики короткого замикання й вибуху газів.",
+      "source_keys": [
+        "safety_repair"
+      ],
+      "warning": "Джерело підтверджує небезпеку кислоти, але не ранжує її як найбільшу серед усіх небезпек батареї.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "55-23",
+      "explanation": "Багато автомобільних антифризів містять етиленгліколь, який після ковтання утворює токсичні сполуки та може тяжко пошкодити органи. Не допускайте його потрапляння до рота та зберігайте в належній тарі.",
+      "source_keys": [
+        "safety_antifreeze"
+      ],
+      "warning": "Токсичність залежить від складу; джерело стосується саме етиленгліколю, а не кожного можливого теплоносія.",
+      "coverage": "supported"
+    },
+    {
+      "id": "55-24",
+      "explanation": "Гаряча охолоджувальна рідина перебуває під тиском і може спричинити тяжкі опіки. Безпечний загальний порядок — дочекатися охолодження двигуна та виконувати інструкцію виробника.",
+      "source_keys": [
+        "safety_maintenance"
+      ],
+      "warning": "Ключ радить трохи відкривати кришку гарячого радіатора; це суперечить загальній офіційній пораді спочатку дочекатися охолодження. Потрібна перевірка питання.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "55-25",
+      "explanation": "Вода на гальмівних поверхнях тимчасово знижує тертя та ефективність гальм. Після глибокої води перевірте гальма в безпечному місці й за потреби просушіть легким пригальмовуванням.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "55-26",
+      "explanation": "На дуже малій швидкості робота ABS залежить від її конструкції та калібрування. Потрібно керуватися інструкцією саме цього автомобіля.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": "Універсальний поріг «до 10 км/год» перевіреним джерелом не підтверджений; можливі інші пороги.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "59-1",
+      "explanation": "На початку руху назад поворот передніх коліс автомобіля вправо спрямовує причіп вліво. Маневр виконують повільно, малими корекціями, щоб уникнути складання автопоїзда.",
+      "source_keys": [
+        "safety_trailerreverse"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "59-2",
+      "explanation": "На початку руху назад поворот передніх коліс автомобіля вліво спрямовує причіп вправо. Після появи потрібного кута кермо коригують, контролюючи траєкторію причепа.",
+      "source_keys": [
+        "safety_trailerreverse"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "59-3",
+      "explanation": "Перед поворотом зменшують швидкість: зі зростанням швидкості різко збільшуються сили, що перекидають транспортний засіб. Особливо важливі правильне завантаження та низький центр ваги.",
+      "source_keys": [
+        "safety_stability",
+        "safety_load"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "59-4",
+      "explanation": "У повороті виникають бокові сили, здатні перекинути нестійкий або неправильно завантажений причіп. Швидкість знижують до повороту.",
+      "source_keys": [
+        "safety_stability"
+      ],
+      "warning": "Джерело пояснює механізм перекидання в повороті, але не підтверджує статистичне «найчастіше» саме для легкових причепів.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "59-5",
+      "explanation": "Причіп збільшує довжину складу та уповільнює набір швидкості. Для безпечного обгону потрібно більше вільної відстані й часу.",
+      "source_keys": [
+        "safety_towing"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "59-7",
+      "explanation": "У повороті колеса причепа зрізають траєкторію й проходять ближче до центра повороту, ніж передня частина автомобіля. Це враховують біля бордюрів, пішоходів та інших перешкод.",
+      "source_keys": [
+        "safety_offtracking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "59-9",
+      "explanation": "Вантаж розподіляють рівномірно, важкі предмети розміщують низько біля осі та надійно закріплюють. При цьому дотримуються допустимого навантаження на вісь і зчіпний пристрій.",
+      "source_keys": [
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "59-10",
+      "explanation": "Причіп збільшує масу, яку потрібно сповільнити. Якщо власних гальм у нього немає, гальмам автомобіля доводиться зупиняти весь склад, тому потрібні більший запас дистанції та раніше гальмування.",
+      "source_keys": [
+        "safety_towing",
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "59-11",
+      "explanation": "У повороті колеса причепа зрізають траєкторію й проходять ближче до центра повороту, ніж передня частина автомобіля. Це враховують біля бордюрів, пішоходів та інших перешкод.",
+      "source_keys": [
+        "safety_offtracking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "59-12",
+      "explanation": "Причіп збільшує масу, яку потрібно сповільнити. Якщо власних гальм у нього немає, гальмам автомобіля доводиться зупиняти весь склад, тому потрібні більший запас дистанції та раніше гальмування.",
+      "source_keys": [
+        "safety_towing",
+        "safety_preparation"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "59-15",
+      "explanation": "Спочатку варто відпрацювати маневри з причепом у тихому безпечному місці. Особливого тренування потребують задній хід і контроль додаткової довжини складу.",
+      "source_keys": [
+        "safety_towing"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    },
+    {
+      "id": "63-1",
+      "explanation": "Високий кузов може закривати світлофор та інші важливі орієнтири тим, хто їде позаду. Водій великого транспорту має враховувати цю обмеженість огляду й діяти передбачувано.",
+      "source_keys": [
+        "safety_vulnerable"
+      ],
+      "warning": "Джерело підтверджує перекриття огляду великим транспортом загалом, але не містить саме прикладу зі світлофором.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "63-2",
+      "explanation": "За заблокованих дверей використовують передбачені виробником аварійні виходи, зберігаючи порядок. Потрібно організувати допомогу травмованим, дітям та пасажирам, які не можуть вийти самостійно.",
+      "source_keys": [],
+      "warning": "Не перевірено галузеву українську інструкцію евакуації трамвая/тролейбуса; точний набір аварійних виходів залежить від моделі.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "63-3",
+      "explanation": "За заблокованих дверей використовують передбачені виробником аварійні виходи, зберігаючи порядок. Потрібно організувати допомогу травмованим, дітям та пасажирам, які не можуть вийти самостійно.",
+      "source_keys": [],
+      "warning": "Не перевірено галузеву українську інструкцію евакуації трамвая/тролейбуса; точний набір аварійних виходів залежить від моделі.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "63-4",
+      "explanation": "Продаж квитків відволікає водія від керування; його виконують після зупинки відповідно до правил перевезення. Точну заборону слід підтвердити чинними українськими правилами користування електротранспортом.",
+      "source_keys": [],
+      "warning": "Потрібне первинне джерело українських галузевих правил; іноземний посібник не доводить правової заборони.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "63-5",
+      "explanation": "Продаж квитків відволікає водія від керування; його виконують після зупинки відповідно до правил перевезення. Точну заборону слід підтвердити чинними українськими правилами користування електротранспортом.",
+      "source_keys": [],
+      "warning": "Потрібне первинне джерело українських галузевих правил; іноземний посібник не доводить правової заборони.",
+      "coverage": "unresolved"
+    },
+    {
+      "id": "63-6",
+      "explanation": "Якщо додаткова секція не бере участі в гальмуванні, її масу мають сповільнювати гальма інших осей. Це погіршує гальмівні можливості складу.",
+      "source_keys": [
+        "safety_towing"
+      ],
+      "warning": "Фраза «тролейбус, не оснащений гальмівною системою» неоднозначна: імовірно, йдеться про причіпну секцію. Джерело стосується автомобіля з причепом.",
+      "coverage": "context_only"
+    },
+    {
+      "id": "63-12",
+      "explanation": "Після води мокрі гальма можуть працювати слабше. У безпечному місці на малій швидкості їх перевіряють і просушують легким пригальмовуванням.",
+      "source_keys": [
+        "safety_braking"
+      ],
+      "warning": null,
+      "coverage": "supported"
+    }
+  ],
+  "review_notes": [
+    {
+      "note": "Іноземні державні посібники використано як джерела техніки й фізики без перенесення їхніх правових норм на Україну. Відповіді тесту не змінювалися. Для NZTA та POST прочитано індексований текст пошуку; пряме відкриття було заблоковано або завершилося тайм-аутом. GM PDF прочитано безпосередньо, друк. с. 1-7 = сторінка PDF 11."
+    },
+    {
+      "id": "35-1",
+      "coverage": "context_only",
+      "note": "Джерело не встановлює запропонованої послідовності нейтраль → перша саме на жовтий сигнал."
+    },
+    {
+      "id": "35-3",
+      "coverage": "context_only",
+      "note": "Переривчасте натискання не є універсальною технікою скорочення шляху; не застосовувати цю пораду до ABS."
+    },
+    {
+      "id": "35-7",
+      "coverage": "context_only",
+      "note": "Рекомендація для глибокого снігу відрізняється від поради вибирати вищу передачу на льоду; враховуйте інструкцію автомобіля."
+    },
+    {
+      "id": "35-9",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує уникнення різких дій, але не безумовне збереження 50 км/год у будь-якій ситуації."
+    },
+    {
+      "id": "35-10",
+      "coverage": "context_only",
+      "note": "Джерело пояснює перевагу ближнього світла, але не доводить обов’язковість саме поєднання з протитуманними фарами."
+    },
+    {
+      "id": "35-12",
+      "coverage": "unresolved",
+      "note": "Не знайдено перевіреного первинного джерела, яке прямо встановлює зазначене положення лівої ступні."
+    },
+    {
+      "id": "35-13",
+      "coverage": "context_only",
+      "note": "Джерела підтверджують необхідність регулювання, але не єдиний обов’язковий порядок усіх чотирьох дій."
+    },
+    {
+      "id": "35-14",
+      "coverage": "context_only",
+      "note": "Британське джерело посилається на інструкцію виробника, а не доводить наявність цих даних в українському техпаспорті."
+    },
+    {
+      "id": "35-18",
+      "coverage": "context_only",
+      "note": "25 м при 50 км/год — лише 1,8 с; це не точний еквівалент двох секунд."
+    },
+    {
+      "id": "35-19",
+      "coverage": "unresolved",
+      "note": "Не знайдено перевіреного первинного джерела саме про адаптацію сприйняття швидкості на рівнинній дорозі."
+    },
+    {
+      "id": "35-20",
+      "coverage": "context_only",
+      "note": "Джерела не підтверджують натискання газу як універсальне виправлення занесення передньопривідного авто; потрібна фахова перевірка ключа."
+    },
+    {
+      "id": "35-25",
+      "coverage": "context_only",
+      "note": "Джерело не доводить, що відстань завжди здається більшою, а швидкість завжди меншою; слово «завжди» потребує перегляду."
+    },
+    {
+      "id": "35-28",
+      "coverage": "context_only",
+      "note": "Джерела не доводять, що будь-який легковий автомобіль без пасажирів стійкіший за всі можливі варіанти завантаження."
+    },
+    {
+      "id": "35-30",
+      "coverage": "unresolved",
+      "note": "Перевірене джерело з точною послідовністю рушання на підйомі не знайдено; системи hill-hold мають інший порядок роботи."
+    },
+    {
+      "id": "35-37",
+      "coverage": "supported",
+      "note": "Відповідь не слід переносити на штатну роботу ABS."
+    },
+    {
+      "id": "35-38",
+      "coverage": "context_only",
+      "note": "Джерело не підтверджує єдиного напряму помилки — що швидкість неодмінно здається нижчою."
+    },
+    {
+      "id": "35-44",
+      "coverage": "unresolved",
+      "note": "Потрібна окрема перевірка української Інструкції №1452/735: поріг встановлення сп’яніння не слід називати безпечною дозволеною дозою."
+    },
+    {
+      "id": "35-47",
+      "coverage": "context_only",
+      "note": "Джерело не доводить, що відстань завжди здається більшою, а швидкість завжди меншою; слово «завжди» потребує перегляду."
+    },
+    {
+      "id": "35-57",
+      "coverage": "unresolved",
+      "note": "Потрібна окрема перевірка української Інструкції №1452/735: поріг встановлення сп’яніння не слід називати безпечною дозволеною дозою."
+    },
+    {
+      "id": "35-60",
+      "coverage": "unresolved",
+      "note": "Не знайдено прочитаного первинного джерела про колір вогнів; формулювання «рухається» надто категоричне для нерухомого фото."
+    },
+    {
+      "id": "35-69",
+      "coverage": "context_only",
+      "note": "Джерела підтверджують планування маршруту та складність нічного руху, але не встановлюють саме цей навчальний метод."
+    },
+    {
+      "id": "35-75",
+      "coverage": "unresolved",
+      "note": "Не знайдено прочитаного первинного джерела про колір вогнів; формулювання «рухається» надто категоричне для нерухомого фото."
+    },
+    {
+      "id": "35-95",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує небезпеку бризок, але не встановлює обов’язкове збільшення швидкості склоочисника в кожному обгоні."
+    },
+    {
+      "id": "35-125",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує погіршення навичок, але не статистичне твердження «як правило більш важкі наслідки»."
+    },
+    {
+      "id": "35-145",
+      "coverage": "unresolved",
+      "note": "Не знайдено перевіреного первинного джерела саме про адаптацію сприйняття швидкості на рівнинній дорозі."
+    },
+    {
+      "id": "35-147",
+      "coverage": "context_only",
+      "note": "Джерело не підтверджує єдиного напряму помилки — що швидкість неодмінно здається нижчою."
+    },
+    {
+      "id": "35-159",
+      "coverage": "context_only",
+      "note": "Джерело не підтверджує, що фізіологічний час реакції кожного новачка обов’язково довший."
+    },
+    {
+      "id": "38-4",
+      "coverage": "context_only",
+      "note": "Джерело не підтверджує усталеного значення «прохання збільшити дистанцію» для короткого натискання гальма."
+    },
+    {
+      "id": "38-8",
+      "coverage": "context_only",
+      "note": "Одноразове ввімкнення лівого повороту не має гарантованого неофіційного значення; воно може означати й намір повороту."
+    },
+    {
+      "id": "43-4",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує небезпеку поривів, але не точну комбінацію нахилу проти вітру й перенесення ваги на підніжки."
+    },
+    {
+      "id": "43-7",
+      "coverage": "context_only",
+      "note": "Джерела підтверджують завчасний огляд і зниження швидкості, але не точне порівняння «дивитися далі, ніж зазвичай»."
+    },
+    {
+      "id": "43-9",
+      "coverage": "context_only",
+      "note": "Абсолютне «не застосовувати гальма» джерелом не встановлено: воно рекомендує плавне використання гальм з урахуванням зчеплення."
+    },
+    {
+      "id": "43-12",
+      "coverage": "context_only",
+      "note": "DMV прямо застерігає: універсальна вимога 90° може бути небезпечнішою; для паралельних рейок радить кут щонайменше 45°. Потрібна перевірка формулювання."
+    },
+    {
+      "id": "43-13",
+      "coverage": "context_only",
+      "note": "Джерело не підтверджує, що всяке металеве покриття обов’язково слизьке навіть у суху погоду."
+    },
+    {
+      "id": "43-14",
+      "coverage": "context_only",
+      "note": "Джерело описує канавки й решітки, але не доводить усі деталі ключа саме для знятого асфальту."
+    },
+    {
+      "id": "43-34",
+      "coverage": "context_only",
+      "note": "Ключ «відповіді 1 і 2» суперечить офіційному Oregon DMV: перше твердження про лівий поворот помилкове. Оцінювання не змінено."
+    },
+    {
+      "id": "47-3",
+      "coverage": "context_only",
+      "note": "Перелік «усе перераховане» не можна трактувати як рекомендацію водієві відкривати капот при пожежі; офіційний посібник радить цього не робити."
+    },
+    {
+      "id": "47-4",
+      "coverage": "context_only",
+      "note": "Джерело не підтверджує універсальне правило, що швидкість потоку завжди найбезпечніша."
+    },
+    {
+      "id": "47-6",
+      "coverage": "context_only",
+      "note": "Джерело перелічує чинники погіршення реакції, але не доводить відсутність будь-якого впливу освіти."
+    },
+    {
+      "id": "51-3",
+      "coverage": "unresolved",
+      "note": "Не перевірено українське первинне джерело для чисел понад 2 м і понад 50 кг."
+    },
+    {
+      "id": "51-10",
+      "coverage": "context_only",
+      "note": "Універсальний поріг «до 10 км/год» перевіреним джерелом не підтверджений; можливі інші пороги."
+    },
+    {
+      "id": "51-13",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує перекриття огляду великим транспортом загалом, але не містить саме прикладу зі світлофором."
+    },
+    {
+      "id": "51-15",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує перекриття огляду великим транспортом загалом, але не містить саме прикладу зі світлофором."
+    },
+    {
+      "id": "51-22",
+      "coverage": "context_only",
+      "note": "Джерело не встановлює спеціального правила «можна відразу рушати» для всіх вантажних пневматичних систем; можливі вимоги щодо тиску повітря."
+    },
+    {
+      "id": "51-35",
+      "coverage": "context_only",
+      "note": "Ключ радить трохи відкривати кришку гарячого радіатора; це суперечить загальній офіційній пораді спочатку дочекатися охолодження. Потрібна перевірка питання."
+    },
+    {
+      "id": "51-36",
+      "coverage": "supported",
+      "note": "Токсичність залежить від складу; джерело стосується саме етиленгліколю, а не кожного можливого теплоносія."
+    },
+    {
+      "id": "51-37",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує небезпеку кислоти, але не ранжує її як найбільшу серед усіх небезпек батареї."
+    },
+    {
+      "id": "55-4",
+      "coverage": "unresolved",
+      "note": "Питання має прямий правовий аспект: потрібна перевірка відповідного пункту ПДР України, а не іноземна рекомендація."
+    },
+    {
+      "id": "55-10",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує перекриття огляду великим транспортом загалом, але не містить саме прикладу зі світлофором."
+    },
+    {
+      "id": "55-12",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує плавне гальмування, але не точний елемент відповіді про зупинку якомога ближче до бордюру."
+    },
+    {
+      "id": "55-16",
+      "coverage": "unresolved",
+      "note": "Безумовне «евакуювати у будь-якому випадку» не підтверджене перевіреним галузевим джерелом; потрібна перевірка української інструкції."
+    },
+    {
+      "id": "55-18",
+      "coverage": "unresolved",
+      "note": "Не знайдено прочитаного первинного українського галузевого джерела з цією вимогою."
+    },
+    {
+      "id": "55-22",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує небезпеку кислоти, але не ранжує її як найбільшу серед усіх небезпек батареї."
+    },
+    {
+      "id": "55-23",
+      "coverage": "supported",
+      "note": "Токсичність залежить від складу; джерело стосується саме етиленгліколю, а не кожного можливого теплоносія."
+    },
+    {
+      "id": "55-24",
+      "coverage": "context_only",
+      "note": "Ключ радить трохи відкривати кришку гарячого радіатора; це суперечить загальній офіційній пораді спочатку дочекатися охолодження. Потрібна перевірка питання."
+    },
+    {
+      "id": "55-26",
+      "coverage": "context_only",
+      "note": "Універсальний поріг «до 10 км/год» перевіреним джерелом не підтверджений; можливі інші пороги."
+    },
+    {
+      "id": "59-4",
+      "coverage": "context_only",
+      "note": "Джерело пояснює механізм перекидання в повороті, але не підтверджує статистичне «найчастіше» саме для легкових причепів."
+    },
+    {
+      "id": "63-1",
+      "coverage": "context_only",
+      "note": "Джерело підтверджує перекриття огляду великим транспортом загалом, але не містить саме прикладу зі світлофором."
+    },
+    {
+      "id": "63-2",
+      "coverage": "unresolved",
+      "note": "Не перевірено галузеву українську інструкцію евакуації трамвая/тролейбуса; точний набір аварійних виходів залежить від моделі."
+    },
+    {
+      "id": "63-3",
+      "coverage": "unresolved",
+      "note": "Не перевірено галузеву українську інструкцію евакуації трамвая/тролейбуса; точний набір аварійних виходів залежить від моделі."
+    },
+    {
+      "id": "63-4",
+      "coverage": "unresolved",
+      "note": "Потрібне первинне джерело українських галузевих правил; іноземний посібник не доводить правової заборони."
+    },
+    {
+      "id": "63-5",
+      "coverage": "unresolved",
+      "note": "Потрібне первинне джерело українських галузевих правил; іноземний посібник не доводить правової заборони."
+    },
+    {
+      "id": "63-6",
+      "coverage": "context_only",
+      "note": "Фраза «тролейбус, не оснащений гальмівною системою» неоднозначна: імовірно, йдеться про причіпну секцію. Джерело стосується автомобіля з причепом."
+    }
+  ]
+}

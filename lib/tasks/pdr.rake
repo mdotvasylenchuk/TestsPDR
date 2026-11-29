@@ -1,4 +1,11 @@
 namespace :pdr do
+  desc "Validate supplemental guidance coverage, source metadata and question edition without changing the database"
+  task audit_question_guidance: :environment do
+    puts JSON.pretty_generate(Pdr::QuestionGuidance.new.validate!)
+  rescue Pdr::QuestionGuidance::Invalid => error
+    abort "Перевірку довідок зупинено: #{error.message}"
+  end
+
   desc "Validate complete question-to-rule coverage and Greenway URLs offline (does not change the database)"
   task audit_rule_references: :environment do
     puts JSON.pretty_generate(Pdr::RuleReferences.new.validate!)
