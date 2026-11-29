@@ -16,6 +16,7 @@
           <div class="<%= option_class(option, attempt) %>"><span class="option-number"><%= option.position %></span><span><%= option.body %><% if option.id == attempt.answer_option_id %><strong class="block text-sm mt-1">Твоя відповідь</strong><% end %><% if option.correct? %><strong class="block text-sm mt-1">Правильна відповідь</strong><% end %></span></div>
         <% end %>
       </div>
+      <%= render "shared/rule_references", question: question %>
       <div class="flex flex-wrap gap-3 mt-6">
         <% if next_question %>
           <%= link_to "Наступне питання →", question_path(next_question, category: category), class: "primary-button", data: { turbo_frame: "_top" } %>

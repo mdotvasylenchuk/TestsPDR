@@ -1,0 +1,4394 @@
+{
+  "scope": "761 questions, sections16–34",
+  "question_text_options_correctNumber": "Read for per-question legal association; candidate_legal used only as a candidate and corrected where material.",
+  "image_review": {
+    "method": "Labeled contact sheets generated from local official question images with PIL, then actually opened with view_image. First images for intersections/signs/markings, every image including both26-1 images in other sheets. Some small thumbnails support sign/layout recognition, not a pixel-level audit.",
+    "questions_with_images": 594,
+    "image_files_inspected": 595,
+    "sheets": [
+      "middle-sheet-0.jpg",
+      "middle-sheet-24.jpg",
+      "middle-sheet-48.jpg",
+      "middle-sheet-72.jpg",
+      "middle-sheet-96.jpg",
+      "middle-sheet-120.jpg",
+      "middle-signs-0.jpg",
+      "middle-signs-30.jpg",
+      "middle-signs-60.jpg",
+      "middle-signs-90.jpg",
+      "middle-signs-120.jpg",
+      "middle-signs-150.jpg",
+      "middle-signs-180.jpg",
+      "middle-signs-210.jpg",
+      "middle-signs-240.jpg",
+      "middle-signs-270.jpg",
+      "middle-signs-300.jpg",
+      "middle-signs-330.jpg",
+      "middle-marks-0.jpg",
+      "middle-marks-20.jpg",
+      "middle-other-0.jpg",
+      "middle-other-24.jpg",
+      "middle-other-48.jpg",
+      "middle-other-72.jpg"
+    ],
+    "inspected": [
+      {
+        "id": "16.1-1",
+        "images": [
+          "images/s16-1_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-2",
+        "images": [
+          "images/s16-1_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-3",
+        "images": [
+          "images/s16-1_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-4",
+        "images": [
+          "images/s16-1_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-5",
+        "images": [
+          "images/s16-1_q5_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-6",
+        "images": [
+          "images/s16-1_q6_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-7",
+        "images": [
+          "images/s16-1_q7_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-8",
+        "images": [
+          "images/s16-1_q8_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-9",
+        "images": [
+          "images/s16-1_q9_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-10",
+        "images": [
+          "images/s16-1_q10_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-11",
+        "images": [
+          "images/s16-1_q11_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-12",
+        "images": [
+          "images/s16-1_q12_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-13",
+        "images": [
+          "images/s16-1_q13_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-14",
+        "images": [
+          "images/s16-1_q14_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-15",
+        "images": [
+          "images/s16-1_q15_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-16",
+        "images": [
+          "images/s16-1_q16_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-17",
+        "images": [
+          "images/s16-1_q17_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-18",
+        "images": [
+          "images/s16-1_q18_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-19",
+        "images": [
+          "images/s16-1_q19_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-20",
+        "images": [
+          "images/s16-1_q20_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-21",
+        "images": [
+          "images/s16-1_q21_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-22",
+        "images": [
+          "images/s16-1_q22_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-23",
+        "images": [
+          "images/s16-1_q23_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-24",
+        "images": [
+          "images/s16-1_q24_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-25",
+        "images": [
+          "images/s16-1_q25_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-26",
+        "images": [
+          "images/s16-1_q26_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-27",
+        "images": [
+          "images/s16-1_q27_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.1-34",
+        "images": [
+          "images/s16-1_q34_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-1",
+        "images": [
+          "images/s16-2_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-2",
+        "images": [
+          "images/s16-2_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-3",
+        "images": [
+          "images/s16-2_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-4",
+        "images": [
+          "images/s16-2_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-5",
+        "images": [
+          "images/s16-2_q5_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-6",
+        "images": [
+          "images/s16-2_q6_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-7",
+        "images": [
+          "images/s16-2_q7_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-8",
+        "images": [
+          "images/s16-2_q8_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-9",
+        "images": [
+          "images/s16-2_q9_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-10",
+        "images": [
+          "images/s16-2_q10_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-11",
+        "images": [
+          "images/s16-2_q11_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-12",
+        "images": [
+          "images/s16-2_q12_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-13",
+        "images": [
+          "images/s16-2_q13_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-14",
+        "images": [
+          "images/s16-2_q14_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-15",
+        "images": [
+          "images/s16-2_q15_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-16",
+        "images": [
+          "images/s16-2_q16_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-17",
+        "images": [
+          "images/s16-2_q17_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-18",
+        "images": [
+          "images/s16-2_q18_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-19",
+        "images": [
+          "images/s16-2_q19_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-20",
+        "images": [
+          "images/s16-2_q20_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-21",
+        "images": [
+          "images/s16-2_q21_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-22",
+        "images": [
+          "images/s16-2_q22_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-23",
+        "images": [
+          "images/s16-2_q23_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-24",
+        "images": [
+          "images/s16-2_q24_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-25",
+        "images": [
+          "images/s16-2_q25_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-26",
+        "images": [
+          "images/s16-2_q26_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-27",
+        "images": [
+          "images/s16-2_q27_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-28",
+        "images": [
+          "images/s16-2_q28_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-29",
+        "images": [
+          "images/s16-2_q29_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-30",
+        "images": [
+          "images/s16-2_q30_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-31",
+        "images": [
+          "images/s16-2_q31_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-32",
+        "images": [
+          "images/s16-2_q32_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-33",
+        "images": [
+          "images/s16-2_q33_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-34",
+        "images": [
+          "images/s16-2_q34_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-35",
+        "images": [
+          "images/s16-2_q35_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-36",
+        "images": [
+          "images/s16-2_q36_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-37",
+        "images": [
+          "images/s16-2_q37_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-38",
+        "images": [
+          "images/s16-2_q38_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-39",
+        "images": [
+          "images/s16-2_q39_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-40",
+        "images": [
+          "images/s16-2_q40_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-41",
+        "images": [
+          "images/s16-2_q41_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-42",
+        "images": [
+          "images/s16-2_q42_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-43",
+        "images": [
+          "images/s16-2_q43_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-44",
+        "images": [
+          "images/s16-2_q44_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-45",
+        "images": [
+          "images/s16-2_q45_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-46",
+        "images": [
+          "images/s16-2_q46_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-47",
+        "images": [
+          "images/s16-2_q47_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-48",
+        "images": [
+          "images/s16-2_q48_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-49",
+        "images": [
+          "images/s16-2_q49_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-50",
+        "images": [
+          "images/s16-2_q50_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-51",
+        "images": [
+          "images/s16-2_q51_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-52",
+        "images": [
+          "images/s16-2_q52_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-53",
+        "images": [
+          "images/s16-2_q53_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-54",
+        "images": [
+          "images/s16-2_q54_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-55",
+        "images": [
+          "images/s16-2_q55_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-56",
+        "images": [
+          "images/s16-2_q56_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-57",
+        "images": [
+          "images/s16-2_q57_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-58",
+        "images": [
+          "images/s16-2_q58_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-59",
+        "images": [
+          "images/s16-2_q59_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-60",
+        "images": [
+          "images/s16-2_q60_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-61",
+        "images": [
+          "images/s16-2_q61_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-62",
+        "images": [
+          "images/s16-2_q62_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-63",
+        "images": [
+          "images/s16-2_q63_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-64",
+        "images": [
+          "images/s16-2_q64_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-65",
+        "images": [
+          "images/s16-2_q65_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-66",
+        "images": [
+          "images/s16-2_q66_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-67",
+        "images": [
+          "images/s16-2_q67_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-68",
+        "images": [
+          "images/s16-2_q68_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-69",
+        "images": [
+          "images/s16-2_q69_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-70",
+        "images": [
+          "images/s16-2_q70_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-71",
+        "images": [
+          "images/s16-2_q71_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-72",
+        "images": [
+          "images/s16-2_q72_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-73",
+        "images": [
+          "images/s16-2_q73_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-74",
+        "images": [
+          "images/s16-2_q74_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-75",
+        "images": [
+          "images/s16-2_q75_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-76",
+        "images": [
+          "images/s16-2_q76_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-77",
+        "images": [
+          "images/s16-2_q77_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-78",
+        "images": [
+          "images/s16-2_q78_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-79",
+        "images": [
+          "images/s16-2_q79_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-80",
+        "images": [
+          "images/s16-2_q80_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-81",
+        "images": [
+          "images/s16-2_q81_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-82",
+        "images": [
+          "images/s16-2_q82_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-83",
+        "images": [
+          "images/s16-2_q83_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-84",
+        "images": [
+          "images/s16-2_q84_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-85",
+        "images": [
+          "images/s16-2_q85_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-86",
+        "images": [
+          "images/s16-2_q86_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-87",
+        "images": [
+          "images/s16-2_q87_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-88",
+        "images": [
+          "images/s16-2_q88_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-89",
+        "images": [
+          "images/s16-2_q89_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-90",
+        "images": [
+          "images/s16-2_q90_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-91",
+        "images": [
+          "images/s16-2_q91_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-92",
+        "images": [
+          "images/s16-2_q92_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-93",
+        "images": [
+          "images/s16-2_q93_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-94",
+        "images": [
+          "images/s16-2_q94_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-95",
+        "images": [
+          "images/s16-2_q95_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-96",
+        "images": [
+          "images/s16-2_q96_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-97",
+        "images": [
+          "images/s16-2_q97_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-98",
+        "images": [
+          "images/s16-2_q98_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-99",
+        "images": [
+          "images/s16-2_q99_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-100",
+        "images": [
+          "images/s16-2_q100_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-102",
+        "images": [
+          "images/s16-2_q102_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-103",
+        "images": [
+          "images/s16-2_q103_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-104",
+        "images": [
+          "images/s16-2_q104_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-105",
+        "images": [
+          "images/s16-2_q105_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-106",
+        "images": [
+          "images/s16-2_q106_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-107",
+        "images": [
+          "images/s16-2_q107_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-108",
+        "images": [
+          "images/s16-2_q108_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "16.2-109",
+        "images": [
+          "images/s16-2_q109_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "17-1",
+        "images": [
+          "images/s17_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "17-2",
+        "images": [
+          "images/s17_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "17-3",
+        "images": [
+          "images/s17_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "17-4",
+        "images": [
+          "images/s17_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "17-5",
+        "images": [
+          "images/s17_q5_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "17-6",
+        "images": [
+          "images/s17_q6_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "17-8",
+        "images": [
+          "images/s17_q8_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "17-11",
+        "images": [
+          "images/s17_q11_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "18-1",
+        "images": [
+          "images/s18_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "18-2",
+        "images": [
+          "images/s18_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "18-3",
+        "images": [
+          "images/s18_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "18-4",
+        "images": [
+          "images/s18_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "18-5",
+        "images": [
+          "images/s18_q5_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "18-6",
+        "images": [
+          "images/s18_q6_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "18-18",
+        "images": [
+          "images/s18_q18_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "18-19",
+        "images": [
+          "images/s18_q19_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "19-1",
+        "images": [
+          "images/s19_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "19-27",
+        "images": [
+          "images/s19_q27_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "19-29",
+        "images": [
+          "images/s19_q29_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "19-30",
+        "images": [
+          "images/s19_q30_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "19-32",
+        "images": [
+          "images/s19_q32_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "19-33",
+        "images": [
+          "images/s19_q33_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-1",
+        "images": [
+          "images/s20_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-2",
+        "images": [
+          "images/s20_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-3",
+        "images": [
+          "images/s20_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-4",
+        "images": [
+          "images/s20_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-5",
+        "images": [
+          "images/s20_q5_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-6",
+        "images": [
+          "images/s20_q6_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-7",
+        "images": [
+          "images/s20_q7_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-8",
+        "images": [
+          "images/s20_q8_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-9",
+        "images": [
+          "images/s20_q9_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-24",
+        "images": [
+          "images/s20_q24_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-30",
+        "images": [
+          "images/s20_q30_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "20-31",
+        "images": [
+          "images/s20_q31_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "21-7",
+        "images": [
+          "images/s21_q7_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "21-8",
+        "images": [
+          "images/s21_q8_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "21-9",
+        "images": [
+          "images/s21_q9_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "21-10",
+        "images": [
+          "images/s21_q10_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "21-11",
+        "images": [
+          "images/s21_q11_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "21-12",
+        "images": [
+          "images/s21_q12_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "23-2",
+        "images": [
+          "images/s23_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "24-1",
+        "images": [
+          "images/s24_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "24-2",
+        "images": [
+          "images/s24_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "24-3",
+        "images": [
+          "images/s24_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "24-4",
+        "images": [
+          "images/s24_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "24-14",
+        "images": [
+          "images/s24_q14_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "26-1",
+        "images": [
+          "images/s26_q1_1.jpeg",
+          "images/s26_q1_2.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "26-2",
+        "images": [
+          "images/s26_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "26-3",
+        "images": [
+          "images/s26_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "26-4",
+        "images": [
+          "images/s26_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "26-5",
+        "images": [
+          "images/s26_q5_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "26-6",
+        "images": [
+          "images/s26_q6_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "26-12",
+        "images": [
+          "images/s26_q12_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "27-1",
+        "images": [
+          "images/s27_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "27-2",
+        "images": [
+          "images/s27_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "27-3",
+        "images": [
+          "images/s27_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "27-4",
+        "images": [
+          "images/s27_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "27-5",
+        "images": [
+          "images/s27_q5_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "28-1",
+        "images": [
+          "images/s28_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-1",
+        "images": [
+          "images/s30_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-2",
+        "images": [
+          "images/s30_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-3",
+        "images": [
+          "images/s30_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-4",
+        "images": [
+          "images/s30_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-5",
+        "images": [
+          "images/s30_q5_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-6",
+        "images": [
+          "images/s30_q6_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-7",
+        "images": [
+          "images/s30_q7_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-8",
+        "images": [
+          "images/s30_q8_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-9",
+        "images": [
+          "images/s30_q9_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-10",
+        "images": [
+          "images/s30_q10_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-11",
+        "images": [
+          "images/s30_q11_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "30-12",
+        "images": [
+          "images/s30_q12_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "31-18",
+        "images": [
+          "images/s31_q18_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-1",
+        "images": [
+          "images/s33_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-2",
+        "images": [
+          "images/s33_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-3",
+        "images": [
+          "images/s33_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-4",
+        "images": [
+          "images/s33_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-5",
+        "images": [
+          "images/s33_q5_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-6",
+        "images": [
+          "images/s33_q6_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-7",
+        "images": [
+          "images/s33_q7_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-8",
+        "images": [
+          "images/s33_q8_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-9",
+        "images": [
+          "images/s33_q9_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-10",
+        "images": [
+          "images/s33_q10_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-11",
+        "images": [
+          "images/s33_q11_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-12",
+        "images": [
+          "images/s33_q12_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-13",
+        "images": [
+          "images/s33_q13_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-14",
+        "images": [
+          "images/s33_q14_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-15",
+        "images": [
+          "images/s33_q15_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-16",
+        "images": [
+          "images/s33_q16_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-17",
+        "images": [
+          "images/s33_q17_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-18",
+        "images": [
+          "images/s33_q18_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-19",
+        "images": [
+          "images/s33_q19_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-20",
+        "images": [
+          "images/s33_q20_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-21",
+        "images": [
+          "images/s33_q21_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-22",
+        "images": [
+          "images/s33_q22_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-23",
+        "images": [
+          "images/s33_q23_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-24",
+        "images": [
+          "images/s33_q24_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-25",
+        "images": [
+          "images/s33_q25_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-26",
+        "images": [
+          "images/s33_q26_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-27",
+        "images": [
+          "images/s33_q27_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-28",
+        "images": [
+          "images/s33_q28_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-29",
+        "images": [
+          "images/s33_q29_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-30",
+        "images": [
+          "images/s33_q30_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-31",
+        "images": [
+          "images/s33_q31_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-32",
+        "images": [
+          "images/s33_q32_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-33",
+        "images": [
+          "images/s33_q33_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-34",
+        "images": [
+          "images/s33_q34_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-35",
+        "images": [
+          "images/s33_q35_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-36",
+        "images": [
+          "images/s33_q36_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-37",
+        "images": [
+          "images/s33_q37_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-38",
+        "images": [
+          "images/s33_q38_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-39",
+        "images": [
+          "images/s33_q39_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-40",
+        "images": [
+          "images/s33_q40_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-41",
+        "images": [
+          "images/s33_q41_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-42",
+        "images": [
+          "images/s33_q42_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-43",
+        "images": [
+          "images/s33_q43_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-44",
+        "images": [
+          "images/s33_q44_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-45",
+        "images": [
+          "images/s33_q45_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-46",
+        "images": [
+          "images/s33_q46_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-47",
+        "images": [
+          "images/s33_q47_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-48",
+        "images": [
+          "images/s33_q48_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-49",
+        "images": [
+          "images/s33_q49_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-50",
+        "images": [
+          "images/s33_q50_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-51",
+        "images": [
+          "images/s33_q51_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-52",
+        "images": [
+          "images/s33_q52_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-53",
+        "images": [
+          "images/s33_q53_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-54",
+        "images": [
+          "images/s33_q54_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-55",
+        "images": [
+          "images/s33_q55_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-56",
+        "images": [
+          "images/s33_q56_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-57",
+        "images": [
+          "images/s33_q57_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-58",
+        "images": [
+          "images/s33_q58_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-59",
+        "images": [
+          "images/s33_q59_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-60",
+        "images": [
+          "images/s33_q60_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-61",
+        "images": [
+          "images/s33_q61_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-62",
+        "images": [
+          "images/s33_q62_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-63",
+        "images": [
+          "images/s33_q63_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-64",
+        "images": [
+          "images/s33_q64_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-65",
+        "images": [
+          "images/s33_q65_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-66",
+        "images": [
+          "images/s33_q66_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-67",
+        "images": [
+          "images/s33_q67_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-68",
+        "images": [
+          "images/s33_q68_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-69",
+        "images": [
+          "images/s33_q69_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-70",
+        "images": [
+          "images/s33_q70_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-71",
+        "images": [
+          "images/s33_q71_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-72",
+        "images": [
+          "images/s33_q72_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-73",
+        "images": [
+          "images/s33_q73_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-74",
+        "images": [
+          "images/s33_q74_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-75",
+        "images": [
+          "images/s33_q75_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-76",
+        "images": [
+          "images/s33_q76_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-77",
+        "images": [
+          "images/s33_q77_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-78",
+        "images": [
+          "images/s33_q78_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-79",
+        "images": [
+          "images/s33_q79_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-80",
+        "images": [
+          "images/s33_q80_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-81",
+        "images": [
+          "images/s33_q81_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-82",
+        "images": [
+          "images/s33_q82_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-83",
+        "images": [
+          "images/s33_q83_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-84",
+        "images": [
+          "images/s33_q84_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-85",
+        "images": [
+          "images/s33_q85_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-86",
+        "images": [
+          "images/s33_q86_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-87",
+        "images": [
+          "images/s33_q87_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-88",
+        "images": [
+          "images/s33_q88_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-89",
+        "images": [
+          "images/s33_q89_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-90",
+        "images": [
+          "images/s33_q90_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-91",
+        "images": [
+          "images/s33_q91_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-92",
+        "images": [
+          "images/s33_q92_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-93",
+        "images": [
+          "images/s33_q93_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-94",
+        "images": [
+          "images/s33_q94_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-95",
+        "images": [
+          "images/s33_q95_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-96",
+        "images": [
+          "images/s33_q96_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-97",
+        "images": [
+          "images/s33_q97_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-98",
+        "images": [
+          "images/s33_q98_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-99",
+        "images": [
+          "images/s33_q99_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-100",
+        "images": [
+          "images/s33_q100_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-101",
+        "images": [
+          "images/s33_q101_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-102",
+        "images": [
+          "images/s33_q102_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-103",
+        "images": [
+          "images/s33_q103_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-104",
+        "images": [
+          "images/s33_q104_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-105",
+        "images": [
+          "images/s33_q105_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-106",
+        "images": [
+          "images/s33_q106_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-107",
+        "images": [
+          "images/s33_q107_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-108",
+        "images": [
+          "images/s33_q108_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-109",
+        "images": [
+          "images/s33_q109_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-110",
+        "images": [
+          "images/s33_q110_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-111",
+        "images": [
+          "images/s33_q111_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-112",
+        "images": [
+          "images/s33_q112_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-113",
+        "images": [
+          "images/s33_q113_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-114",
+        "images": [
+          "images/s33_q114_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-115",
+        "images": [
+          "images/s33_q115_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-116",
+        "images": [
+          "images/s33_q116_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-117",
+        "images": [
+          "images/s33_q117_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-118",
+        "images": [
+          "images/s33_q118_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-119",
+        "images": [
+          "images/s33_q119_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-120",
+        "images": [
+          "images/s33_q120_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-121",
+        "images": [
+          "images/s33_q121_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-122",
+        "images": [
+          "images/s33_q122_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-123",
+        "images": [
+          "images/s33_q123_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-124",
+        "images": [
+          "images/s33_q124_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-125",
+        "images": [
+          "images/s33_q125_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-126",
+        "images": [
+          "images/s33_q126_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-127",
+        "images": [
+          "images/s33_q127_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-128",
+        "images": [
+          "images/s33_q128_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-129",
+        "images": [
+          "images/s33_q129_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-130",
+        "images": [
+          "images/s33_q130_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-131",
+        "images": [
+          "images/s33_q131_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-132",
+        "images": [
+          "images/s33_q132_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-133",
+        "images": [
+          "images/s33_q133_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-134",
+        "images": [
+          "images/s33_q134_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-135",
+        "images": [
+          "images/s33_q135_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-136",
+        "images": [
+          "images/s33_q136_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-137",
+        "images": [
+          "images/s33_q137_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-138",
+        "images": [
+          "images/s33_q138_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-139",
+        "images": [
+          "images/s33_q139_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-140",
+        "images": [
+          "images/s33_q140_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-141",
+        "images": [
+          "images/s33_q141_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-142",
+        "images": [
+          "images/s33_q142_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-143",
+        "images": [
+          "images/s33_q143_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-144",
+        "images": [
+          "images/s33_q144_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-145",
+        "images": [
+          "images/s33_q145_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-146",
+        "images": [
+          "images/s33_q146_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-147",
+        "images": [
+          "images/s33_q147_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-148",
+        "images": [
+          "images/s33_q148_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-149",
+        "images": [
+          "images/s33_q149_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-150",
+        "images": [
+          "images/s33_q150_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-151",
+        "images": [
+          "images/s33_q151_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-152",
+        "images": [
+          "images/s33_q152_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-153",
+        "images": [
+          "images/s33_q153_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-154",
+        "images": [
+          "images/s33_q154_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-155",
+        "images": [
+          "images/s33_q155_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-156",
+        "images": [
+          "images/s33_q156_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-157",
+        "images": [
+          "images/s33_q157_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-158",
+        "images": [
+          "images/s33_q158_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-159",
+        "images": [
+          "images/s33_q159_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-160",
+        "images": [
+          "images/s33_q160_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-161",
+        "images": [
+          "images/s33_q161_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-162",
+        "images": [
+          "images/s33_q162_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-163",
+        "images": [
+          "images/s33_q163_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-164",
+        "images": [
+          "images/s33_q164_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-165",
+        "images": [
+          "images/s33_q165_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-166",
+        "images": [
+          "images/s33_q166_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-167",
+        "images": [
+          "images/s33_q167_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-168",
+        "images": [
+          "images/s33_q168_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-169",
+        "images": [
+          "images/s33_q169_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-170",
+        "images": [
+          "images/s33_q170_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-171",
+        "images": [
+          "images/s33_q171_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-172",
+        "images": [
+          "images/s33_q172_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-173",
+        "images": [
+          "images/s33_q173_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-174",
+        "images": [
+          "images/s33_q174_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-175",
+        "images": [
+          "images/s33_q175_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-176",
+        "images": [
+          "images/s33_q176_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-177",
+        "images": [
+          "images/s33_q177_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-178",
+        "images": [
+          "images/s33_q178_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-179",
+        "images": [
+          "images/s33_q179_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-180",
+        "images": [
+          "images/s33_q180_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-181",
+        "images": [
+          "images/s33_q181_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-182",
+        "images": [
+          "images/s33_q182_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-183",
+        "images": [
+          "images/s33_q183_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-184",
+        "images": [
+          "images/s33_q184_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-185",
+        "images": [
+          "images/s33_q185_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-186",
+        "images": [
+          "images/s33_q186_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-187",
+        "images": [
+          "images/s33_q187_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-188",
+        "images": [
+          "images/s33_q188_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-189",
+        "images": [
+          "images/s33_q189_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-190",
+        "images": [
+          "images/s33_q190_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-191",
+        "images": [
+          "images/s33_q191_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-192",
+        "images": [
+          "images/s33_q192_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-193",
+        "images": [
+          "images/s33_q193_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-194",
+        "images": [
+          "images/s33_q194_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-195",
+        "images": [
+          "images/s33_q195_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-196",
+        "images": [
+          "images/s33_q196_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-197",
+        "images": [
+          "images/s33_q197_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-198",
+        "images": [
+          "images/s33_q198_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-199",
+        "images": [
+          "images/s33_q199_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-200",
+        "images": [
+          "images/s33_q200_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-201",
+        "images": [
+          "images/s33_q201_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-202",
+        "images": [
+          "images/s33_q202_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-203",
+        "images": [
+          "images/s33_q203_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-204",
+        "images": [
+          "images/s33_q204_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-205",
+        "images": [
+          "images/s33_q205_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-206",
+        "images": [
+          "images/s33_q206_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-207",
+        "images": [
+          "images/s33_q207_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-208",
+        "images": [
+          "images/s33_q208_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-209",
+        "images": [
+          "images/s33_q209_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-210",
+        "images": [
+          "images/s33_q210_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-211",
+        "images": [
+          "images/s33_q211_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-212",
+        "images": [
+          "images/s33_q212_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-213",
+        "images": [
+          "images/s33_q213_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-214",
+        "images": [
+          "images/s33_q214_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-215",
+        "images": [
+          "images/s33_q215_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-216",
+        "images": [
+          "images/s33_q216_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-217",
+        "images": [
+          "images/s33_q217_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-218",
+        "images": [
+          "images/s33_q218_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-219",
+        "images": [
+          "images/s33_q219_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-220",
+        "images": [
+          "images/s33_q220_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-221",
+        "images": [
+          "images/s33_q221_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-222",
+        "images": [
+          "images/s33_q222_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-223",
+        "images": [
+          "images/s33_q223_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-224",
+        "images": [
+          "images/s33_q224_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-225",
+        "images": [
+          "images/s33_q225_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-226",
+        "images": [
+          "images/s33_q226_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-227",
+        "images": [
+          "images/s33_q227_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-228",
+        "images": [
+          "images/s33_q228_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-229",
+        "images": [
+          "images/s33_q229_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-230",
+        "images": [
+          "images/s33_q230_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-231",
+        "images": [
+          "images/s33_q231_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-232",
+        "images": [
+          "images/s33_q232_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-233",
+        "images": [
+          "images/s33_q233_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-234",
+        "images": [
+          "images/s33_q234_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-235",
+        "images": [
+          "images/s33_q235_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-236",
+        "images": [
+          "images/s33_q236_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-237",
+        "images": [
+          "images/s33_q237_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-238",
+        "images": [
+          "images/s33_q238_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-239",
+        "images": [
+          "images/s33_q239_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-240",
+        "images": [
+          "images/s33_q240_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-241",
+        "images": [
+          "images/s33_q241_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-242",
+        "images": [
+          "images/s33_q242_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-243",
+        "images": [
+          "images/s33_q243_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-244",
+        "images": [
+          "images/s33_q244_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-245",
+        "images": [
+          "images/s33_q245_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-246",
+        "images": [
+          "images/s33_q246_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-247",
+        "images": [
+          "images/s33_q247_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-248",
+        "images": [
+          "images/s33_q248_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-249",
+        "images": [
+          "images/s33_q249_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-250",
+        "images": [
+          "images/s33_q250_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-251",
+        "images": [
+          "images/s33_q251_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-252",
+        "images": [
+          "images/s33_q252_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-253",
+        "images": [
+          "images/s33_q253_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-254",
+        "images": [
+          "images/s33_q254_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-255",
+        "images": [
+          "images/s33_q255_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-256",
+        "images": [
+          "images/s33_q256_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-257",
+        "images": [
+          "images/s33_q257_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-258",
+        "images": [
+          "images/s33_q258_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-259",
+        "images": [
+          "images/s33_q259_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-260",
+        "images": [
+          "images/s33_q260_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-261",
+        "images": [
+          "images/s33_q261_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-262",
+        "images": [
+          "images/s33_q262_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-263",
+        "images": [
+          "images/s33_q263_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-264",
+        "images": [
+          "images/s33_q264_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-265",
+        "images": [
+          "images/s33_q265_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-266",
+        "images": [
+          "images/s33_q266_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-267",
+        "images": [
+          "images/s33_q267_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-268",
+        "images": [
+          "images/s33_q268_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-269",
+        "images": [
+          "images/s33_q269_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-270",
+        "images": [
+          "images/s33_q270_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-271",
+        "images": [
+          "images/s33_q271_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-272",
+        "images": [
+          "images/s33_q272_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-273",
+        "images": [
+          "images/s33_q273_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-274",
+        "images": [
+          "images/s33_q274_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-275",
+        "images": [
+          "images/s33_q275_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-276",
+        "images": [
+          "images/s33_q276_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-277",
+        "images": [
+          "images/s33_q277_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-278",
+        "images": [
+          "images/s33_q278_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-279",
+        "images": [
+          "images/s33_q279_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-280",
+        "images": [
+          "images/s33_q280_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-281",
+        "images": [
+          "images/s33_q281_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-282",
+        "images": [
+          "images/s33_q282_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-283",
+        "images": [
+          "images/s33_q283_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-284",
+        "images": [
+          "images/s33_q284_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-285",
+        "images": [
+          "images/s33_q285_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-286",
+        "images": [
+          "images/s33_q286_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-287",
+        "images": [
+          "images/s33_q287_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-288",
+        "images": [
+          "images/s33_q288_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-289",
+        "images": [
+          "images/s33_q289_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-290",
+        "images": [
+          "images/s33_q290_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-291",
+        "images": [
+          "images/s33_q291_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-292",
+        "images": [
+          "images/s33_q292_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-293",
+        "images": [
+          "images/s33_q293_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-294",
+        "images": [
+          "images/s33_q294_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-295",
+        "images": [
+          "images/s33_q295_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-296",
+        "images": [
+          "images/s33_q296_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-297",
+        "images": [
+          "images/s33_q297_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-298",
+        "images": [
+          "images/s33_q298_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-299",
+        "images": [
+          "images/s33_q299_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-300",
+        "images": [
+          "images/s33_q300_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-301",
+        "images": [
+          "images/s33_q301_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-302",
+        "images": [
+          "images/s33_q302_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-303",
+        "images": [
+          "images/s33_q303_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-304",
+        "images": [
+          "images/s33_q304_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-305",
+        "images": [
+          "images/s33_q305_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-306",
+        "images": [
+          "images/s33_q306_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-307",
+        "images": [
+          "images/s33_q307_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-308",
+        "images": [
+          "images/s33_q308_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-309",
+        "images": [
+          "images/s33_q309_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-310",
+        "images": [
+          "images/s33_q310_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-311",
+        "images": [
+          "images/s33_q311_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-312",
+        "images": [
+          "images/s33_q312_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-313",
+        "images": [
+          "images/s33_q313_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-314",
+        "images": [
+          "images/s33_q314_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-315",
+        "images": [
+          "images/s33_q315_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-316",
+        "images": [
+          "images/s33_q316_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-317",
+        "images": [
+          "images/s33_q317_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-318",
+        "images": [
+          "images/s33_q318_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-319",
+        "images": [
+          "images/s33_q319_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-320",
+        "images": [
+          "images/s33_q320_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-321",
+        "images": [
+          "images/s33_q321_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-322",
+        "images": [
+          "images/s33_q322_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-323",
+        "images": [
+          "images/s33_q323_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-324",
+        "images": [
+          "images/s33_q324_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-325",
+        "images": [
+          "images/s33_q325_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-326",
+        "images": [
+          "images/s33_q326_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-327",
+        "images": [
+          "images/s33_q327_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-328",
+        "images": [
+          "images/s33_q328_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-329",
+        "images": [
+          "images/s33_q329_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-330",
+        "images": [
+          "images/s33_q330_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-331",
+        "images": [
+          "images/s33_q331_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-332",
+        "images": [
+          "images/s33_q332_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-333",
+        "images": [
+          "images/s33_q333_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-334",
+        "images": [
+          "images/s33_q334_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-338",
+        "images": [
+          "images/s33_q338_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-339",
+        "images": [
+          "images/s33_q339_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-340",
+        "images": [
+          "images/s33_q340_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-341",
+        "images": [
+          "images/s33_q341_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-342",
+        "images": [
+          "images/s33_q342_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-343",
+        "images": [
+          "images/s33_q343_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-344",
+        "images": [
+          "images/s33_q344_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-345",
+        "images": [
+          "images/s33_q345_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-346",
+        "images": [
+          "images/s33_q346_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-347",
+        "images": [
+          "images/s33_q347_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-348",
+        "images": [
+          "images/s33_q348_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-349",
+        "images": [
+          "images/s33_q349_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-350",
+        "images": [
+          "images/s33_q350_1.png"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-351",
+        "images": [
+          "images/s33_q351_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-352",
+        "images": [
+          "images/s33_q352_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-353",
+        "images": [
+          "images/s33_q353_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-354",
+        "images": [
+          "images/s33_q354_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-355",
+        "images": [
+          "images/s33_q355_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-356",
+        "images": [
+          "images/s33_q356_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "33-357",
+        "images": [
+          "images/s33_q357_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-1",
+        "images": [
+          "images/s34_q1_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-2",
+        "images": [
+          "images/s34_q2_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-3",
+        "images": [
+          "images/s34_q3_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-4",
+        "images": [
+          "images/s34_q4_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-5",
+        "images": [
+          "images/s34_q5_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-6",
+        "images": [
+          "images/s34_q6_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-7",
+        "images": [
+          "images/s34_q7_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-8",
+        "images": [
+          "images/s34_q8_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-9",
+        "images": [
+          "images/s34_q9_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-10",
+        "images": [
+          "images/s34_q10_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-11",
+        "images": [
+          "images/s34_q11_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-12",
+        "images": [
+          "images/s34_q12_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-13",
+        "images": [
+          "images/s34_q13_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-14",
+        "images": [
+          "images/s34_q14_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-15",
+        "images": [
+          "images/s34_q15_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-16",
+        "images": [
+          "images/s34_q16_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-17",
+        "images": [
+          "images/s34_q17_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-18",
+        "images": [
+          "images/s34_q18_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-19",
+        "images": [
+          "images/s34_q19_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-20",
+        "images": [
+          "images/s34_q20_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-21",
+        "images": [
+          "images/s34_q21_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-22",
+        "images": [
+          "images/s34_q22_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-23",
+        "images": [
+          "images/s34_q23_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-24",
+        "images": [
+          "images/s34_q24_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-25",
+        "images": [
+          "images/s34_q25_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-26",
+        "images": [
+          "images/s34_q26_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-27",
+        "images": [
+          "images/s34_q27_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-28",
+        "images": [
+          "images/s34_q28_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-29",
+        "images": [
+          "images/s34_q29_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-30",
+        "images": [
+          "images/s34_q30_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-34",
+        "images": [
+          "images/s34_q34_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      },
+      {
+        "id": "34-35",
+        "images": [
+          "images/s34_q35_1.jpeg"
+        ],
+        "method": "visually inspected in labeled local contact sheet"
+      }
+    ]
+  },
+  "no_image_decisions": [
+    "16.1-28",
+    "16.1-29",
+    "16.1-30",
+    "16.1-31",
+    "16.1-32",
+    "16.1-33",
+    "16.2-101",
+    "17-7",
+    "17-9",
+    "17-10",
+    "18-7",
+    "18-8",
+    "18-9",
+    "18-10",
+    "18-11",
+    "18-12",
+    "18-13",
+    "18-14",
+    "18-15",
+    "18-16",
+    "18-17",
+    "19-2",
+    "19-3",
+    "19-4",
+    "19-5",
+    "19-6",
+    "19-7",
+    "19-8",
+    "19-9",
+    "19-10",
+    "19-11",
+    "19-12",
+    "19-13",
+    "19-14",
+    "19-15",
+    "19-16",
+    "19-17",
+    "19-18",
+    "19-19",
+    "19-20",
+    "19-21",
+    "19-22",
+    "19-23",
+    "19-24",
+    "19-25",
+    "19-26",
+    "19-28",
+    "19-31",
+    "20-10",
+    "20-11",
+    "20-12",
+    "20-13",
+    "20-14",
+    "20-15",
+    "20-16",
+    "20-17",
+    "20-18",
+    "20-19",
+    "20-20",
+    "20-21",
+    "20-22",
+    "20-23",
+    "20-25",
+    "20-26",
+    "20-27",
+    "20-28",
+    "20-29",
+    "21-1",
+    "21-2",
+    "21-3",
+    "21-4",
+    "21-5",
+    "21-6",
+    "22-1",
+    "22-2",
+    "22-3",
+    "22-4",
+    "22-5",
+    "22-6",
+    "23-1",
+    "23-3",
+    "23-4",
+    "23-5",
+    "23-6",
+    "23-7",
+    "23-8",
+    "23-9",
+    "23-10",
+    "23-11",
+    "23-12",
+    "23-13",
+    "23-14",
+    "23-15",
+    "23-16",
+    "23-17",
+    "23-18",
+    "23-19",
+    "23-20",
+    "24-5",
+    "24-6",
+    "24-7",
+    "24-8",
+    "24-9",
+    "24-10",
+    "24-11",
+    "24-12",
+    "24-13",
+    "25-1",
+    "25-2",
+    "25-3",
+    "25-4",
+    "25-5",
+    "25-6",
+    "25-7",
+    "25-8",
+    "26-7",
+    "26-8",
+    "26-9",
+    "26-10",
+    "26-11",
+    "26-13",
+    "27-6",
+    "27-7",
+    "27-8",
+    "27-9",
+    "27-10",
+    "27-11",
+    "27-12",
+    "27-13",
+    "28-2",
+    "28-3",
+    "28-4",
+    "28-5",
+    "28-6",
+    "28-7",
+    "28-8",
+    "29-1",
+    "30-13",
+    "30-14",
+    "31-1",
+    "31-2",
+    "31-3",
+    "31-4",
+    "31-5",
+    "31-6",
+    "31-7",
+    "31-8",
+    "31-9",
+    "31-10",
+    "31-11",
+    "31-12",
+    "31-13",
+    "31-14",
+    "31-15",
+    "31-16",
+    "31-17",
+    "32-1",
+    "32-2",
+    "32-3",
+    "32-4",
+    "32-5",
+    "33-335",
+    "33-336",
+    "33-337",
+    "34-31",
+    "34-32",
+    "34-33"
+  ],
+  "issues": [
+    {
+      "id": "17-3",
+      "status": "needs_review",
+      "refs": [],
+      "rationale": "Траєкторію слід визначати за межею маршрутної смуги і положенням автомобіля.",
+      "reason": "Запитано білий автомобіль, але на офіційній схемі позначений інший автомобіль; відповідність траєкторії Б потребує ручної перевірки зображення."
+    },
+    {
+      "id": "21-9",
+      "status": "outside_pdr",
+      "refs": [],
+      "rationale": "Це порівняльна рекомендація щодо безпеки розташування крісла.",
+      "reason": "ПДР регулюють установлення дитячих систем, але не визначають середнє заднє сидіння як найбезпечніше."
+    }
+  ],
+  "notable_candidate_corrections": [
+    "16.1-17: signal priority rather than16.8",
+    "16.2-56/57: dirt-road versus paved-road priority",
+    "18-19: passengers of tram18.8, not children18.9",
+    "21-9: safest middle rear seat not specified in PDR",
+    "23-4: passenger towing23.9 rather than cargo22.2",
+    "30-7: orange rectangular dangerous-goods plate30.3д rather than diamond",
+    "33-129: right-hand priority16.12, not тупик sign",
+    "33-169: staggered side-road junctions1.23 group",
+    "33-211: definition1.10 road works",
+    "33-287: distance plate7.1, not zone-length7.2",
+    "34-29: actual diagram combined1.11, solid side facing driver"
+  ]
+}

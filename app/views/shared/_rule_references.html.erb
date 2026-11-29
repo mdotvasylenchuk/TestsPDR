@@ -1,0 +1,19 @@
+<% if (references = question.rule_references) %>
+  <aside class="rule-references mt-5 rounded-xl border border-slate-200 bg-slate-50 p-4 text-sm" aria-label="Пояснення та пункти ПДР">
+    <% if references.fetch("status") == "mapped" %>
+      <p class="font-bold">Пункти ПДР</p>
+      <p class="mt-2 text-slate-600"><%= references.fetch("rationale") %></p>
+      <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-2">
+        <% references.fetch("rules").each do |rule| %>
+          <li><%= link_to "#{rule.fetch('label')} · #{rule.fetch('publisher', 'Greenway')} ↗", rule.fetch("url"), class: "text-link", target: "_blank", rel: "noopener noreferrer", data: { turbo: false } %></li>
+        <% end %>
+      </ul>
+    <% elsif references.fetch("status") == "outside_pdr" %>
+      <p class="font-bold">Поза прямими нормами ПДР</p>
+      <p class="mt-2 text-slate-600"><%= references.fetch("reason") %></p>
+    <% else %>
+      <p class="font-bold">Прив’язка до ПДР потребує уточнення</p>
+      <p class="mt-2 text-slate-600"><%= references.fetch("reason") %></p>
+    <% end %>
+  </aside>
+<% end %>

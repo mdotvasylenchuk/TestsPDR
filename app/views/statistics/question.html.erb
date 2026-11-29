@@ -16,6 +16,7 @@
       <div class="<%= option.correct? ? 'answer-option answer-correct' : 'answer-option' %>"><span class="option-number"><%= option.position %></span><span><%= option.body %><% if option.correct? %><strong class="block mt-1 text-sm">Правильна відповідь</strong><% end %></span></div>
     <% end %>
   </div>
+  <%= render "shared/rule_references", question: @question %>
   <% if @question.needs_review? %><p class="review-tag mt-5">Відповідь у вихідному наборі потребує звірки зі сканом.</p><% end %>
 </article>
 <% if @practice_category && @question.section.question_source_id == current_source&.id %>

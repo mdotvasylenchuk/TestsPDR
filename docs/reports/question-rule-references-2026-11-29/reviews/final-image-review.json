@@ -1,0 +1,1023 @@
+{
+  "inspected": [
+    {
+      "id": "2-1",
+      "images": [
+        "images/s2_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "2-3",
+      "images": [
+        "images/s2_q3_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "2-4",
+      "images": [
+        "images/s2_q4_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "2-5",
+      "images": [
+        "images/s2_q5_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "2-6",
+      "images": [
+        "images/s2_q6_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "2-7",
+      "images": [
+        "images/s2_q7_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "2-8",
+      "images": [
+        "images/s2_q8_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "2-9",
+      "images": [
+        "images/s2_q9_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "2-35",
+      "images": [
+        "images/s2_q35_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "2-36",
+      "images": [
+        "images/s2_q36_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "2-37",
+      "images": [
+        "images/s2_q37_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "3-1",
+      "images": [
+        "images/s3_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-01.jpg contact-sheet cell"
+    },
+    {
+      "id": "3-2",
+      "images": [
+        "images/s3_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "3-3",
+      "images": [
+        "images/s3_q3_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "3-4",
+      "images": [
+        "images/s3_q4_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "3-5",
+      "images": [
+        "images/s3_q5_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "3-6",
+      "images": [
+        "images/s3_q6_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "3-7",
+      "images": [
+        "images/s3_q7_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell; additionally opened every original image at full native resolution"
+    },
+    {
+      "id": "3-15",
+      "images": [
+        "images/s3_q15_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "3-16",
+      "images": [
+        "images/s3_q16_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "4-1",
+      "images": [
+        "images/s4_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "4-2",
+      "images": [
+        "images/s4_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "4-3",
+      "images": [
+        "images/s4_q3_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "4-23",
+      "images": [
+        "images/s4_q23_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-02.jpg contact-sheet cell"
+    },
+    {
+      "id": "4-24",
+      "images": [
+        "images/s4_q24_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "4-25",
+      "images": [
+        "images/s4_q25_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "5-16",
+      "images": [
+        "images/s5_q16_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "6-1",
+      "images": [
+        "images/s6_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "6-15",
+      "images": [
+        "images/s6_q15_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "6-16",
+      "images": [
+        "images/s6_q16_1.png"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "6-17",
+      "images": [
+        "images/s6_q17_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "6-19",
+      "images": [
+        "images/s6_q19_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "6-20",
+      "images": [
+        "images/s6_q20_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "6-21",
+      "images": [
+        "images/s6_q21_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "6-22",
+      "images": [
+        "images/s6_q22_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "7-1",
+      "images": [
+        "images/s7_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-03.jpg contact-sheet cell"
+    },
+    {
+      "id": "8.2-1",
+      "images": [
+        "images/s8-2_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "8.2-2",
+      "images": [
+        "images/s8-2_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "8.2-3",
+      "images": [
+        "images/s8-2_q3_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-1",
+      "images": [
+        "images/s9_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-2",
+      "images": [
+        "images/s9_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-3",
+      "images": [
+        "images/s9_q3_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-4",
+      "images": [
+        "images/s9_q4_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-5",
+      "images": [
+        "images/s9_q5_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-6",
+      "images": [
+        "images/s9_q6_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-7",
+      "images": [
+        "images/s9_q7_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-8",
+      "images": [
+        "images/s9_q8_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell; additionally opened every original image at full native resolution"
+    },
+    {
+      "id": "9-9",
+      "images": [
+        "images/s9_q9_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-04.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-10",
+      "images": [
+        "images/s9_q10_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-11",
+      "images": [
+        "images/s9_q11_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "9-60",
+      "images": [
+        "images/s9_q60_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-1",
+      "images": [
+        "images/s11_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-2",
+      "images": [
+        "images/s11_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-3",
+      "images": [
+        "images/s11_q3_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-4",
+      "images": [
+        "images/s11_q4_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-5",
+      "images": [
+        "images/s11_q5_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-6",
+      "images": [
+        "images/s11_q6_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-7",
+      "images": [
+        "images/s11_q7_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-8",
+      "images": [
+        "images/s11_q8_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-9",
+      "images": [
+        "images/s11_q9_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-05.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-10",
+      "images": [
+        "images/s11_q10_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-11",
+      "images": [
+        "images/s11_q11_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-12",
+      "images": [
+        "images/s11_q12_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-13",
+      "images": [
+        "images/s11_q13_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell; additionally opened every original image at full native resolution"
+    },
+    {
+      "id": "11-14",
+      "images": [
+        "images/s11_q14_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-15",
+      "images": [
+        "images/s11_q15_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-16",
+      "images": [
+        "images/s11_q16_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "11-17",
+      "images": [
+        "images/s11_q17_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-1",
+      "images": [
+        "images/s12_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-2",
+      "images": [
+        "images/s12_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-4",
+      "images": [
+        "images/s12_q4_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-5",
+      "images": [
+        "images/s12_q5_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-06.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-6",
+      "images": [
+        "images/s12_q6_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-7",
+      "images": [
+        "images/s12_q7_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-8",
+      "images": [
+        "images/s12_q8_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-9",
+      "images": [
+        "images/s12_q9_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-10",
+      "images": [
+        "images/s12_q10_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-11",
+      "images": [
+        "images/s12_q11_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-12",
+      "images": [
+        "images/s12_q12_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-13",
+      "images": [
+        "images/s12_q13_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-14",
+      "images": [
+        "images/s12_q14_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-15",
+      "images": [
+        "images/s12_q15_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-16",
+      "images": [
+        "images/s12_q16_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-17",
+      "images": [
+        "images/s12_q17_1.png"
+      ],
+      "method": "Visually opened final-images-sheet-07.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-18",
+      "images": [
+        "images/s12_q18_1.png"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-19",
+      "images": [
+        "images/s12_q19_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-20",
+      "images": [
+        "images/s12_q20_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-39",
+      "images": [
+        "images/s12_q39_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "12-41",
+      "images": [
+        "images/s12_q41_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "13-1",
+      "images": [
+        "images/s13_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "13-2",
+      "images": [
+        "images/s13_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "13-3",
+      "images": [
+        "images/s13_q3_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "13-4",
+      "images": [
+        "images/s13_q4_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "13-5",
+      "images": [
+        "images/s13_q5_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "13-6",
+      "images": [
+        "images/s13_q6_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "13-7",
+      "images": [
+        "images/s13_q7_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-08.jpg contact-sheet cell"
+    },
+    {
+      "id": "13-8",
+      "images": [
+        "images/s13_q8_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "37-1",
+      "images": [
+        "images/s37_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "41-1",
+      "images": [
+        "images/s41_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "41-2",
+      "images": [
+        "images/s41_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "42-1",
+      "images": [
+        "images/s42_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "42-2",
+      "images": [
+        "images/s42_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "42-3",
+      "images": [
+        "images/s42_q3_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "42-4",
+      "images": [
+        "images/s42_q4_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "43-1",
+      "images": [
+        "images/s43_q1_1.jpeg",
+        "images/s43_q1_2.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell; additionally opened every original image at full native resolution"
+    },
+    {
+      "id": "44-1",
+      "images": [
+        "images/s44_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "44-2",
+      "images": [
+        "images/s44_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "44-3",
+      "images": [
+        "images/s44_q3_1.png"
+      ],
+      "method": "Visually opened final-images-sheet-09.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-1",
+      "images": [
+        "images/s45_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-2",
+      "images": [
+        "images/s45_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-3",
+      "images": [
+        "images/s45_q3_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-11",
+      "images": [
+        "images/s45_q11_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-12",
+      "images": [
+        "images/s45_q12_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-13",
+      "images": [
+        "images/s45_q13_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-14",
+      "images": [
+        "images/s45_q14_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-15",
+      "images": [
+        "images/s45_q15_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-16",
+      "images": [
+        "images/s45_q16_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-17",
+      "images": [
+        "images/s45_q17_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-18",
+      "images": [
+        "images/s45_q18_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-19",
+      "images": [
+        "images/s45_q19_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-10.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-20",
+      "images": [
+        "images/s45_q20_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-21",
+      "images": [
+        "images/s45_q21_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-22",
+      "images": [
+        "images/s45_q22_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-23",
+      "images": [
+        "images/s45_q23_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-24",
+      "images": [
+        "images/s45_q24_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-25",
+      "images": [
+        "images/s45_q25_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-26",
+      "images": [
+        "images/s45_q26_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-27",
+      "images": [
+        "images/s45_q27_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-28",
+      "images": [
+        "images/s45_q28_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-29",
+      "images": [
+        "images/s45_q29_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-30",
+      "images": [
+        "images/s45_q30_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-31",
+      "images": [
+        "images/s45_q31_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-11.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-32",
+      "images": [
+        "images/s45_q32_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-12.jpg contact-sheet cell"
+    },
+    {
+      "id": "45-33",
+      "images": [
+        "images/s45_q33_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-12.jpg contact-sheet cell"
+    },
+    {
+      "id": "49-1",
+      "images": [
+        "images/s49_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-12.jpg contact-sheet cell"
+    },
+    {
+      "id": "51-1",
+      "images": [
+        "images/s51_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-12.jpg contact-sheet cell; additionally opened every original image at full native resolution"
+    },
+    {
+      "id": "53-1",
+      "images": [
+        "images/s53_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-12.jpg contact-sheet cell"
+    },
+    {
+      "id": "55-1",
+      "images": [
+        "images/s55_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-12.jpg contact-sheet cell"
+    },
+    {
+      "id": "55-2",
+      "images": [
+        "images/s55_q2_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-12.jpg contact-sheet cell"
+    },
+    {
+      "id": "55-3",
+      "images": [
+        "images/s55_q3_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-12.jpg contact-sheet cell"
+    },
+    {
+      "id": "57-1",
+      "images": [
+        "images/s57_q1_1.jpeg"
+      ],
+      "method": "Visually opened final-images-sheet-12.jpg contact-sheet cell"
+    }
+  ],
+  "proposed_changes": [
+    {
+      "id": "9-8",
+      "status": "mapped",
+      "refs": [
+        "9:2_a",
+        "9:3"
+      ],
+      "rationale": "Перед початком руху водій подає сигнал відповідним світловим покажчиком повороту. Сигнали рукою застосовують за відсутності або несправності покажчиків.",
+      "reason": null,
+      "explanation": "На оригіналі s9_q8_1.jpeg у правильному малюнку 1 автомобіль починає рух від правого краю з увімкненим лівим покажчиком; малюнки 2–3 демонструють підняту руку. Єдине попереднє посилання 9:3 пояснює ручні сигнали, але не обов’язок увімкнути покажчик перед початком руху. Додати 9:2_a, залишивши 9:3 для пояснення відмінності ручного сигналу."
+    },
+    {
+      "id": "51-1",
+      "status": "mapped",
+      "refs": [
+        "15:9_z"
+      ],
+      "rationale": "Зупинка заборонена там, де транспортний засіб закриває від інших водіїв дорожні знаки.",
+      "reason": null,
+      "explanation": "Оригінал s51_q1_1.jpeg показує вантажівку перед знаком «Зупинку заборонено», що закриває цей знак від водія позаду. Пішохідного переходу на зображенні немає. Попереднє 15:9_h і пояснення про близькість переходу не відповідають рисунку; застосовується 15:9_z (п.15.9 з))."
+    }
+  ],
+  "notes": [
+    "All 141 questions and all 142 associated images were visually inspected; the first 43-1 image was overwritten in the contact-sheet helper, so both 43-1 originals were opened separately.",
+    "No production files or source grading were changed.",
+    "3-7 original confirms blue and red beacons; existing 3:2 contains the compulsory stop provision and remains correct.",
+    "11-13 original confirms tractor with 40 km/h plate on a road with three same-direction lanes; existing 11:6 explicitly covers tractors and remains applicable.",
+    "12-4 image is only the road-for-motor-vehicles sign; it does not establish a dividing strip, so existing needs_review remains appropriate.",
+    "All other image comparisons yielded no additional proposed association changes."
+  ]
+}

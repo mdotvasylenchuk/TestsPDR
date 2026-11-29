@@ -1,0 +1,682 @@
+[
+  {
+    "old_key": "12:10_1",
+    "replacement_key": "rada:n526",
+    "anchor": "n526",
+    "label": "ПДР 12.10-1",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "12:10_2",
+    "replacement_key": "rada:n531",
+    "anchor": "n531",
+    "label": "ПДР 12.10-2",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "12:7",
+    "replacement_key": "rada:n514",
+    "anchor": "n514",
+    "label": "ПДР 12.7",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "14:6_d",
+    "replacement_key": "rada:n560",
+    "anchor": "n560",
+    "label": "ПДР 14.6 д)",
+    "reason": "Same short wording as9.8д; selected correct14.6д in context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "1:10_pasazhyr",
+    "replacement_key": "rada:n1341",
+    "anchor": "n1341",
+    "label": "ПДР 1.10 — пасажир",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "1:pishohidniy-perehid",
+    "replacement_key": "rada:n1347",
+    "anchor": "n1347",
+    "label": "ПДР 1.10 — пішохідний перехід (межі)",
+    "reason": "Definition contains transition boundaries; nextn1348 contains regulated definition.",
+    "text_match_score": 0.666
+  },
+  {
+    "old_key": "1:rozdilyuvalna-smugha",
+    "replacement_key": "rada:n1355",
+    "anchor": "n1355",
+    "label": "ПДР 1.10 — розділювальна смуга (використання)",
+    "reason": "Full definition contains the additional usage paragraph.",
+    "text_match_score": 0.653
+  },
+  {
+    "old_key": "20:8",
+    "replacement_key": "rada:n675",
+    "anchor": "n675",
+    "label": "ПДР 20.8",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "21:11_v",
+    "replacement_key": "rada:n699",
+    "anchor": "n699",
+    "label": "ПДР 21.11 в)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "21:9",
+    "replacement_key": "rada:n692",
+    "anchor": "n692",
+    "label": "ПДР 21.9",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 0.773
+  },
+  {
+    "old_key": "22:3",
+    "replacement_key": "rada:n704",
+    "anchor": "n704",
+    "label": "ПДР 22.3",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "22:3_b",
+    "replacement_key": "rada:n706",
+    "anchor": "n706",
+    "label": "ПДР 22.3 б)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "22:3_h",
+    "replacement_key": "rada:n708",
+    "anchor": "n708",
+    "label": "ПДР 22.3 г)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "23:10_g",
+    "replacement_key": "rada:n735",
+    "anchor": "n735",
+    "label": "ПДР 23.10 ґ)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "25:3",
+    "replacement_key": "rada:n759",
+    "anchor": "n759",
+    "label": "ПДР 25.3",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "26:2_h",
+    "replacement_key": "rada:n769",
+    "anchor": "n769",
+    "label": "ПДР 26.2 г)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "27:2_g",
+    "replacement_key": "rada:n780",
+    "anchor": "n780",
+    "label": "ПДР 27.2 ґ)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "2:13",
+    "replacement_key": "rada:n204",
+    "anchor": "n204",
+    "label": "ПДР 2.13",
+    "reason": "Age table starts here; following paragraphs list all categories.",
+    "text_match_score": 0.547
+  },
+  {
+    "old_key": "2:13_t",
+    "replacement_key": "rada:n219",
+    "anchor": "n219",
+    "label": "ПДР 2.13 — Т",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "2:14_a",
+    "replacement_key": "rada:n222",
+    "anchor": "n222",
+    "label": "ПДР 2.14 а)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "2:3_g",
+    "replacement_key": "rada:n140",
+    "anchor": "n140",
+    "label": "ПДР 2.3 ґ)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "2:3_je",
+    "replacement_key": "rada:n146",
+    "anchor": "n146",
+    "label": "ПДР 2.3 є)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "2:7",
+    "replacement_key": "rada:n163",
+    "anchor": "n163",
+    "label": "ПДР 2.7",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "30:3_v_dity",
+    "replacement_key": "rada:n811",
+    "anchor": "n811",
+    "label": "ПДР 30.3 в) «Діти»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "31:4_3_prymitka_1",
+    "replacement_key": "rada:n869",
+    "anchor": "n869",
+    "label": "ПДР 31.4.3 — примітка 1",
+    "reason": "Anchor on notes heading immediately preceding the unanchored first note.",
+    "text_match_score": 0.36
+  },
+  {
+    "old_key": "31:4_5_e",
+    "replacement_key": "rada:n881",
+    "anchor": "n881",
+    "label": "ПДР 31.4.5 е)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "31:4_6_a",
+    "replacement_key": "rada:n884",
+    "anchor": "n884",
+    "label": "ПДР 31.4.6 а)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "31:4_7_b",
+    "replacement_key": "rada:n889",
+    "anchor": "n889",
+    "label": "ПДР 31.4.7 б)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "31:4_7_d",
+    "replacement_key": "rada:n894",
+    "anchor": "n894",
+    "label": "ПДР 31.4.7 д)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "31:4_7_je",
+    "replacement_key": "rada:n897",
+    "anchor": "n897",
+    "label": "ПДР 31.4.7 є)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 0.998
+  },
+  {
+    "old_key": "31:6_a",
+    "replacement_key": "rada:n913",
+    "anchor": "n913",
+    "label": "ПДР 31.6 а)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "31:6_v",
+    "replacement_key": "rada:n915",
+    "anchor": "n915",
+    "label": "ПДР 31.6 в)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "32:1_v",
+    "replacement_key": "rada:n1832",
+    "anchor": "n1832",
+    "label": "ПДР 32.1 в)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "32:3",
+    "replacement_key": "rada:n1838",
+    "anchor": "n1838",
+    "label": "ПДР 32.3",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "34:25_rozvidnyj-mist",
+    "replacement_key": "rada:n1999",
+    "anchor": "n1999",
+    "label": "ПДР 33 — знак 1.25 «Розвідний міст»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "34:35_pereghin-hudoby",
+    "replacement_key": "rada:n2009",
+    "anchor": "n2009",
+    "label": "ПДР 33 — знак 1.35 «Перегін худоби»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "34:38_zatory-v-dorojnomu-rusi",
+    "replacement_key": "rada:n2012",
+    "anchor": "n2012",
+    "label": "ПДР 33 — знак 1.38 «Затори в дорожньому русі»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "36:26_kinec-zaborony-obonu",
+    "replacement_key": "rada:n2071",
+    "anchor": "n2071",
+    "label": "ПДР 33 — знак 3.26 «Кінець заборони обгону»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "36:28_kinec-zaboroni-obgonu-vantajnym-avtomobilyam",
+    "replacement_key": "rada:n2073",
+    "anchor": "n2073",
+    "label": "ПДР 33 — знак 3.28 «Кінець заборони обгону вантажним автомобілям»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "36:32_kinec-zony-obmejennya-maksymalnoyi-shvydkosti",
+    "replacement_key": "rada:n2077",
+    "anchor": "n2077",
+    "label": "ПДР 33 — знак 3.32 «Кінець зони обмеження максимальної швидкості»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "36:33_podachy-zvukovogho-syghnalu-zaboroneno",
+    "replacement_key": "rada:n2078",
+    "anchor": "n2078",
+    "label": "ПДР 33 — знак 3.33 «Подачу звукового сигналу заборонено»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "36:40_mytnycya",
+    "replacement_key": "rada:n2086",
+    "anchor": "n2086",
+    "label": "ПДР 33 — знак 3.40 «Митниця»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "36:44_rukh-zaznachenykh-transportnykh-zasobiv-zaboroneno",
+    "replacement_key": "rada:n2091",
+    "anchor": "n2091",
+    "label": "ПДР 33 — знак 3.44 «Рух зазначених транспортних засобів заборонено»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:12_kinec-smugy-dlya-ruhu-marshrutnyh-transportnyh-zasobiv",
+    "replacement_key": "rada:n2159",
+    "anchor": "n2159",
+    "label": "ПДР 33 — знак 5.12 «Кінець смуги для руху маршрутних транспортних засобів»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:14_kinec-dorogy-z-reversyvnym-ruhom",
+    "replacement_key": "rada:n2161",
+    "anchor": "n2161",
+    "label": "ПДР 33 — знак 5.14 «Кінець дороги з реверсивним рухом»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:28_smuga-ruhu-dlya-avariynoyi-zupynky",
+    "replacement_key": "rada:n2178",
+    "anchor": "n2178",
+    "label": "ПДР 33 — знак 5.28 «Смуга руху для аварійної зупинки»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:2_kinec-avtomagistrali",
+    "replacement_key": "rada:n2145",
+    "anchor": "n2145",
+    "label": "ПДР 33 — знак 5.2 «Кінець автомагістралі»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:40_1_pidzemnyj-pishohidnyj-perehid",
+    "replacement_key": "rada:n2190",
+    "anchor": "n2190",
+    "label": "ПДР 33 — знак 5.40.1 і 5.40.2 «Підземний пішохідний перехід»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:41_1_nadzemnyj-pishohidnyj-perehid",
+    "replacement_key": "rada:n2191",
+    "anchor": "n2191",
+    "label": "ПДР 33 — знак 5.41.1 і 5.41.2 «Надземний пішохідний перехід»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:5_24_minimalna-shvydkist-na-riznykh-smuhakh-rukhu",
+    "replacement_key": "rada:n2174",
+    "anchor": "n2174",
+    "label": "ПДР 33 — знак 5.24 «Мінімальна швидкість на різних смугах руху»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:5_25_minimalna-shvydkist-na-smuzi-rukhu",
+    "replacement_key": "rada:n2175",
+    "anchor": "n2175",
+    "label": "ПДР 33 — знак 5.25 «Мінімальна швидкість на смузі руху»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:6_kinec-dorogy-z-odnostoronnim-ruhom",
+    "replacement_key": "rada:n2149",
+    "anchor": "n2149",
+    "label": "ПДР 33 — знак 5.6 «Кінець дороги з одностороннім рухом»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:72_zaliznichniy-vokzal-chy-zupynky-poyizdiv",
+    "replacement_key": "rada:n2240",
+    "anchor": "n2240",
+    "label": "ПДР 33 — знак 5.72 «Залізничний вокзал чи пункт зупинки поїздів»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "38:9_kinec-dorogy-iz-smughoyu-dlya-ruhu-marshrutnyh-transportnyh-zasobiv",
+    "replacement_key": "rada:n2152",
+    "anchor": "n2152",
+    "label": "ПДР 33 — знак 5.9 «Кінець дороги із смугою для руху маршрутних транспортних засобів»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "39:6_7_5_avtozapravni-ta-elektrozaryadni-stantsiyi",
+    "replacement_key": "rada:n2293",
+    "anchor": "n2293",
+    "label": "ПДР 33 — знак 6.7.5 «Автозаправні та електрозарядні станції»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "40:10_kilkist-povorotiv",
+    "replacement_key": "rada:n2336",
+    "anchor": "n2336",
+    "label": "ПДР 33 — знак 7.10 «Кількість поворотів»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 0.994
+  },
+  {
+    "old_key": "40:11_poromna-pereprava",
+    "replacement_key": "rada:n2337",
+    "anchor": "n2337",
+    "label": "ПДР 33 — знак 7.11 «Поромна переправа»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 0.984
+  },
+  {
+    "old_key": "40:7_25_ostrivets-bezpeky",
+    "replacement_key": "rada:n2352",
+    "anchor": "n2352",
+    "label": "ПДР 33 — знак 7.25 «Острівець безпеки»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "40:7_28vyd-hromads-koho-transportu",
+    "replacement_key": "rada:n2356",
+    "anchor": "n2356",
+    "label": "ПДР 33 — знак 7.28.1-7.28.4 «Вид громадського транспорту»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "40:9_smuga-ruhu",
+    "replacement_key": "rada:n2335",
+    "anchor": "n2335",
+    "label": "ПДР 33 — знак 7.9 «Смуга руху»",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "42:1_26",
+    "replacement_key": "rada:n2403",
+    "anchor": "n2403",
+    "label": "ПДР 34 — розмітка 1.26",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "42:2_1",
+    "replacement_key": "rada:n2429",
+    "anchor": "n2429",
+    "label": "ПДР 34 — розмітка 2.1.1 - 2.1.6",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 0.952
+  },
+  {
+    "old_key": "42:31",
+    "replacement_key": "rada:n2410",
+    "anchor": "n2410",
+    "label": "ПДР 34 — розмітка 1.31",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "4:16_b",
+    "replacement_key": "rada:n269",
+    "anchor": "n269",
+    "label": "ПДР 4.16 б)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "5:2_a",
+    "replacement_key": "rada:n273",
+    "anchor": "n273",
+    "label": "ПДР 5.2 а)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "5:3_b",
+    "replacement_key": "rada:n282",
+    "anchor": "n282",
+    "label": "ПДР 5.3 б)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "5:5_a",
+    "replacement_key": "rada:n287",
+    "anchor": "n287",
+    "label": "ПДР 5.5 а)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "5:5_b",
+    "replacement_key": "rada:n288",
+    "anchor": "n288",
+    "label": "ПДР 5.5 б)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "5:5_v",
+    "replacement_key": "rada:n289",
+    "anchor": "n289",
+    "label": "ПДР 5.5 в)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "7:3",
+    "replacement_key": "rada:n311",
+    "anchor": "n311",
+    "label": "ПДР 7.3",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "7:4",
+    "replacement_key": "rada:n312",
+    "anchor": "n312",
+    "label": "ПДР 7.4",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "7:7_g",
+    "replacement_key": "rada:n321",
+    "anchor": "n321",
+    "label": "ПДР 7.7 ґ)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "8:4_g",
+    "replacement_key": "rada:n336",
+    "anchor": "n336",
+    "label": "ПДР 8.4 ґ)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "8:4_h",
+    "replacement_key": "rada:n335",
+    "anchor": "n335",
+    "label": "ПДР 8.4 г)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "8:7_6",
+    "replacement_key": "rada:n385",
+    "anchor": "n385",
+    "label": "ПДР 8.7.6",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "8:9_v",
+    "replacement_key": "rada:n1820",
+    "anchor": "n1820",
+    "label": "ПДР 8.9 в)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "9:11",
+    "replacement_key": "rada:n454",
+    "anchor": "n454",
+    "label": "ПДР 9.11",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "9:11_b",
+    "replacement_key": "rada:n456",
+    "anchor": "n456",
+    "label": "ПДР 9.11 б)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "9:12",
+    "replacement_key": "rada:n457",
+    "anchor": "n457",
+    "label": "ПДР 9.12",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "9:8_a",
+    "replacement_key": "rada:n433",
+    "anchor": "n433",
+    "label": "ПДР 9.8 а)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "9:8_v",
+    "replacement_key": "rada:n435",
+    "anchor": "n435",
+    "label": "ПДР 9.8 в)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "9:9",
+    "replacement_key": "rada:n442",
+    "anchor": "n442",
+    "label": "ПДР 9.9",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "9:9_e",
+    "replacement_key": "rada:n450",
+    "anchor": "n450",
+    "label": "ПДР 9.9 е)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "9:9_g",
+    "replacement_key": "rada:n448",
+    "anchor": "n448",
+    "label": "ПДР 9.9 ґ)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  },
+  {
+    "old_key": "9:9_v",
+    "replacement_key": "rada:n446",
+    "anchor": "n446",
+    "label": "ПДР 9.9 в)",
+    "reason": "Statutory paragraph matched and reviewed in its clause/sign context.",
+    "text_match_score": 1.0
+  }
+]

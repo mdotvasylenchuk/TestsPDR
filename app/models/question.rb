@@ -14,4 +14,8 @@ class Question < ApplicationRecord
   def correct_option
     answer_options.detect(&:correct?)
   end
+
+  def rule_references
+    Pdr::RuleReferences.for(self)
+  end
 end

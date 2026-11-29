@@ -1,0 +1,198 @@
+{
+  "checked_on": "2026-11-29",
+  "sample_not_full_crawl": true,
+  "results": [
+    {
+      "key": "1:10_tramvajna-kolija",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-1/punkt-10_tramvajna-kolija",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-1/punkt-10_tramvajna-kolija",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Загальні положення, 1.10. пункт трамвайна колія"
+    },
+    {
+      "key": "8:9_h",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-8/punkt-9_h",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-8/punkt-9_h",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Регулювання дорожнього руху, 8.9. пункт г"
+    },
+    {
+      "key": "9:8_d",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-9/punkt-8_d",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-9/punkt-8_d",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Попереджувальні сигнали, 9.8. пункт д"
+    },
+    {
+      "key": "11:88",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-11/punkt-88",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-11/punkt-88",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Розташування транспортних засобів на дорозі, пункт 11.8"
+    },
+    {
+      "key": "11:8-1",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-11/punkt-8-1",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-11/punkt-8-1",
+      "selected_route_matches": false,
+      "headline": null
+    },
+    {
+      "key": "23:2_b",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-23/punkt-2_b",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-23/punkt-2_b",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Буксирування та експлуатація транспортних составів, 23.2. пункт б"
+    },
+    {
+      "key": "23:3",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-23/punkt-3",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-23/punkt-3",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Буксирування та експлуатація транспортних составів, пункт 23.3"
+    },
+    {
+      "key": "31:4-7-je",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-31/punkt-4-7-je",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-31/punkt-4-7-je",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Технічний стан транспортних засобів та їх обладнання, 31.4.7. пункт є"
+    },
+    {
+      "key": "31:je",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-31/punkt-je",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-31/punkt-je",
+      "selected_route_matches": false,
+      "headline": null
+    },
+    {
+      "key": "2:1_b",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-2/punkt-1_b",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-2/punkt-1_b",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Обов’язки і права водіїв механічних транспортних засобів, 2.1. пункт б"
+    },
+    {
+      "key": "6:2",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-6/punkt-2",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-6/punkt-2",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Вимоги до велосипедистів, пункт 6.2"
+    },
+    {
+      "key": "12:1",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-12/punkt-1",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-12/punkt-1",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Швидкість руху, пункт 12.1"
+    },
+    {
+      "key": "15:1",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-15/punkt-1",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-15/punkt-1",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Зупинка і стоянка, пункт 15.1"
+    },
+    {
+      "key": "16:1",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-16/punkt-1",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-16/punkt-1",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Проїзд перехресть, пункт 16.1"
+    },
+    {
+      "key": "21:1",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-21/punkt-1",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-21/punkt-1",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Перевезення пасажирів, пункт 21.1"
+    },
+    {
+      "key": "30:1",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-30/punkt-1",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-30/punkt-1",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Номерні, розпізнавальні знаки, написи і позначення, пункт 30.1"
+    },
+    {
+      "key": "34:2_nebezpechnyj-povorot-livoruch",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-34/punkt-2_nebezpechnyj-povorot-livoruch",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-34/punkt-2_nebezpechnyj-povorot-livoruch",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Попереджувальні знаки, пункт 1.2 «Небезпечний поворот ліворуч»"
+    },
+    {
+      "key": "35:1_daty-dorogu",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-35/punkt-1_daty-dorogu",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-35/punkt-1_daty-dorogu",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Знаки пріоритету, пункт 2.1 «Дати дорогу»"
+    },
+    {
+      "key": "36:1_ruh-zaboroneno",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-36/punkt-1_ruh-zaboroneno",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-36/punkt-1_ruh-zaboroneno",
+      "selected_route_matches": true,
+      "headline": "Знак «Рух заборонено» (3.1): винятки та відповідальність за порушення"
+    },
+    {
+      "key": "37:6_ruh-pravoruch-abo-livoruch",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-37/punkt-6_ruh-pravoruch-abo-livoruch",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-37/punkt-6_ruh-pravoruch-abo-livoruch",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Наказові знаки, пункт 4.6 «Рух праворуч або ліворуч»"
+    },
+    {
+      "key": "38:1_avtomaghistral",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-38/punkt-1_avtomaghistral",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-38/punkt-1_avtomaghistral",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Інформаційно-вказівні знаки, пункт 5.1 «Автомагістраль»"
+    },
+    {
+      "key": "39:7_1-_avtozapravni-stanciyi",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-39/punkt-7_1-_avtozapravni-stanciyi",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-39/punkt-7_1-_avtozapravni-stanciyi",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Знаки сервісу, пункт 6.7.1, 6.7.2, 6.7.4 «Автозаправні станції»"
+    },
+    {
+      "key": "40:1_1_vidstan-do-objekta",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-40/punkt-1_1_vidstan-do-objekta",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-40/punkt-1_1_vidstan-do-objekta",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Таблички до дорожніх знаків, пункт 7.1.1-7.1.4 «Відстань до об’єкта»"
+    },
+    {
+      "key": "42:opis-gorizontalnoi-rozmitki-1",
+      "url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-42/punkt-opis-gorizontalnoi-rozmitki-1",
+      "status": 200,
+      "final_url": "https://green-way.com.ua/uk/dovidniki/pdr-slider/rozdil-42/punkt-opis-gorizontalnoi-rozmitki-1",
+      "selected_route_matches": true,
+      "headline": "ПДР України, розділ Дорожня розмітка, пункт Опис горизонтальної розмітки"
+    }
+  ]
+}

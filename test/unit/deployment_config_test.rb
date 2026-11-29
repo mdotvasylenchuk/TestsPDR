@@ -3,6 +3,7 @@ require_relative "../../config/environment"
 require "minitest/autorun"
 require "yaml"
 require "erb"
+require "active_record/database_configurations"
 
 class DeploymentConfigTest < Minitest::Test
   def test_render_blueprint_provisions_only_one_free_web_service

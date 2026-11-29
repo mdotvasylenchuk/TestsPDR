@@ -1,4 +1,11 @@
 namespace :pdr do
+  desc "Validate complete question-to-rule coverage and Greenway URLs offline (does not change the database)"
+  task audit_rule_references: :environment do
+    puts JSON.pretty_generate(Pdr::RuleReferences.new.validate!)
+  rescue Pdr::RuleReferences::Invalid => error
+    abort "Перевірку прив’язок зупинено: #{error.message}"
+  end
+
   desc "Preview official PDF corrections; APPLY=1 applies them transactionally without changing history"
   task correct_official_answers: :environment do
     apply = ENV["APPLY"] == "1"

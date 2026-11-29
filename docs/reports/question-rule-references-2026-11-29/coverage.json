@@ -1,0 +1,18 @@
+{
+  "questions": 2332,
+  "illustrated_questions": 1166,
+  "image_references": 1168,
+  "visually_reviewed_illustrated_questions": 1166,
+  "missing_image_review_ids": [],
+  "statuses": {
+    "mapped": 1864,
+    "needs_review": 7,
+    "outside_pdr": 461
+  },
+  "questions_with_multiple_rules": 462,
+  "linked_pages": 732,
+  "publishers": {
+    "Greenway": 644,
+    "Верховна Рада України": 88
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "fetched_on": "2026-11-29",
+  "sections": [
+    {
+      "site_section": "1",
+      "title": "1. Загальні положення",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-1",
+      "html_sha256": "58b7e81a1e847d01d479df5dc0c99ab5894bba885920822fe970f229a70e90da"
+    },
+    {
+      "site_section": "10",
+      "title": "10. Початок руху та зміна його напрямку",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-10",
+      "html_sha256": "fae53d3a54a3f6428cf6c1d31a67bf9d52d76f6af679ac2c01c9136496289523"
+    },
+    {
+      "site_section": "11",
+      "title": "11. Розташування транспортних засобів на дорозі",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-11",
+      "html_sha256": "498b9bd7507966dd11cc6f75ed78c16f44df6f649a52810ea565c18a2015b12b"
+    },
+    {
+      "site_section": "12",
+      "title": "12. Швидкість руху",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-12",
+      "html_sha256": "202934cd75effc19b53aeb490e4864ac618e6fa670c345a423392d304285277b"
+    },
+    {
+      "site_section": "13",
+      "title": "13. Дистанція, інтервал, зустрічний роз’їзд",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-13",
+      "html_sha256": "393ddb5a0a9b0d558d523ec7e177e6cfd09b825e91bb149d56a53bba510a1642"
+    },
+    {
+      "site_section": "14",
+      "title": "14. Обгін",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-14",
+      "html_sha256": "fd8f8923344297ffa8aeef70af77ae20d2f351ae032e810f2e5254557235ae62"
+    },
+    {
+      "site_section": "15",
+      "title": "15. Зупинка і стоянка",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-15",
+      "html_sha256": "703190d4f06ba798ff9011f6d31078466cebdc21dd82f63eee1ff2b708c38250"
+    },
+    {
+      "site_section": "16",
+      "title": "16. Проїзд перехресть",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-16",
+      "html_sha256": "c1cd47145e7037d1804bb7b5be9d1438b5b20e023ec4d4ba9ce090bef839d3cb"
+    },
+    {
+      "site_section": "17",
+      "title": "17. Перевага маршрутних транспортних засобів",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-17",
+      "html_sha256": "c6cfe2bc98dcbc40ad314b99b2efc1440bfefa0b36dadf95f234e57fe603ee70"
+    },
+    {
+      "site_section": "18",
+      "title": "18. Проїзд пішохідних переходів і зупинок транспортних засобів",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-18",
+      "html_sha256": "7c4f283731cbed1e3563352ad50f648758d097806610240238c63eda1a5559fe"
+    },
+    {
+      "site_section": "19",
+      "title": "19. Користування зовнішніми світловими приладами",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-19",
+      "html_sha256": "2f3685fd186e2484a44b4afd692154a91f021875a9b2aa82da2797228213d462"
+    },
+    {
+      "site_section": "2",
+      "title": "2. Обов’язки і права водіїв механічних транспортних засобів",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-2",
+      "html_sha256": "85ec6fc234f401e5dc0e84d1e49be4b968199dd36b7e61e25992dda3aa1870ae"
+    },
+    {
+      "site_section": "20",
+      "title": "20. Рух через залізничні переїзди",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-20",
+      "html_sha256": "78b45ef70db8ea3a115f29a1393bc4ff1eafe2ee18ab497e4d8ade37b0db5552"
+    },
+    {
+      "site_section": "21",
+      "title": "21. Перевезення пасажирів",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-21",
+      "html_sha256": "3e539ccaf6e0f278836bc106c6cf44bf8d02f28871bc01a76b6b47aa6658a8b8"
+    },
+    {
+      "site_section": "22",
+      "title": "22. Перевезення вантажу",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-22",
+      "html_sha256": "81f24836f92b2dd81e4bdf18f6883860105cf7768ba12ce36f8be438d4e537d4"
+    },
+    {
+      "site_section": "23",
+      "title": "23. Буксирування та експлуатація транспортних составів",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-23",
+      "html_sha256": "a0abdad3c6e6b80a217089fd735675d33f53637426580cfc39b11e82c8d7558c"
+    },
+    {
+      "site_section": "24",
+      "title": "24. Навчальна їзда",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-24",
+      "html_sha256": "d7bcca72bb69c6490477bca27ec6a65c456dce49396bbe64021894b385700204"
+    },
+    {
+      "site_section": "25",
+      "title": "25. Рух транспортних засобів у колонах",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-25",
+      "html_sha256": "2ede5a9aea28ab508621fd763b20cf8061591dd362c04064db4d25278d7ac8a4"
+    },
+    {
+      "site_section": "26",
+      "title": "26. Рух у житловій та пішохідній зоні",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-26",
+      "html_sha256": "6c635828dbc5d1404c9982985cf4624c0179fe307401ff631377ce03d4eec514"
+    },
+    {
+      "site_section": "27",
+      "title": "27. Рух по автомагістралях і дорогах для автомобілів",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-27",
+      "html_sha256": "dba3cc4eb4c3df755257593dc86e679843d1fc8c329fb1541d26139595131b9c"
+    },
+    {
+      "site_section": "28",
+      "title": "28. Рух по гірських дорогах і на крутих спусках *",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-28",
+      "html_sha256": "7ae81890cd010f6ccbcf8e7b2cea99193c790660bc1739baa6d2e4538d4d0adc"
+    },
+    {
+      "site_section": "29",
+      "title": "29. Міжнародний рух",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-29",
+      "html_sha256": "78935078fb8c4efa63538dd8d7605719ccc43aa84d9bd956a8bdbf8f85dddc47"
+    },
+    {
+      "site_section": "3",
+      "title": "3. Рух транспортних засобів із спеціальними сигналами",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-3",
+      "html_sha256": "ab36409321311311db1b780f726d3c3862c5496a4eb017d435a04e8adb131f64"
+    },
+    {
+      "site_section": "30",
+      "title": "30. Номерні, розпізнавальні знаки, написи і позначення",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-30",
+      "html_sha256": "2538baa2449ec5d810bcd5a4246232dbec73ce802900c5f4eea49358d877303f"
+    },
+    {
+      "site_section": "31",
+      "title": "31. Технічний стан транспортних засобів та їх обладнання",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-31",
+      "html_sha256": "3e761149ca9f6625f9034febab8b23620e941cdc7aaa2644d35f6ebe515dab02"
+    },
+    {
+      "site_section": "32",
+      "title": "32. Окремі питання дорожнього руху, що потребують узгодження",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-32",
+      "html_sha256": "43d61a8f5008a53118fe65d35541d1f898df2a2cb2aa529cb123e54109bbd8b4"
+    },
+    {
+      "site_section": "33",
+      "title": "Дорожні знаки",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-33",
+      "html_sha256": "e01eb7f574b3d4c1d8b25a0a38d6c21c68f083725df38a3455d74edf3e7aa02e"
+    },
+    {
+      "site_section": "34",
+      "title": "Попереджувальні знаки",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-34",
+      "html_sha256": "89d235e77e051336788eef2a13c18483d5cba725f98be5035207fb85f47b35a1"
+    },
+    {
+      "site_section": "35",
+      "title": "Знаки пріоритету",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-35",
+      "html_sha256": "62c17005b0fa20831ecdf2b2e641dd49667cd5d5c42369c1473eb328e423198e"
+    },
+    {
+      "site_section": "36",
+      "title": "Заборонні знаки",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-36",
+      "html_sha256": "6fc28677b924c8de6691ac5428af58cdacc777bdc728c2ad51fd64b8ad9f94c8"
+    },
+    {
+      "site_section": "37",
+      "title": "Наказові знаки",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-37",
+      "html_sha256": "22bcac994f9e07dcb1f935e81e522b7eedd17c0874ab8304b09e492461471378"
+    },
+    {
+      "site_section": "38",
+      "title": "Інформаційно-вказівні знаки",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-38",
+      "html_sha256": "5346ada231f0b9ea681ae4131991eb3cff957a78c5e1b7bfb143a51f9100c1a5"
+    },
+    {
+      "site_section": "39",
+      "title": "Знаки сервісу",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-39",
+      "html_sha256": "003f347d2c3ff21457fb5878df663bb2215657940c53e3b786dbcd697b461e05"
+    },
+    {
+      "site_section": "4",
+      "title": "4. Обов’язки і права пішоходів",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-4",
+      "html_sha256": "cfdbd62c1b7ea490f027cb51d831adaafe9813253dcd878539d43f7f2176a2f4"
+    },
+    {
+      "site_section": "40",
+      "title": "Таблички до дорожніх знаків",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-40",
+      "html_sha256": "555bfb2468baf553c05229f046a467e1b63c13e0c98ec6b153c79679953e3732"
+    },
+    {
+      "site_section": "42",
+      "title": "34. Дорожня розмітка",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-42",
+      "html_sha256": "239690de8240c0eb6a5a207a822e81924f5aa4d437ce10c7ac456185b9b31392"
+    },
+    {
+      "site_section": "5",
+      "title": "5. Обов’язки і права пасажирів",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-5",
+      "html_sha256": "eb1c80eef6e891b3ec1d7bfea1240073ac1efe2cd2ad558389a91d13b9dc51b7"
+    },
+    {
+      "site_section": "6",
+      "title": "6. Вимоги до велосипедистів",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-6",
+      "html_sha256": "e5c5d2b23c68e9fbb72db20d22cc1bea9d6297b94cd9ece6ad4906683db196d0"
+    },
+    {
+      "site_section": "7",
+      "title": "7. Вимоги до осіб, які керують гужовим транспортом, і погоничів тварин",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-7",
+      "html_sha256": "a766187348a160d10ccf4d36ebee501e6c5ba7ffbd8557567c6f6fa40be18f08"
+    },
+    {
+      "site_section": "8",
+      "title": "8. Регулювання дорожнього руху",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-8",
+      "html_sha256": "591522c08b88ce58eb289dd91f3333875c18862deb5551a38e6ecd89a1ec4e81"
+    },
+    {
+      "site_section": "9",
+      "title": "9. Попереджувальні сигнали",
+      "source_url": "https://green-way.com.ua/uk/dovidniki/pdr/rozdil-9",
+      "html_sha256": "35a72d3d0b8a7cec09dcc30c87262bfc36c49896118afe27e0fcbb18ad1c940e"
+    }
+  ]
+}
