@@ -1,0 +1,14 @@
+{
+  "environment": "development",
+  "source": {
+    "repository_url": "https://github.com/punjet/PDRAnkiDeck",
+    "revision": "3970e81d5e24e86158d32d94507bc1c1e8e9a54b",
+    "dataset_sha256": "2c80051833fc97c51c7164ad3e4b63e52d698f05da3df1f52041ccefeae0bf15"
+  },
+  "baseline_questions": 2332,
+  "database_questions": 2332,
+  "answer_options": 7512,
+  "images": 1168,
+  "issues": [],
+  "extra_questions": []
+}

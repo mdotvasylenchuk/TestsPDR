@@ -1,0 +1,21 @@
+{
+  "method": "Independent Poppler text extraction: remove whitespace, punctuation and case only; search each full question/option in its PDF page window after deleting standalone printed page numbers. Does not use Anki parser layout rules.",
+  "matched_fields": 9843,
+  "total_fields": 9844,
+  "unmatched_fields": [
+    {
+      "id": "11-9",
+      "field": "text",
+      "position": 1,
+      "text": "Чи дозволено водієві білого автомобіля при інтенсивному русі виконати перестроювання?",
+      "page": 106
+    }
+  ],
+  "visual_exception": {
+    "id": "11-9",
+    "page": 106,
+    "result": "match",
+    "reason": "Poppler splits the printed page number106 into10 and6, inserting6 into the question text. Visual PDF rendering confirms original Anki wording.",
+    "evidence": "evidence/text-11-9-page106.png"
+  }
+}

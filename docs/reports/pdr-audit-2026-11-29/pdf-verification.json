@@ -1,0 +1,113 @@
+{
+  "source_pdf": "/Users/mykhailo/Desktop/projects/TestsPDR/Numer_-vidpovidej-do-nakazu.pdf",
+  "method": "Independent visual reading of full relevant pages and 250 dpi Poppler-rendered evidence crops. No upstream OCR scripts used.",
+  "results": [
+    {
+      "section_question": "15-75",
+      "section": 15,
+      "question": 75,
+      "official_correct_answer": 1,
+      "pdf_page_1_based": 4,
+      "data_column_1_based": 4,
+      "confidence": "high",
+      "evidence_crop": "/tmp/pdr-audit-20261128/evidence-15-75.png",
+      "note": "Question row 72-79; fourth data column 75 has answer 1."
+    },
+    {
+      "section_question": "33-8",
+      "section": 33,
+      "question": 8,
+      "official_correct_answer": 4,
+      "pdf_page_1_based": 6,
+      "data_column_1_based": 8,
+      "confidence": "high",
+      "evidence_crop": "/tmp/pdr-audit-20261128/evidence-33-8.png",
+      "note": "First section 33 question row 1-8 follows section 32; eighth data column 8 has answer 4. Do not use section 32 row."
+    },
+    {
+      "section_question": "33-244",
+      "section": 33,
+      "question": 244,
+      "official_correct_answer": 5,
+      "pdf_page_1_based": 7,
+      "data_column_1_based": 4,
+      "confidence": "high",
+      "evidence_crop": "/tmp/pdr-audit-20261128/evidence-33-244.png",
+      "note": "Question row 241-248; fourth data column 244 has answer 5."
+    },
+    {
+      "section_question": "35-149",
+      "section": 35,
+      "question": 149,
+      "official_correct_answer": 1,
+      "pdf_page_1_based": 8,
+      "data_column_1_based": 5,
+      "confidence": "high",
+      "evidence_crop": "/tmp/pdr-audit-20261128/evidence-35-149.png",
+      "note": "Question row 145-152; fifth data column 149 has answer 1."
+    },
+    {
+      "section_question": "37-49",
+      "section": 37,
+      "question": 49,
+      "official_correct_answer": 4,
+      "pdf_page_1_based": 8,
+      "data_column_1_based": 1,
+      "confidence": "high",
+      "evidence_crop": "/tmp/pdr-audit-20261128/evidence-37-49.png",
+      "note": "Question row 49-56 within section 37; first data column 49 has answer 4."
+    },
+    {
+      "section_question": "43-28",
+      "section": 43,
+      "question": 28,
+      "official_correct_answer": 1,
+      "pdf_page_1_based": 9,
+      "data_column_1_based": 6,
+      "confidence": "high",
+      "evidence_crop": "/tmp/pdr-audit-20261128/evidence-43-28.png",
+      "note": "Question row 23-30; sixth data column 28 has answer 1."
+    },
+    {
+      "section_question": "48-77",
+      "section": 48,
+      "question": 77,
+      "official_correct_answer": 1,
+      "pdf_page_1_based": 10,
+      "data_column_1_based": 5,
+      "confidence": "high",
+      "evidence_crop": "/tmp/pdr-audit-20261128/evidence-48-77.png",
+      "note": "Question row 73-80 at bottom of page 9 continues as answer row at top of page 10: 5,3,3,1,1,3,4,1. Fifth data column 77 has answer 1."
+    },
+    {
+      "section_question": "62-6",
+      "section": 62,
+      "question": 6,
+      "official_correct_answer": 4,
+      "pdf_page_1_based": 11,
+      "data_column_1_based": 6,
+      "confidence": "high",
+      "evidence_crop": "/tmp/pdr-audit-20261128/evidence-62-6.png",
+      "contrast_crop": "/tmp/pdr-audit-20261128/evidence-62-6-contrast.png",
+      "note": "Section 62 first question row 1-8. Answers read 1,1,3,3,4,4,2,2; sixth data column under question 6 clearly reads 4."
+    },
+    {
+      "section_question": "53-39",
+      "section": 53,
+      "question": 39,
+      "official_correct_answer": null,
+      "reading_status": "unreadable",
+      "possible_readings": [
+        1,
+        4
+      ],
+      "pdf_page_1_based": 11,
+      "question_labels_pdf_page_1_based": 10,
+      "data_column_1_based": 8,
+      "confidence": "low",
+      "evidence_crop": "/tmp/pdr-audit-20261128/evidence-53-39.png",
+      "contrast_crop": "/tmp/pdr-audit-20261128/evidence-53-39-contrast.png",
+      "note": "Question labels 32-39 occur at bottom of page 10. Corresponding answer row continues at top of page 11. Eighth digit is damaged/faint: it resembles 1 at normal scale but has faint left projection consistent with damaged 4. Cannot securely distinguish from this scan. Fourth column is a clear 4 and fifth/seventh columns are clear 1 for comparison. Do not treat baseline 1 as independently confirmed."
+    }
+  ]
+}

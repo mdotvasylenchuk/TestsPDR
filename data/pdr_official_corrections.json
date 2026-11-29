@@ -1,0 +1,1023 @@
+{
+  "audited_on": "2026-11-29",
+  "source": {
+    "repository": "https://github.com/punjet/PDRAnkiDeck",
+    "revision": "3970e81d5e24e86158d32d94507bc1c1e8e9a54b",
+    "dataset_sha256": "2c80051833fc97c51c7164ad3e4b63e52d698f05da3df1f52041ccefeae0bf15"
+  },
+  "official_pdf_sha256": {
+    "question_pdf_sha256": "1aa8cb2f95262d1d72a9ee63e82daa68f7a23f75fb627f2c986cb5bc20fe0cbf",
+    "answer_pdf_sha256": "40d2db5467af027c3e806db51bba9517be2e8487a8ad2d22a2bebf8c3830ccc6"
+  },
+  "evidence": "docs/reports/pdr-audit-2026-11-29/REPORT.md",
+  "entries": [
+    {
+      "id": "17-3",
+      "correct_number": null,
+      "needs_review": true,
+      "answer_table_page": 4,
+      "question_pdf_page": 220,
+      "reason": "Official question says white car but official image repeats blue car; retain source image and flag review"
+    },
+    {
+      "id": "53-32",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 511,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "53-33",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 511,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "53-34",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 511,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "53-37",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 511,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "53-39",
+      "correct_number": null,
+      "needs_review": true,
+      "answer_table_page": 11,
+      "question_pdf_page": 512,
+      "reason": "Unreadable official answer digit, alternatives 1/4; no answer replacement"
+    },
+    {
+      "id": "53-41",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 512,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "53-45",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 512,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-1",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 513,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-3",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 513,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-8",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 514,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-9",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 514,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-10",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 514,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-13",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 514,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-15",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 515,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-17",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 515,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-18",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 515,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-19",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 515,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-20",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 515,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-21",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 516,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-22",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 516,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-23",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 516,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-24",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 516,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-26",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 516,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-30",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 517,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-32",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 517,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-33",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 517,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-34",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 517,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-35",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 517,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "54-36",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 518,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-1",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 518,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-2",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 518,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-3",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 518,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-4",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 519,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-5",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 519,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-6",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 519,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-7",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 519,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-8",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 519,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-11",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 520,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-19",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 521,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-26",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 522,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-27",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 522,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-28",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 522,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "55-30",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 522,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-1",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 523,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-2",
+      "correct_number": 5,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 523,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-3",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 523,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-4",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 523,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-5",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 524,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-6",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 524,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-7",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 524,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-8",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 525,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-11",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 525,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-16",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 526,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-17",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 526,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-18",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 527,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-19",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 527,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-20",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 527,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "56-21",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 527,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "57-1",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 527,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "57-4",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 528,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "58-1",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 528,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "58-2",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 528,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "58-3",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 528,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-1",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 529,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-2",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 529,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-3",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 529,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-4",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 529,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-5",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 529,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-6",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 529,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-7",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 529,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-8",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 529,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-9",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 530,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-10",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 530,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-11",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 530,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-12",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 530,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-13",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 530,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-14",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 530,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "59-15",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 530,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-1",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 531,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-2",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 531,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-3",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 531,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-4",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 532,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-5",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 532,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-6",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 532,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-7",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 532,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-8",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 532,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-9",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 533,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-10",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 533,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-11",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 533,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-12",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 533,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-13",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 533,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-14",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 533,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-15",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 533,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-16",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 533,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-17",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 534,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "60-18",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 534,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "61-1",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 534,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "61-2",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 534,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "61-3",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 534,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "61-4",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 534,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-1",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 535,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-2",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 535,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-3",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 535,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-4",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 536,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-5",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 536,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-6",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 536,
+      "reason": "Official answer 4 disagrees with original imported 1"
+    },
+    {
+      "id": "62-7",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 536,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-8",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 536,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-9",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 536,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-10",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 536,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-11",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 537,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-12",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 537,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-13",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 537,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-14",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 537,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-15",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 537,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "62-16",
+      "correct_number": 1,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 537,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "63-3",
+      "correct_number": 4,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 538,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "63-4",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 538,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "63-5",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 538,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "63-6",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 538,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "63-8",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 539,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "63-9",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 539,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "63-10",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 539,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "63-11",
+      "correct_number": 3,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 539,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    },
+    {
+      "id": "63-12",
+      "correct_number": 2,
+      "needs_review": false,
+      "answer_table_page": 11,
+      "question_pdf_page": 539,
+      "reason": "Previously unconfirmed Anki answer now independently verified against official scan"
+    }
+  ]
+}

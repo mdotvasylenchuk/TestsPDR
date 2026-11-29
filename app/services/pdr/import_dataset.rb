@@ -50,6 +50,7 @@ module Pdr
           end
         end
         QuestionImage.upsert_all(images, unique_by: [:question_id, :position]) if images.any?
+        CorrectOfficialAnswers.new(source: source, dataset: @dataset).call(apply: true)
         source
       end
     end
