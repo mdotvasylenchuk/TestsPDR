@@ -42,5 +42,6 @@
         <%= form.submit "Відповісти", class: "primary-button mt-4", data: { answer_target: "submit" } %>
       <% end %>
     <% end %>
+    <%= render "shared/question_feedback", question: question, category: exam.driving_category.code %>
   </div>
 </article>

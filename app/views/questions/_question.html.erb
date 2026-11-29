@@ -40,5 +40,6 @@
       <% end %>
     <% end %>
     <details class="mt-7 text-sm text-slate-500"><summary class="cursor-pointer">Джерело питання</summary><p class="mt-2">ГСЦ МВС, наказ №225 від 29.10.2025. Сторінка PDF: <%= question.source_page %>. Статус перевірки у PDRAnkiDeck: <%= question.verification_status %>.</p></details>
+    <%= render "shared/question_feedback", question: question, category: category %>
   </article>
 <% end %>

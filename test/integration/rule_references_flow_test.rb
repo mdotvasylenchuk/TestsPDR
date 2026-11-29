@@ -46,6 +46,7 @@ class RuleReferencesFlowTest < ActionDispatch::IntegrationTest
     get statistics_question_path(@question)
     assert_response :success
     assert_select ".rule-references a", minimum: 1
+    assert_select ".question-feedback a", text: "Повідомити про помилку в питанні"
   end
 
   test "medical questions explain absence of direct PDR rule without fabricated links" do

@@ -51,20 +51,47 @@ class QuestionRenderingTest < Minitest::Test
     assert_includes html, 'rel="noopener noreferrer"'
   end
 
+  def test_feedback_link_prefills_only_the_current_public_question_and_opens_a_new_tab
+    @question.body = "Що означає знак «&»? entry.other=підміна"
+    [nil, Attempt.new(1, true)].each do |attempt|
+      document = Nokogiri::HTML.fragment(render_question(attempt))
+      link = document.at_css(".question-feedback a")
+      refute_nil link
+      uri = URI.parse(link["href"])
+      assert_equal "docs.google.com", uri.host
+      assert_equal "/forms/d/e/1FAIpQLSche-H2eVIZmAv25dDw8qXXTWWZAURl7rDk0Iu_08YkAr5CpQ/viewform", uri.path
+      params = URI.decode_www_form(uri.query).to_h
+      assert_equal %w[entry.1185835923 usp], params.keys.sort
+      context = params.fetch("entry.1185835923")
+      assert_includes context, "1-1"
+      assert_includes context, @question.body
+      assert_includes context, "/questions/1"
+      assert_includes context, "category=B"
+      assert_equal "_blank", link["target"]
+      assert_equal "noopener noreferrer", link["rel"]
+      assert_equal "false", link["data-turbo"]
+      assert_includes document.at_css(".question-feedback").text, "Потрібен вхід у Google"
+    end
+  end
+
   def test_exam_references_are_hidden_until_answered_or_completed
     item_class = Struct.new(:question, :answer_option_id, :correct) do
       def answered? = answer_option_id.present?
     end
     exam_class = Struct.new(:completed) do
       def completed? = completed
+      def driving_category = Struct.new(:code).new("B")
     end
     item = item_class.new(@question, nil, nil)
     exam = exam_class.new(false)
     render = -> { ApplicationController.render(partial: "exams/question", locals: { item: item, exam: exam, next_url: "/exams/1" }) }
-    refute_includes render.call, "green-way.com.ua"
+    unanswered_html = render.call
+    refute_includes unanswered_html, "green-way.com.ua"
+    assert Nokogiri::HTML.fragment(unanswered_html).at_css(".question-feedback a")
     item.answer_option_id = 1
     item.correct = true
     assert_includes render.call, "ПДР 23.2 б)"
+    assert Nokogiri::HTML.fragment(render.call).at_css(".question-feedback a")
     item.answer_option_id = nil
     exam.completed = true
     assert_includes render.call, "ПДР 23.2 б)"

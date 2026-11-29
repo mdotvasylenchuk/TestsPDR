@@ -18,6 +18,7 @@
   </div>
   <%= render "shared/rule_references", question: @question %>
   <% if @question.needs_review? %><p class="review-tag mt-5">Відповідь у вихідному наборі потребує звірки зі сканом.</p><% end %>
+  <%= render "shared/question_feedback", question: @question, category: @practice_category&.code %>
 </article>
 <% if @practice_category && @question.section.question_source_id == current_source&.id %>
   <%= link_to "Повторити питання", question_path(@question, category: @practice_category.code), class: "primary-button mt-6" %>
