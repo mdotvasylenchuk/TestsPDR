@@ -16078,7 +16078,7 @@
    "correctNumber": 2,
    "legacyId": "17-3",
    "signGroup": null,
-   "verified": "ocr+template+brut",
+   "verified": "official-review",
    "correctIndex": 1
   },
   {
@@ -41829,7 +41829,7 @@
    "correctNumber": 3,
    "legacyId": "53-32",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -41847,7 +41847,7 @@
    "correctNumber": 3,
    "legacyId": "53-33",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -41865,7 +41865,7 @@
    "correctNumber": 3,
    "legacyId": "53-34",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -41920,7 +41920,7 @@
    "correctNumber": 3,
    "legacyId": "53-37",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -41957,7 +41957,7 @@
    "correctNumber": 1,
    "legacyId": "53-39",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-review",
    "correctIndex": 0
   },
   {
@@ -41993,7 +41993,7 @@
    "correctNumber": 3,
    "legacyId": "53-41",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42066,7 +42066,7 @@
    "correctNumber": 3,
    "legacyId": "53-45",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42085,7 +42085,7 @@
    "correctNumber": 4,
    "legacyId": "54-1",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -42121,7 +42121,7 @@
    "correctNumber": 2,
    "legacyId": "54-3",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -42212,7 +42212,7 @@
    "correctNumber": 3,
    "legacyId": "54-8",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42230,7 +42230,7 @@
    "correctNumber": 3,
    "legacyId": "54-9",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42249,7 +42249,7 @@
    "correctNumber": 4,
    "legacyId": "54-10",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -42304,7 +42304,7 @@
    "correctNumber": 3,
    "legacyId": "54-13",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42340,7 +42340,7 @@
    "correctNumber": 3,
    "legacyId": "54-15",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42377,7 +42377,7 @@
    "correctNumber": 2,
    "legacyId": "54-17",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -42394,7 +42394,7 @@
    "correctNumber": 1,
    "legacyId": "54-18",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -42412,7 +42412,7 @@
    "correctNumber": 2,
    "legacyId": "54-19",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -42431,7 +42431,7 @@
    "correctNumber": 1,
    "legacyId": "54-20",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -42450,7 +42450,7 @@
    "correctNumber": 4,
    "legacyId": "54-21",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -42468,7 +42468,7 @@
    "correctNumber": 3,
    "legacyId": "54-22",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42486,7 +42486,7 @@
    "correctNumber": 2,
    "legacyId": "54-23",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -42503,7 +42503,7 @@
    "correctNumber": 1,
    "legacyId": "54-24",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -42539,7 +42539,7 @@
    "correctNumber": 3,
    "legacyId": "54-26",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42612,7 +42612,7 @@
    "correctNumber": 3,
    "legacyId": "54-30",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42649,7 +42649,7 @@
    "correctNumber": 4,
    "legacyId": "54-32",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -42667,7 +42667,7 @@
    "correctNumber": 3,
    "legacyId": "54-33",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42685,7 +42685,7 @@
    "correctNumber": 3,
    "legacyId": "54-34",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42703,7 +42703,7 @@
    "correctNumber": 2,
    "legacyId": "54-35",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -42722,7 +42722,7 @@
    "correctNumber": 4,
    "legacyId": "54-36",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -42742,7 +42742,7 @@
    "correctNumber": 3,
    "legacyId": "55-1",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42762,7 +42762,7 @@
    "correctNumber": 2,
    "legacyId": "55-2",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -42783,7 +42783,7 @@
    "correctNumber": 3,
    "legacyId": "55-3",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42802,7 +42802,7 @@
    "correctNumber": 2,
    "legacyId": "55-4",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -42820,7 +42820,7 @@
    "correctNumber": 3,
    "legacyId": "55-5",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42838,7 +42838,7 @@
    "correctNumber": 3,
    "legacyId": "55-6",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -42857,7 +42857,7 @@
    "correctNumber": 4,
    "legacyId": "55-7",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -42875,7 +42875,7 @@
    "correctNumber": 1,
    "legacyId": "55-8",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -42932,7 +42932,7 @@
    "correctNumber": 3,
    "legacyId": "55-11",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43076,7 +43076,7 @@
    "correctNumber": 3,
    "legacyId": "55-19",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43204,7 +43204,7 @@
    "correctNumber": 3,
    "legacyId": "55-26",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43222,7 +43222,7 @@
    "correctNumber": 2,
    "legacyId": "55-27",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -43241,7 +43241,7 @@
    "correctNumber": 4,
    "legacyId": "55-28",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -43277,7 +43277,7 @@
    "correctNumber": 2,
    "legacyId": "55-30",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -43296,7 +43296,7 @@
    "correctNumber": 2,
    "legacyId": "56-1",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -43318,7 +43318,7 @@
    "correctNumber": 5,
    "legacyId": "56-2",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 4
   },
   {
@@ -43339,7 +43339,7 @@
    "correctNumber": 1,
    "legacyId": "56-3",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -43360,7 +43360,7 @@
    "correctNumber": 3,
    "legacyId": "56-4",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43382,7 +43382,7 @@
    "correctNumber": 3,
    "legacyId": "56-5",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43404,7 +43404,7 @@
    "correctNumber": 3,
    "legacyId": "56-6",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43425,7 +43425,7 @@
    "correctNumber": 2,
    "legacyId": "56-7",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -43444,7 +43444,7 @@
    "correctNumber": 2,
    "legacyId": "56-8",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -43503,7 +43503,7 @@
    "correctNumber": 3,
    "legacyId": "56-11",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43594,7 +43594,7 @@
    "correctNumber": 3,
    "legacyId": "56-16",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43613,7 +43613,7 @@
    "correctNumber": 1,
    "legacyId": "56-17",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -43631,7 +43631,7 @@
    "correctNumber": 2,
    "legacyId": "56-18",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -43651,7 +43651,7 @@
    "correctNumber": 2,
    "legacyId": "56-19",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -43669,7 +43669,7 @@
    "correctNumber": 3,
    "legacyId": "56-20",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43687,7 +43687,7 @@
    "correctNumber": 3,
    "legacyId": "56-21",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43707,7 +43707,7 @@
    "correctNumber": 3,
    "legacyId": "57-1",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43761,7 +43761,7 @@
    "correctNumber": 3,
    "legacyId": "57-4",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43796,7 +43796,7 @@
    "correctNumber": 3,
    "legacyId": "58-1",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43814,7 +43814,7 @@
    "correctNumber": 3,
    "legacyId": "58-2",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43832,7 +43832,7 @@
    "correctNumber": 2,
    "legacyId": "58-3",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -43849,7 +43849,7 @@
    "correctNumber": 2,
    "legacyId": "59-1",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -43866,7 +43866,7 @@
    "correctNumber": 1,
    "legacyId": "59-2",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -43884,7 +43884,7 @@
    "correctNumber": 1,
    "legacyId": "59-3",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -43903,7 +43903,7 @@
    "correctNumber": 1,
    "legacyId": "59-4",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -43921,7 +43921,7 @@
    "correctNumber": 2,
    "legacyId": "59-5",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -43940,7 +43940,7 @@
    "correctNumber": 4,
    "legacyId": "59-6",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -43958,7 +43958,7 @@
    "correctNumber": 1,
    "legacyId": "59-7",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -43976,7 +43976,7 @@
    "correctNumber": 3,
    "legacyId": "59-8",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -43994,7 +43994,7 @@
    "correctNumber": 1,
    "legacyId": "59-9",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44012,7 +44012,7 @@
    "correctNumber": 1,
    "legacyId": "59-10",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44030,7 +44030,7 @@
    "correctNumber": 3,
    "legacyId": "59-11",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44048,7 +44048,7 @@
    "correctNumber": 3,
    "legacyId": "59-12",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44066,7 +44066,7 @@
    "correctNumber": 2,
    "legacyId": "59-13",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -44084,7 +44084,7 @@
    "correctNumber": 1,
    "legacyId": "59-14",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44102,7 +44102,7 @@
    "correctNumber": 1,
    "legacyId": "59-15",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44121,7 +44121,7 @@
    "correctNumber": 2,
    "legacyId": "60-1",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -44142,7 +44142,7 @@
    "correctNumber": 3,
    "legacyId": "60-2",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44163,7 +44163,7 @@
    "correctNumber": 4,
    "legacyId": "60-3",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -44183,7 +44183,7 @@
    "correctNumber": 2,
    "legacyId": "60-4",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -44204,7 +44204,7 @@
    "correctNumber": 4,
    "legacyId": "60-5",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -44222,7 +44222,7 @@
    "correctNumber": 1,
    "legacyId": "60-6",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44240,7 +44240,7 @@
    "correctNumber": 1,
    "legacyId": "60-7",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44258,7 +44258,7 @@
    "correctNumber": 1,
    "legacyId": "60-8",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44276,7 +44276,7 @@
    "correctNumber": 3,
    "legacyId": "60-9",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44295,7 +44295,7 @@
    "correctNumber": 4,
    "legacyId": "60-10",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -44313,7 +44313,7 @@
    "correctNumber": 1,
    "legacyId": "60-11",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44331,7 +44331,7 @@
    "correctNumber": 3,
    "legacyId": "60-12",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44349,7 +44349,7 @@
    "correctNumber": 3,
    "legacyId": "60-13",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44367,7 +44367,7 @@
    "correctNumber": 1,
    "legacyId": "60-14",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44385,7 +44385,7 @@
    "correctNumber": 1,
    "legacyId": "60-15",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44404,7 +44404,7 @@
    "correctNumber": 4,
    "legacyId": "60-16",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -44423,7 +44423,7 @@
    "correctNumber": 4,
    "legacyId": "60-17",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -44442,7 +44442,7 @@
    "correctNumber": 4,
    "legacyId": "60-18",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -44460,7 +44460,7 @@
    "correctNumber": 1,
    "legacyId": "61-1",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44478,7 +44478,7 @@
    "correctNumber": 1,
    "legacyId": "61-2",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44496,7 +44496,7 @@
    "correctNumber": 1,
    "legacyId": "61-3",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44514,7 +44514,7 @@
    "correctNumber": 2,
    "legacyId": "61-4",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -44590,7 +44590,7 @@
    "correctNumber": 1,
    "legacyId": "62-1",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44609,7 +44609,7 @@
    "correctNumber": 1,
    "legacyId": "62-2",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44627,7 +44627,7 @@
    "correctNumber": 3,
    "legacyId": "62-3",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44645,7 +44645,7 @@
    "correctNumber": 3,
    "legacyId": "62-4",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44664,7 +44664,7 @@
    "correctNumber": 4,
    "legacyId": "62-5",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -44680,11 +44680,11 @@
    "images": [],
    "page": 536,
    "id": "62-6",
-   "correctNumber": 1,
+   "correctNumber": 4,
    "legacyId": "62-6",
    "signGroup": null,
-   "verified": "brut-only",
-   "correctIndex": 0
+   "verified": "official-pdf",
+   "correctIndex": 3
   },
   {
    "section": "62",
@@ -44701,7 +44701,7 @@
    "correctNumber": 2,
    "legacyId": "62-7",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -44719,7 +44719,7 @@
    "correctNumber": 2,
    "legacyId": "62-8",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -44737,7 +44737,7 @@
    "correctNumber": 3,
    "legacyId": "62-9",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44755,7 +44755,7 @@
    "correctNumber": 1,
    "legacyId": "62-10",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44773,7 +44773,7 @@
    "correctNumber": 1,
    "legacyId": "62-11",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44792,7 +44792,7 @@
    "correctNumber": 4,
    "legacyId": "62-12",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -44811,7 +44811,7 @@
    "correctNumber": 4,
    "legacyId": "62-13",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -44830,7 +44830,7 @@
    "correctNumber": 1,
    "legacyId": "62-14",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44849,7 +44849,7 @@
    "correctNumber": 1,
    "legacyId": "62-15",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44868,7 +44868,7 @@
    "correctNumber": 1,
    "legacyId": "62-16",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 0
   },
   {
@@ -44924,7 +44924,7 @@
    "correctNumber": 4,
    "legacyId": "63-3",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 3
   },
   {
@@ -44942,7 +44942,7 @@
    "correctNumber": 3,
    "legacyId": "63-4",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44960,7 +44960,7 @@
    "correctNumber": 3,
    "legacyId": "63-5",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -44978,7 +44978,7 @@
    "correctNumber": 2,
    "legacyId": "63-6",
    "signGroup": null,
-   "verified": "brut-unconfirmed",
+   "verified": "official-pdf",
    "correctIndex": 1
   },
   {
@@ -45014,7 +45014,7 @@
    "correctNumber": 3,
    "legacyId": "63-8",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -45032,7 +45032,7 @@
    "correctNumber": 3,
    "legacyId": "63-9",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -45050,7 +45050,7 @@
    "correctNumber": 3,
    "legacyId": "63-10",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -45068,7 +45068,7 @@
    "correctNumber": 3,
    "legacyId": "63-11",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 2
   },
   {
@@ -45086,7 +45086,7 @@
    "correctNumber": 2,
    "legacyId": "63-12",
    "signGroup": null,
-   "verified": "brut-only",
+   "verified": "official-pdf",
    "correctIndex": 1
   }
  ]

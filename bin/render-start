@@ -10,6 +10,5 @@ export PORT="${PORT:-3000}"
 # Migrate existing tables; never recreate or reset the database.
 ./bin/rails db:migrate
 ./bin/rails pdr:ensure_imported
-APPLY=1 ./bin/rails pdr:correct_official_answers
 
 exec ./bin/rails server -b 0.0.0.0 -p "$PORT"

@@ -13,20 +13,6 @@ namespace :pdr do
     abort "Перевірку прив’язок зупинено: #{error.message}"
   end
 
-  desc "Preview official PDF corrections; APPLY=1 applies them transactionally without changing history"
-  task correct_official_answers: :environment do
-    apply = ENV["APPLY"] == "1"
-    results = Pdr::CorrectOfficialAnswers.new.call(apply: apply)
-    puts(apply ? "Застосування офіційних виправлень" : "Попередній перегляд — БД не змінено. Для запису: APPLY=1")
-    results.each do |row|
-      action = row[:changed] ? (apply ? "Оновлено" : "Буде оновлено") : "Уже актуально"
-      puts "#{action}: #{row[:id]} відповідь #{row[:from]} → #{row[:to]}; потребує перевірки: #{row[:needs_review]}"
-    end
-    puts "Змін: #{results.count { |row| row[:changed] }} / #{results.size}"
-  rescue Pdr::CorrectOfficialAnswers::UnsafeCorrection, KeyError => error
-    abort "Виправлення зупинено: #{error.message}"
-  end
-
   desc "Import the bundled bank only when this revision is not present (keeps profiles and history)"
   task ensure_imported: :environment do
     dataset = Pdr::Dataset.new

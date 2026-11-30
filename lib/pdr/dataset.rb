@@ -8,8 +8,8 @@ module Pdr
     class Invalid < StandardError; end
 
     ROOT = Pathname.new(File.expand_path("../../data/pdr_anki_deck", __dir__)).freeze
-    VERIFIED_STATUSES = %w[ocr+template+brut template+brut manual brut-only brut-unconfirmed].freeze
-    REVIEW_STATUSES = %w[brut-only brut-unconfirmed].freeze
+    VERIFIED_STATUSES = %w[ocr+template+brut template+brut manual brut-only brut-unconfirmed official-pdf official-review].freeze
+    REVIEW_STATUSES = %w[brut-only brut-unconfirmed official-review].freeze
     CATEGORIES = %w[A1 A B1 B C1 C D1 D BE C1E CE D1E DE T].freeze
     CATEGORY_RANGES = {
       (40..43) => %w[A1 A], (44..47) => %w[B1 B], (48..51) => %w[C1 C],

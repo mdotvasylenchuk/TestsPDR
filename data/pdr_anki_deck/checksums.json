@@ -5,7 +5,7 @@
   },
   {
     "path": "NOTICE",
-    "sha256": "fbfc918d570534ecb0974217bcbcacaebda6dced7c9317655f4dc8c77062de20"
+    "sha256": "441697a2a77d27b04ebc2016b5158670a3b37c7be481d9461265e2d8b00bc495"
   },
   {
     "path": "README.md",
@@ -4693,7 +4693,7 @@
   },
   {
     "path": "data/questions.json",
-    "sha256": "2c80051833fc97c51c7164ad3e4b63e52d698f05da3df1f52041ccefeae0bf15"
+    "sha256": "72cdb6fec005a2584170833b9c29bb003704e533d3d91fa940a49f612551c1c3"
   },
   {
     "path": "finalize_dataset.py",
@@ -4701,7 +4701,7 @@
   },
   {
     "path": "manifest.json",
-    "sha256": "8c35ea386e63e6ce738d2d510bd66d5018d32bc321ffd994efe043d1afbaa4dd"
+    "sha256": "ef0e5a62f62716014fb56d4fb5bb958509e7a213ec30cb48acce8318742f32a6"
   },
   {
     "path": "ocr_answers.py",

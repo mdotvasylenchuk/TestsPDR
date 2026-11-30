@@ -5848,5 +5848,10 @@
       "sha": "9f951969acf91b748ffaf510e7116249ea7eca3d",
       "size": 1666316
     }
-  ]
+  ],
+  "local_edition": {
+    "id": "moi-pdr-audited-2026-11-30",
+    "upstream_dataset_sha256": "2c80051833fc97c51c7164ad3e4b63e52d698f05da3df1f52041ccefeae0bf15",
+    "audit_report": "docs/reports/pdr-audit-2026-11-29/REPORT.md"
+  }
 }

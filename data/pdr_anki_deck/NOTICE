@@ -39,3 +39,10 @@ Answers were cross-checked against https://github.com/Brut322/pdr-test
 against the official source.
 
 
+
+Local modifications — Мої ПДР, 2026-11-30
+The bundled questions.json is a locally audited derivative, not a byte-for-byte
+upstream copy. It includes 126 reviewed answer/status outcomes from the official
+PDF audit: answer 62-6 corrected to 4; questions 17-3 and 53-39 marked for review.
+Upstream Git hashes remain provenance; checksums.json describes local files.
+See docs/reports/pdr-audit-2026-11-29/REPORT.md in the application repository.

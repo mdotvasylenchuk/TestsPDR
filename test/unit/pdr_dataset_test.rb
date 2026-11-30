@@ -10,7 +10,12 @@ class PdrDatasetTest < Minitest::Test
     assert_equal 7512, dataset.report[:answer_options]
     assert_equal 1168, dataset.report[:images]
     assert_equal 1762, dataset.report[:category_b]
-    assert_equal 125, dataset.report[:needs_review]
+    assert_equal 2, dataset.report[:needs_review]
+    question = dataset.questions.find { |row| row["id"] == "62-6" }
+    assert_equal 4, question.fetch("correctNumber")
+    assert_equal 3, question.fetch("correctIndex")
+    assert_equal "official-pdf", question.fetch("verified")
+    assert_equal "official-review", dataset.questions.find { |row| row["id"] == "53-39" }.fetch("verified")
   end
 
   def test_out_of_range_answer_is_rejected
