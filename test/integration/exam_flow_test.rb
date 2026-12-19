@@ -229,6 +229,39 @@ class ExamFlowTest < ActionDispatch::IntegrationTest
     assert_equal 20, exam.exam_questions.where(correct: false).count
   end
 
+  test "new learning sessions skip questions assigned in recent learning sessions when possible" do
+    section = @source.sections.find_by!(code: "44")
+    (26..60).each { |number| create_question(section, number) }
+
+    seen = []
+    3.times do
+      post exams_path, params: { category: "B", mode: "learning" }
+      exam = @user.exams.last
+      assert_redirected_to exam_path(exam)
+      ids = exam.exam_questions.pluck(:question_id)
+      assert_equal 20, ids.uniq.size
+      assert_empty ids & seen
+      seen.concat(ids)
+    end
+  end
+
+  test "learning uses all fresh questions and repeats only as many as needed in a small bank" do
+    post exams_path, params: { category: "B", mode: "learning" }
+    previous = @user.exams.last
+    previous.update!(completed_at: Time.current)
+    previous_ids = previous.exam_questions.pluck(:question_id)
+
+    post exams_path, params: { category: "B", mode: "learning" }
+    ids = @user.exams.last.exam_questions.pluck(:question_id)
+    assert_equal 20, ids.uniq.size
+    assert_equal (@eligible_ids - previous_ids).sort, (ids - previous_ids).sort
+    assert_equal 15, (ids & previous_ids).size
+
+    post exams_path, params: { category: "B", mode: "learning" }
+    next_ids = @user.exams.last.exam_questions.pluck(:question_id)
+    assert_equal (previous_ids - ids).sort, (next_ids - ids).sort
+  end
+
   test "reopening a stale attempt with three saved mistakes completes it before another answer" do
     exam = Exam.start!(source: @source, category: @category, user: @user)
     items = exam.exam_questions.includes(question: :answer_options).to_a

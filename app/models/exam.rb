@@ -1,6 +1,7 @@
 class Exam < ApplicationRecord
   include ExamTiming
   QUESTION_COUNT = 20
+  LEARNING_HISTORY_LIMIT = 5
   ERROR_LIMIT = 3
   TIME_LIMIT = 20.minutes
   class NotEnoughQuestions < StandardError; end
@@ -21,17 +22,37 @@ class Exam < ApplicationRecord
     raise NotEnoughQuestions, "Спочатку імпортуй базу питань." unless source
 
     transaction do
-      ids = source.questions.for_category(category.code).reorder(Arel.sql("RANDOM()")).limit(QUESTION_COUNT).pluck(:id)
+      questions = source.questions.for_category(category.code)
+      ids = if mode.to_s == "learning"
+        # Serialize learning starts for the same user so each sees the previous set.
+        user.lock!("FOR NO KEY UPDATE")
+        learning_question_ids(questions, source: source, user: user)
+      else
+        questions.reorder(Arel.sql("RANDOM()")).limit(QUESTION_COUNT).pluck(:id)
+      end
       unless ids.size == QUESTION_COUNT
         raise NotEnoughQuestions, "Для цієї категорії потрібно щонайменше #{QUESTION_COUNT} питань."
       end
       started_at = Time.current
       create!(question_source: source, driving_category: category, user: user, mode: mode, started_at: started_at,
         expires_at: timed && mode.to_s == "exam" ? started_at + TIME_LIMIT : nil).tap do |exam|
-        ids.each_with_index { |id, index| exam.exam_questions.create!(question_id: id, position: index + 1) }
+        exam.exam_questions.insert_all!(ids.map.with_index(1) { |id, position| { question_id: id, position: position } })
       end
     end
   end
+
+  def self.learning_question_ids(questions, source:, user:)
+    recent_sessions = user.exams.learning.where(question_source: source)
+      .order(id: :desc).limit(LEARNING_HISTORY_LIMIT).select(:id)
+    last_seen = ExamQuestion.where(exam_id: recent_sessions).group(:question_id)
+      .select(:question_id, "MAX(exam_id) AS last_exam_id")
+
+    # Prefer questions outside the recent sessions, then the least recently assigned.
+    questions.joins("LEFT JOIN (#{last_seen.to_sql}) AS learning_history ON learning_history.question_id = questions.id")
+      .reorder(Arel.sql("learning_history.last_exam_id ASC NULLS FIRST, RANDOM()"))
+      .limit(QUESTION_COUNT).pluck(:id).shuffle
+  end
+  private_class_method :learning_question_ids
 
   def completed?
     completed_at.present?
