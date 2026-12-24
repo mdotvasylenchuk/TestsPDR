@@ -9,6 +9,7 @@ class ExamRenderingTest < Minitest::Test
     def persisted? = true
     def completed? = completed_at.present?
     def learning? = mode == "learning"
+    def exam? = mode == "exam"
   end
   Item = Struct.new(:id, :position, :question, :answer_option_id, :correct) do
     include ActiveModel::Conversion
@@ -73,7 +74,7 @@ class ExamRenderingTest < Minitest::Test
       exam: @exam, items: @items, item: @items.first, answered_count: 0,
       feedback: false, next_url: "/exams/1?position=2"
     })
-    assert_includes html, 'data-controller="exam-timer"'
+    assert_includes html, 'data-controller="exam-timer exam-exit"'
     assert_includes html, 'data-exam-timer-expires-at-value='
     assert_includes html, 'action="/exams/1/expire"'
     assert_includes html, 'role="timer"'
@@ -86,7 +87,7 @@ class ExamRenderingTest < Minitest::Test
     })
     document = Nokogiri::HTML(html)
     assert_nil document.at_css("[role=timer]")
-    assert_nil document.at_css("[data-controller=exam-timer]")
+    assert_nil document.at_css("[data-controller~=exam-timer]")
     assert_nil document.at_css('form[action="/exams/1/expire"]')
     refute_includes html, "Час від початку"
   end
@@ -105,7 +106,7 @@ class ExamRenderingTest < Minitest::Test
     assert_includes html, 'href="#exam-answers"'
     assert_equal 0, html.scan('type="radio"').size
     refute_includes html, 'data-controller="exam-feedback"'
-    refute_includes html, 'data-controller="exam-timer"'
+    assert_nil Nokogiri::HTML(html).at_css('[data-controller~=exam-timer]')
     refute_includes html, "Перехід відбудеться автоматично"
   end
 
@@ -148,7 +149,7 @@ class ExamRenderingTest < Minitest::Test
     assert_includes html, "Наступне питання"
     assert_includes html, "answer-incorrect"
     assert_includes html, "answer-correct"
-    refute_includes html, 'data-controller="exam-timer"'
+    assert_nil Nokogiri::HTML(html).at_css('[data-controller~=exam-timer]')
     refute_includes html, 'data-controller="exam-feedback"'
     refute_includes html, "Іспит завершується після третьої помилки"
   end

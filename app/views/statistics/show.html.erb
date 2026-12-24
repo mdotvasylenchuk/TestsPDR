@@ -1,7 +1,7 @@
 <% content_for :title, "Статистика відповідей | Мої ПДР" %>
 <div class="page-heading">
   <div><p class="eyebrow">Твій прогрес</p><h1 class="text-3xl font-bold">Статистика відповідей</h1><p class="text-slate-600 mt-2">Повертайся до складних питань і відстежуй свої спроби.</p></div>
-  <%= link_to "До підготовки →", root_path(category: selected_category), class: "text-link" %>
+  <%= icon_link :arrow_left, "До підготовки", root_path(category: selected_category) %>
 </div>
 <nav aria-label="Перегляд статистики" class="view-tabs">
   <%= link_to "Усі відповіді", statistics_path(category: @category), class: "view-tab#{' view-tab-current' unless params[:mistakes] == '1'}", aria: { current: ("page" unless params[:mistakes] == '1') } %>
@@ -11,7 +11,7 @@
   <div><%= form.label :category, "Категорія", class: "field-label" %><%= form.select :category, @categories.map { |category| [category.code, category.code] }, { include_blank: "Усі категорії", selected: @category }, class: "field w-full" %></div>
   <div class="grow min-w-0"><%= form.label :q, "Пошук питання", class: "field-label" %><%= form.search_field :q, value: @query, placeholder: "Слово або фраза…", class: "field w-full", maxlength: 200, size: 16 %></div>
   <div><%= form.label :sort, "Порядок", class: "field-label" %><%= form.select :sort, [["Останні відповіді", "recent"], ["Найбільше помилок", "mistakes"]], { selected: @sort }, class: "field w-full" %></div>
-  <div class="flex flex-wrap items-center gap-4 w-full"><label class="flex items-center gap-2 py-2"><%= form.check_box :mistakes, { checked: params[:mistakes] == "1" }, "1", "0" %> Лише з помилками</label><%= form.submit "Застосувати", class: "primary-button ml-auto" %><% if @category.present? || @query.present? || params[:mistakes] == "1" || @sort != "recent" %><%= link_to "Скинути", statistics_path, class: "text-link p-2" %><% end %></div>
+  <div class="flex flex-wrap items-center gap-4 w-full"><label class="flex items-center gap-2 py-2"><%= form.check_box :mistakes, { checked: params[:mistakes] == "1" }, "1", "0" %> Лише з помилками</label><%= form.submit "Застосувати", class: "primary-button ml-auto" %><% if @category.present? || @query.present? || params[:mistakes] == "1" || @sort != "recent" %><%= icon_link :arrow_path, "Скинути фільтри", statistics_path %><% end %></div>
 <% end %>
 <div class="statistics-summary" role="status" aria-label="Підсумок за обраними фільтрами">
   <p><strong><%= @summary[:questions] %></strong><span>Опрацьовано питань</span></p>
@@ -35,6 +35,6 @@
     </tbody>
   </table>
 <% else %>
-  <div class="empty-state"><p class="font-semibold">За цими умовами відповідей ще немає.</p><p class="mt-2 text-sm">Пройди кілька питань або зміни фільтри. Тут з’явиться твоя історія, зокрема помилки з навчання та іспитів.</p><%= link_to "Перейти до навчання →", root_path(category: selected_category), class: "text-link inline-flex mt-4" %></div>
+  <div class="empty-state"><p class="font-semibold">За цими умовами відповідей ще немає.</p><p class="mt-2 text-sm">Пройди кілька питань або зміни фільтри. Тут з’явиться твоя історія, зокрема помилки з навчання та іспитів.</p><%= link_to root_path(category: selected_category), class: "text-link inline-flex items-center gap-2 mt-4" do %>Перейти до навчання <%= icon(:arrow_right) %><% end %></div>
 <% end %>
 <%= render "shared/pagination", page: @page, total: @summary[:questions], per_page: QuestionStatistics::PER_PAGE, path: :statistics_path, label: "Сторінки статистики" %>

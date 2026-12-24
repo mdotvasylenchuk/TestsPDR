@@ -102,6 +102,7 @@ class QuestionRenderingTest < Minitest::Test
     end
     exam_class = Struct.new(:completed) do
       def completed? = completed
+      def exam? = true
       def driving_category = Struct.new(:code).new("B")
     end
     item = item_class.new(@question, nil, nil)

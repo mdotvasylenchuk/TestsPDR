@@ -3,22 +3,43 @@
 <% content_for :head do %><meta name="turbo-cache-control" content="no-cache"><% end %>
 <% timer_active = @exam.timed? && !@exam.completed? %>
 <% server_now = Time.current %>
-<%= tag.div data: timer_active ? { controller: "exam-timer", exam_timer_expires_at_value: @exam.expires_at.iso8601(3), exam_timer_server_now_value: server_now.iso8601(3), action: "visibilitychange@document->exam-timer#tick focus@window->exam-timer#tick" } : {} do %>
+<% active_exam = @exam.exam? && !@exam.completed? %>
+<% quiz_data = { exam_id: @exam.id } %>
+<% if timer_active %>
+  <% quiz_data.merge!(controller: "exam-timer", exam_timer_expires_at_value: @exam.expires_at.iso8601(3), exam_timer_server_now_value: server_now.iso8601(3), action: "visibilitychange@document->exam-timer#tick focus@window->exam-timer#tick") %>
+<% end %>
+<% if active_exam %>
+  <% quiz_data.merge!(
+    controller: [quiz_data[:controller], "exam-exit"].compact.join(" "),
+    action: [quiz_data[:action], "turbo:before-render@document->exam-exit#beforeRender popstate@window->exam-exit#back pagehide@window->exam-exit#leave pageshow@window->exam-exit#restore beforeunload@window->exam-exit#confirmUnload"].compact.join(" "),
+    exam_exit_id_value: @exam.id,
+    exam_exit_fresh_value: @fresh_exam || false,
+    exam_exit_abandon_url_value: abandon_exam_path(@exam),
+    exam_exit_home_url_value: sections_path(category: @exam.driving_category.code),
+    exam_exit_exam_url_value: exam_path(@exam),
+    exam_exit_csrf_token_value: form_authenticity_token(form_options: { action: abandon_exam_path(@exam), method: "post" })
+  ) %>
+<% end %>
+<%= tag.div data: quiz_data do %>
   <header class="quiz-toolbar">
-    <%= link_to sections_path(category: @exam.driving_category.code), class: "quiz-back", aria: { label: "До підготовки" }, title: "До підготовки" do %><span aria-hidden="true">←</span><% end %>
+    <% if active_exam %>
+      <%= button_to exam_path(@exam), method: :delete, class: "quiz-back", aria: { label: "Вийти з іспиту" }, title: "Вийти з іспиту", form: { data: { turbo_confirm: "Ви впевнені, що хочете вийти з іспиту? Прогрес буде втрачено." } } do %><%= icon(:arrow_left_on_rectangle) %><% end %>
+    <% else %>
+      <%= icon_link :arrow_left, "До підготовки", sections_path(category: @exam.driving_category.code), class_name: "quiz-back" %>
+    <% end %>
     <h1 class="sr-only"><%= exam_mode_name(@exam) %>: категорія <%= @exam.driving_category.code %></h1>
     <span class="quiz-context" aria-hidden="true"><%= exam_mode_name(@exam) %> <span class="text-slate-400 ml-1"><%= @exam.driving_category.code %></span></span>
     <p class="quiz-position" aria-label="Питання <%= @item.position %> з <%= Exam::QUESTION_COUNT %>"><%= @item.position %> / <%= Exam::QUESTION_COUNT %></p>
     <% if timer_active %>
       <span class="inline-flex items-center gap-1 shrink-0" title="Залишилось часу">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="text-slate-400" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6M12 2v3"/></svg>
+        <%= icon(:clock, class_name: "text-slate-400") %>
         <span role="timer" aria-label="Час до завершення" aria-live="off" class="exam-timer" data-exam-timer-target="display"><%= exam_timer_text(@exam.remaining_seconds(at: server_now)) %></span>
       </span>
     <% end %>
   </header>
   <%= render "exams/navigation", exam: @exam, items: @items, current_item: @item %>
   <% if timer_active %>
-    <%= form_with url: expire_exam_path(@exam), data: { exam_timer_target: "form" }, html: { hidden: true } do |form| %><%= form.hidden_field :position, value: @item.position %><% end %>
+    <%= form_with url: expire_exam_path(@exam), data: { exam_timer_target: "form", turbo_action: (active_exam ? "replace" : nil) }, html: { hidden: true } do |form| %><%= form.hidden_field :position, value: @item.position %><% end %>
   <% end %>
   <% if @exam.completed? %>
     <%= render "exams/completion", exam: @exam, correct_count: @correct_count, incorrect_count: @incorrect_count, answered_count: @answered_count %>

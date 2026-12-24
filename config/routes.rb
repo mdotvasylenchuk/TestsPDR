@@ -10,8 +10,9 @@ Rails.application.routes.draw do
   resources :question_images, only: :show
   resource :statistics, only: :show, controller: "statistics"
   get "statistics/questions/:id", to: "statistics#question", as: :statistics_question
-  resources :exams, only: [:create, :show] do
+  resources :exams, only: [:create, :show, :destroy] do
     post :expire, on: :member
+    post :abandon, on: :member
     resources :exam_questions, only: :update
   end
   # Define your application routes per the DSL in https://guides.rubyonrails.org/routing.html

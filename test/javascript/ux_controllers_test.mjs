@@ -54,6 +54,8 @@ test("password visibility resets before a Turbo snapshot can retain readable cre
   const subject = controller("password")
   const attributes = new Map()
   subject.inputTarget = { type: "password" }
+  subject.showTarget = { hidden: false }
+  subject.hideTarget = { hidden: true }
   subject.toggleTarget = { hidden: true, setAttribute: (key, value) => attributes.set(key, value) }
   subject.connect()
   subject.toggle()
@@ -61,7 +63,9 @@ test("password visibility resets before a Turbo snapshot can retain readable cre
   assert.equal(attributes.get("aria-pressed"), "true")
   subject.hide()
   assert.equal(subject.inputTarget.type, "password")
-  assert.equal(subject.toggleTarget.textContent, "Показати")
+  assert.equal(attributes.get("aria-label"), "Показати пароль")
+  assert.equal(subject.showTarget.hidden, false)
+  assert.equal(subject.hideTarget.hidden, true)
   assert.equal(attributes.get("aria-pressed"), "false")
 })
 
@@ -74,6 +78,8 @@ test("illustration dialog opens with focusable controls, supports original size 
     remove: value => classes.delete(value),
     toggle: value => { if (classes.has(value)) { classes.delete(value); return false } classes.add(value); return true }
   } }
+  subject.zoomInTarget = { hidden: false }
+  subject.zoomOutTarget = { hidden: true }
   subject.zoomTarget = { setAttribute: (key, value) => attributes.set(key, value) }
   subject.dialogTarget = { open: false, showModal() { this.open = true }, close() { this.open = false } }
   subject.connect()

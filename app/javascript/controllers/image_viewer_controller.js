@@ -1,14 +1,14 @@
 import { Controller } from "@hotwired/stimulus"
 
 export default class extends Controller {
-  static targets = ["dialog", "trigger", "image", "zoom"]
+  static targets = ["dialog", "trigger", "image", "zoom", "zoomIn", "zoomOut"]
 
   connect() { this.triggerTarget.hidden = false }
   disconnect() { this.close() }
 
   open() {
     this.imageTarget.classList.remove("image-full-size")
-    this.zoomTarget.setAttribute("aria-pressed", "false")
+    this.updateZoom(false)
     this.dialogTarget.showModal()
   }
 
@@ -17,6 +17,15 @@ export default class extends Controller {
 
   zoom() {
     const expanded = this.imageTarget.classList.toggle("image-full-size")
+    this.updateZoom(expanded)
+  }
+
+  updateZoom(expanded) {
     this.zoomTarget.setAttribute("aria-pressed", String(expanded))
+    const label = expanded ? "Вмістити на екрані" : "Оригінальний розмір"
+    this.zoomTarget.setAttribute("aria-label", label)
+    this.zoomTarget.title = label
+    this.zoomInTarget.hidden = expanded
+    this.zoomOutTarget.hidden = !expanded
   }
 }

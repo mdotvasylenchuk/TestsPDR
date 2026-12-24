@@ -92,7 +92,7 @@ class ExamFlowTest < ActionDispatch::IntegrationTest
     patch exam_exam_question_path(exam, item), params: {}
     refute item.reload.answered?
 
-    other_exam = Exam.start!(source: @source, category: @category, user: @user)
+    other_exam = Exam.start!(source: @source, category: @category, user: @user, mode: "learning")
     patch exam_exam_question_path(exam, other_exam.exam_questions.first), params: { answer_option_id: item.question.correct_option.id }
     assert_response :not_found
     refute other_exam.exam_questions.first.answered?
@@ -122,12 +122,80 @@ class ExamFlowTest < ActionDispatch::IntegrationTest
     refute item.reload.correct
   end
 
-  test "unfinished exam is offered for the selected category" do
+  test "leaving an unfinished exam discards its progress and prevents reopening" do
     exam = Exam.start!(source: @source, category: @category, user: @user)
+    item = exam.exam_questions.first
+    patch exam_exam_question_path(exam, item), params: { answer_option_id: item.question.correct_option.id }
+    follow_redirect!
+    assert_select "form[action=?][data-turbo-confirm]", exam_path(exam) do
+      assert_select "button[aria-label=?]", "Вийти з іспиту"
+    end
+
+    delete exam_path(exam)
+    assert_redirected_to sections_path(category: "B")
+    refute Exam.exists?(exam.id)
+    refute ExamQuestion.exists?(item.id)
+    get exam_path(exam)
+    assert_response :not_found
+    patch exam_exam_question_path(exam, item), params: { answer_option_id: item.answer_option_id }
+    assert_response :not_found
+
     get sections_path(category: "B")
-    assert_select "a[href=?]", exam_path(exam), text: /Продовжити іспит/
-    get sections_path(category: "A")
     assert_select "a[href=?]", exam_path(exam), count: 0
+    post exams_path, params: { category: "B" }
+    new_exam = @user.exams.last
+    refute_equal exam.id, new_exam.id
+    assert new_exam.exam_questions.none?(&:answered?)
+  end
+
+  test "tab departure invalidates the exam and repeated reports are safe" do
+    post exams_path, params: { category: "B", timed: "false" }
+    exam = @user.exams.last
+    follow_redirect!
+    assert_select "[data-controller~=exam-exit][data-exam-exit-fresh-value=true]"
+    assert_select ".quiz-navigation a[data-turbo-action=replace]", count: 20
+    assert_select "form[data-controller=answer][data-turbo-action=replace]"
+
+    item = exam.exam_questions.first
+    patch exam_exam_question_path(exam, item), params: { answer_option_id: item.question.correct_option.id }
+    follow_redirect!
+    assert_select "[data-controller~=exam-exit][data-exam-exit-fresh-value=false]"
+
+    post abandon_exam_path(exam)
+    assert_response :no_content
+    refute Exam.exists?(exam.id)
+    refute ExamQuestion.exists?(item.id)
+    post abandon_exam_path(exam)
+    assert_response :no_content
+    get exam_path(exam)
+    assert_response :not_found
+  end
+
+  test "tab departure preserves learning sessions and completed exams" do
+    learning = Exam.start!(source: @source, category: @category, user: @user, mode: "learning")
+    exam = Exam.start!(source: @source, category: @category, user: @user)
+    exam.update!(completed_at: Time.current)
+
+    [learning, exam].each do |attempt|
+      get exam_path(attempt)
+      assert_select "[data-controller~=exam-exit]", count: 0
+      post abandon_exam_path(attempt)
+      assert_response :no_content
+      assert Exam.exists?(attempt.id)
+    end
+  end
+
+  test "starting another exam discards any previous unfinished exam" do
+    exam = Exam.start!(source: @source, category: @category, user: @user)
+    learning = Exam.start!(source: @source, category: @category, user: @user, mode: "learning")
+    get sections_path(category: "B")
+    assert_select "a[href=?]", exam_path(exam), count: 0
+    assert_select "a[href=?]", exam_path(learning), count: 1
+
+    post exams_path, params: { category: "B" }
+    refute Exam.exists?(exam.id)
+    assert Exam.exists?(learning.id)
+    assert_equal 1, @user.exams.exam.in_progress.count
   end
 
   test "countdown defaults to twenty minutes and stays fixed across reloads" do
@@ -138,7 +206,7 @@ class ExamFlowTest < ActionDispatch::IntegrationTest
       deadline = exam.expires_at
       travel 3.minutes
       get exam_path(exam)
-      assert_select "[data-controller=exam-timer]", count: 1
+      assert_select "[data-controller~=exam-timer]", count: 1
       assert_select "[role=timer]", text: "17:00"
       assert_equal deadline, exam.reload.expires_at
       post exams_path, params: { category: "B", timed: "false" }
@@ -221,7 +289,7 @@ class ExamFlowTest < ActionDispatch::IntegrationTest
         assert_select ".answer-incorrect", count: 1
         assert_select ".answer-correct", count: 1
         assert_select "header p[aria-label=?]", "Питання 3 з 20"
-        assert_select "[data-controller=exam-timer]", count: 0
+        assert_select "[data-controller~=exam-timer]", count: 0
       end
     end
     follow_redirect!
@@ -298,6 +366,11 @@ class ExamFlowTest < ActionDispatch::IntegrationTest
     assert_response :not_found
     post expire_exam_path(exam)
     assert_response :not_found
+    delete exam_path(exam)
+    assert_response :not_found
+    post abandon_exam_path(exam)
+    assert_response :no_content
+    assert Exam.exists?(exam.id)
     refute exam.reload.completed?
     refute item.reload.answered?
     get root_path

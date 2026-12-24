@@ -27,14 +27,14 @@
         <% end %>
         <nav aria-label="Основна навігація" class="flex items-center gap-1 text-sm font-semibold">
           <% if current_user %>
-            <%= navigation_link "Підготовка", root_path, active: controller_name.in?(["sections", "questions", "exams", "exam_questions"]) %>
-            <%= navigation_link "Статистика", statistics_path, active: controller_name == "statistics" %>
+            <%= navigation_link "Підготовка", root_path, icon_name: :book_open, active: controller_name.in?(["sections", "questions", "exams", "exam_questions"]) %>
+            <%= navigation_link "Статистика", statistics_path, icon_name: :chart_bar, active: controller_name == "statistics" %>
             <details class="profile-menu">
               <summary class="nav-link cursor-pointer" aria-label="Меню профілю"><span class="profile-avatar" aria-hidden="true"><%= current_user.login.first.upcase %></span><span class="hidden md:inline max-w-28 truncate"><%= current_user.login %></span></summary>
               <div class="profile-dropdown">
                 <p class="font-bold break-words mb-3"><%= current_user.login %></p>
-                <%= link_to "Налаштування профілю", edit_profile_path, class: "text-link inline-block mb-3 py-2" %>
-                <%= button_to "Вийти з профілю", session_path, method: :delete, class: "secondary-button w-full" %>
+                <%= link_to edit_profile_path, class: "text-link inline-flex items-center gap-2 mb-3 py-2" do %><%= icon(:cog_6_tooth) %> Налаштування профілю<% end %>
+                <%= button_to session_path, method: :delete, class: "secondary-button w-full" do %><%= icon(:arrow_left_on_rectangle) %> Вийти з профілю<% end %>
               </div>
             </details>
           <% else %>

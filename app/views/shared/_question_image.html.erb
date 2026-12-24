@@ -1,12 +1,17 @@
 <figure class="question-figure" data-controller="image-viewer">
   <%= image_tag question_image_path(image), alt: "Ілюстрація #{image.position} до питання #{question.source_key}", class: "question-image" %>
-  <% if local_assigns[:compact] %>
-    <button type="button" class="quiz-image-open" hidden aria-label="Збільшити ілюстрацію" title="Збільшити ілюстрацію" data-image-viewer-target="trigger" data-action="image-viewer#open"><span aria-hidden="true">⤢</span></button>
-  <% else %>
-    <button type="button" class="image-enlarge" hidden data-image-viewer-target="trigger" data-action="image-viewer#open">Збільшити ілюстрацію ↗</button>
-  <% end %>
+  <button type="button" class="image-enlarge <%= 'quiz-image-open' if local_assigns[:compact] %>" hidden aria-label="Збільшити ілюстрацію" title="Збільшити ілюстрацію" data-image-viewer-target="trigger" data-action="image-viewer#open"><%= icon(:arrows_pointing_out) %></button>
   <dialog class="image-dialog" aria-label="Ілюстрація до питання <%= question.source_key %>" data-image-viewer-target="dialog" data-action="click->image-viewer#backdrop">
-    <div class="image-dialog-toolbar"><span class="text-sm font-semibold">Питання <%= question.source_key %></span><div class="flex gap-2"><button type="button" class="secondary-button text-sm" aria-pressed="false" data-image-viewer-target="zoom" data-action="image-viewer#zoom">Оригінальний розмір</button><button type="button" class="secondary-button text-sm" data-action="image-viewer#close" autofocus>Закрити ×</button></div></div>
+    <div class="image-dialog-toolbar">
+      <span class="text-sm font-semibold">Питання <%= question.source_key %></span>
+      <div class="flex gap-2">
+        <button type="button" class="icon-button" aria-label="Оригінальний розмір" title="Оригінальний розмір" aria-pressed="false" data-image-viewer-target="zoom" data-action="image-viewer#zoom">
+          <span data-image-viewer-target="zoomIn"><%= icon(:magnifying_glass_plus) %></span>
+          <span data-image-viewer-target="zoomOut" hidden><%= icon(:magnifying_glass_minus) %></span>
+        </button>
+        <button type="button" class="icon-button" aria-label="Закрити" title="Закрити" data-action="image-viewer#close" autofocus><%= icon(:x_mark) %></button>
+      </div>
+    </div>
     <div class="image-dialog-body"><%= image_tag question_image_path(image), alt: "Збільшена ілюстрація до питання #{question.source_key}", loading: "lazy", data: { image_viewer_target: "image" } %></div>
   </dialog>
 </figure>

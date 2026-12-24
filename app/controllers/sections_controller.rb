@@ -6,7 +6,6 @@ class SectionsController < ApplicationController
     @review_count = Question.where(section_id: @sections.select(:id), needs_review: true).count
     if current_source && @category
       active = current_user.exams.in_progress.where(question_source: current_source, driving_category: @category).order(started_at: :desc)
-      @active_exam = active.exam.first
       @active_learning = active.learning.first
     end
   end

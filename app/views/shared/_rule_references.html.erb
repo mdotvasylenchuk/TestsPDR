@@ -5,7 +5,7 @@
       <p class="mt-2 text-slate-600"><%= references.fetch("rationale") %></p>
       <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-2">
         <% references.fetch("rules").each do |rule| %>
-          <li><%= link_to "#{rule.fetch('label')} · #{rule.fetch('publisher', 'Greenway')} ↗", rule.fetch("url"), class: "text-link", target: "_blank", rel: "noopener noreferrer", data: { turbo: false } %></li>
+          <li><%= link_to rule.fetch("url"), class: "text-link", target: "_blank", rel: "noopener noreferrer", data: { turbo: false } do %><%= "#{rule.fetch('label')} · #{rule.fetch('publisher', 'Greenway')}" %> <%= icon(:arrow_top_right_on_square) %><% end %></li>
         <% end %>
       </ul>
     <% elsif references.fetch("status") == "outside_pdr" %>

@@ -23,9 +23,9 @@ class Exam < ApplicationRecord
 
     transaction do
       questions = source.questions.for_category(category.code)
+      # Serialize starts for a user to keep just one unfinished exam.
+      user.lock!("FOR NO KEY UPDATE")
       ids = if mode.to_s == "learning"
-        # Serialize learning starts for the same user so each sees the previous set.
-        user.lock!("FOR NO KEY UPDATE")
         learning_question_ids(questions, source: source, user: user)
       else
         questions.reorder(Arel.sql("RANDOM()")).limit(QUESTION_COUNT).pluck(:id)
@@ -33,6 +33,7 @@ class Exam < ApplicationRecord
       unless ids.size == QUESTION_COUNT
         raise NotEnoughQuestions, "Для цієї категорії потрібно щонайменше #{QUESTION_COUNT} питань."
       end
+      user.exams.exam.in_progress.find_each(&:abandon!) if mode.to_s == "exam"
       started_at = Time.current
       create!(question_source: source, driving_category: category, user: user, mode: mode, started_at: started_at,
         expires_at: timed && mode.to_s == "exam" ? started_at + TIME_LIMIT : nil).tap do |exam|
@@ -56,6 +57,12 @@ class Exam < ApplicationRecord
 
   def completed?
     completed_at.present?
+  end
+
+  def abandon!
+    with_lock do
+      destroy! unless completed?
+    end
   end
 
   def answer!(exam_question_id:, answer_option_id:)

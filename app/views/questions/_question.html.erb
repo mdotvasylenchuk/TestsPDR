@@ -19,11 +19,11 @@
       <%= render "shared/rule_references", question: question %>
       <div class="flex flex-wrap gap-3 mt-6">
         <% if next_question %>
-          <%= link_to "Наступне питання →", question_path(next_question, category: category), class: "primary-button", data: { turbo_frame: "_top" } %>
+          <%= link_to question_path(next_question, category: category), class: "primary-button", data: { turbo_frame: "_top" } do %>Наступне питання <%= icon(:arrow_right) %><% end %>
         <% else %>
-          <%= link_to "До питань теми →", questions_path(section_id: question.section_id, category: category), class: "primary-button", data: { turbo_frame: "_top" } %>
+          <%= link_to questions_path(section_id: question.section_id, category: category), class: "primary-button", data: { turbo_frame: "_top" } do %>До питань теми <%= icon(:arrow_right) %><% end %>
         <% end %>
-        <%= link_to "Спробувати ще раз", question_path(question, category: category), class: "secondary-button" %>
+        <%= icon_link :arrow_path, "Спробувати ще раз", question_path(question, category: category) %>
       </div>
     <% else %>
       <%= form_with url: question_answer_attempts_path(question), data: { controller: "answer", action: "change->answer#enable" }, class: "mt-6" do |form| %>

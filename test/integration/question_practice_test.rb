@@ -35,7 +35,7 @@ class QuestionPracticeTest < ActionDispatch::IntegrationTest
     sign_in_as(@user)
 
     get root_path
-    assert_select "a[href=?]", edit_profile_path, text: "Категорія C · Змінити"
+    assert_select "a[href=?][aria-label=?]", edit_profile_path, "Змінити категорію C", text: "Категорія C"
     assert_select 'form[action="/exams"] input[name="category"][value="C"]', count: 2
     assert_select ".topic-row", text: /Вантажівки/
     assert_select ".topic-row", text: /Загальні положення/, count: 0

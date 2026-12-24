@@ -20,7 +20,7 @@
         <% end %>
       </div>
       <%= render "shared/rule_references", question: question %>
-      <% unless exam.completed? %><%= link_to "Наступне питання →", next_url, class: "primary-button quiz-next" %><% end %>
+      <% unless exam.completed? %><%= link_to next_url, class: "primary-button quiz-next", data: { turbo_action: ("replace" if exam.exam?) } do %>Наступне питання <%= icon(:arrow_right) %><% end %><% end %>
     <% elsif exam.completed? %>
       <p class="quiz-feedback text-slate-500">На це питання відповіді не було.</p>
       <div class="space-y-2">
@@ -30,7 +30,7 @@
       </div>
       <%= render "shared/rule_references", question: question %>
     <% else %>
-      <%= form_with url: exam_exam_question_path(exam, item), method: :patch, data: { controller: "answer", answer_auto_submit_value: true, action: "change->answer#choose" } do |form| %>
+      <%= form_with url: exam_exam_question_path(exam, item), method: :patch, data: { controller: "answer", answer_auto_submit_value: true, turbo_action: ("replace" if exam.exam?), action: "change->answer#choose" } do |form| %>
         <fieldset class="space-y-2"><legend class="sr-only">Обери одну відповідь</legend>
           <% question.answer_options.each do |option| %>
             <label class="answer-option cursor-pointer">

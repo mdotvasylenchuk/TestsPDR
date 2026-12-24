@@ -80,3 +80,101 @@ test("answer selection auto-submits only in exam mode and requires a selected op
   assert.equal(submitted, 1)
 })
 
+
+function exitFixture({ fresh = false, active = true, beaconAccepted = true } = {}) {
+  const beacons = []
+  const requests = []
+  const redirects = []
+  const location = { pathname: "/exams/7", replace: url => redirects.push(url) }
+  const controller = loadController("exam_exit", {
+    navigator: {
+      sendBeacon: (url, body) => {
+        beacons.push([url, body.get("authenticity_token")])
+        return beaconAccepted
+      }
+    },
+    fetch: (url, options) => {
+      requests.push([url, options])
+      return Promise.resolve()
+    },
+    window: { location },
+    URLSearchParams
+  })
+  const values = {
+    idValue: "7", freshValue: fresh, abandonUrlValue: "/exams/7/abandon",
+    homeUrlValue: "/sections?category=B", examUrlValue: "/exams/7", csrfTokenValue: "token"
+  }
+  if (active) {
+    const initial = new controller.constructor()
+    Object.assign(initial, values, { freshValue: true })
+    initial.connect()
+  }
+  Object.assign(controller, values)
+
+  function nextController() {
+    return Object.assign(new controller.constructor(), values, { freshValue: false })
+  }
+  return { controller, nextController, beacons, requests, redirects, location }
+}
+
+function renderEvent(examId) {
+  return { detail: { newBody: {
+    querySelector: () => examId ? { dataset: { examId } } : null
+  } } }
+}
+
+test("starting an exam claims the document and changing questions does not abandon it", () => {
+  const fixture = exitFixture({ fresh: true, active: false })
+  fixture.controller.connect()
+  fixture.controller.beforeRender(renderEvent("7"))
+  assert.equal(fixture.beacons.length, 0)
+
+  const next = fixture.nextController()
+  next.connect()
+  assert.equal(fixture.redirects.length, 0)
+  assert.equal(fixture.beacons.length, 0)
+})
+
+test("browser Back abandons immediately and returning via history cannot restore it", () => {
+  const fixture = exitFixture()
+  fixture.controller.connect()
+  fixture.location.pathname = "/sections"
+  fixture.controller.back()
+  fixture.controller.beforeRender(renderEvent(null))
+  assert.deepEqual(fixture.beacons, [["/exams/7/abandon", "token"]])
+  fixture.nextController().connect()
+  assert.deepEqual(fixture.redirects, ["/sections?category=B"])
+
+  fixture.controller.restore({ persisted: true })
+  assert.deepEqual(fixture.redirects, ["/sections?category=B", "/sections?category=B"])
+})
+
+test("leaving or closing the document sends abandonment even when the beacon needs a fallback", () => {
+  const fixture = exitFixture({ beaconAccepted: false })
+  fixture.controller.connect()
+  fixture.controller.leave()
+  fixture.controller.leave()
+  assert.equal(fixture.beacons.length, 1)
+  assert.equal(fixture.requests.length, 1)
+  assert.equal(fixture.requests[0][1].keepalive, true)
+})
+
+test("an exam URL reopened in a new tab or reloaded cannot resume", () => {
+  const fixture = exitFixture({ active: false })
+  fixture.controller.connect()
+  assert.deepEqual(fixture.redirects, ["/sections?category=B"])
+  assert.equal(fixture.beacons.length, 1)
+})
+
+test("the native leave warning does not discard progress when the user stays", () => {
+  const fixture = exitFixture()
+  fixture.controller.connect()
+  let prevented = false
+  const event = { preventDefault: () => { prevented = true }, returnValue: null }
+  fixture.controller.confirmUnload(event)
+  assert.equal(prevented, true)
+  assert.equal(event.returnValue, "")
+  assert.equal(fixture.beacons.length, 0)
+  fixture.controller.beforeRender(renderEvent("7"))
+  assert.equal(fixture.beacons.length, 0)
+})

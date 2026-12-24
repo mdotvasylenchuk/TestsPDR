@@ -5,13 +5,17 @@ class ExamsController < ApplicationController
     raise ActionController::BadRequest unless Exam.modes.key?(mode)
     exam = Exam.start!(source: current_source, category: category, user: current_user, mode: mode,
       timed: params[:timed].nil? || ActiveModel::Type::Boolean.new.cast(params[:timed]))
+    session[:fresh_exam_id] = exam.id if exam.exam?
     redirect_to exam_path(exam), status: :see_other
   rescue Exam::NotEnoughQuestions => error
     redirect_to sections_path(category: category.code), alert: error.message, status: :see_other
   end
 
   def show
+    no_store
     @exam = current_user.exams.includes(:driving_category).find(params[:id])
+    @fresh_exam = session[:fresh_exam_id] == @exam.id
+    session.delete(:fresh_exam_id) if @fresh_exam
     @exam.expire_if_due!
     @exam.finish_if_failed!
     @items = @exam.exam_questions.includes(:answer_option, question: [:section, :answer_options, :question_images]).to_a
@@ -22,6 +26,20 @@ class ExamsController < ApplicationController
     default_item = @exam.completed? ? @items.select(&:answered?).max_by { |item| [item.answered_at, item.id] } : @items.find { |item| !item.answered? }
     @item = @items.find { |item| item.position == position } || default_item || @items.first
     @next_url = exam_path(@exam, position: @exam.next_unanswered_position(after: @item.position)) unless @exam.completed?
+  end
+
+  def destroy
+    exam = current_user.with_lock("FOR NO KEY UPDATE") do
+      current_user.exams.exam.find(params[:id]).tap(&:abandon!)
+    end
+    redirect_to sections_path(category: exam.driving_category.code), status: :see_other
+  end
+
+  def abandon
+    current_user.with_lock("FOR NO KEY UPDATE") do
+      current_user.exams.exam.find_by(id: params[:id])&.abandon!
+    end
+    head :no_content
   end
 
   def expire

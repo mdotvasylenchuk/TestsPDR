@@ -8,8 +8,8 @@
   input[type="radio"], input[type="checkbox"] { @apply accent-blue-800; }
 }
 @layer components {
-  .primary-button { @apply inline-flex items-center justify-center rounded-md bg-blue-800 px-5 py-3 text-white font-semibold hover:bg-blue-900 disabled:opacity-40 disabled:cursor-not-allowed; }
-  .secondary-button { @apply inline-flex items-center justify-center rounded-md border border-slate-300 bg-white px-4 py-3 font-semibold text-slate-700 hover:border-blue-700; }
+  .primary-button { @apply inline-flex items-center justify-center gap-2 rounded-md bg-blue-800 px-5 py-3 text-white font-semibold hover:bg-blue-900 disabled:opacity-40 disabled:cursor-not-allowed; }
+  .secondary-button { @apply inline-flex items-center justify-center gap-2 rounded-md border border-slate-300 bg-white px-4 py-3 font-semibold text-slate-700 hover:border-blue-700; }
   .field { @apply rounded-md border border-slate-300 bg-white px-4 py-3 text-slate-900; }
   .road-logo { @apply inline-flex items-center justify-center border-2 border-white rounded-md px-2 py-1 text-base tracking-wide; border-bottom-color: #fde047; }
   .topic-list { @apply border-t border-slate-200; }
@@ -84,15 +84,19 @@
   label.answer-option { @apply hover:border-blue-400; }
   label.answer-option:has(input:focus-visible) { @apply outline outline-2 outline-offset-2 outline-blue-700; }
   .answer-feedback { @apply mt-5 font-bold border-l-4 border-current pl-3 py-1; }
-  .question-figure { @apply my-5; }
+  .ui-icon { @apply inline-block shrink-0 align-middle; width: 1.25rem; height: 1.25rem; }
+  .icon-button { @apply inline-flex items-center justify-center rounded-lg border border-slate-200 bg-white text-slate-600 hover:border-blue-300 hover:bg-blue-50 hover:text-blue-800; width: 44px; height: 44px; }
+  .icon-button[aria-pressed="true"] { @apply bg-blue-100 text-blue-900 border-blue-300; }
+  .question-figure { @apply my-5 relative; }
   .question-figure .question-image { @apply my-0; }
-  .image-enlarge { @apply block mx-auto mt-2 text-xs font-semibold text-blue-800 underline underline-offset-4 p-2; min-height: 44px; }
-  .image-dialog { @apply rounded-xl border border-slate-200 bg-white p-0; width: min(1100px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); }
+  .image-enlarge { @apply absolute right-2 bottom-2 inline-flex items-center justify-center rounded-xl border border-slate-200 text-blue-900 shadow-md transition hover:bg-blue-50 hover:border-blue-300 active:scale-95; width: 44px; height: 44px; background: rgb(255 255 255 / 95%); }
+  .image-enlarge .ui-icon { width: 23px; height: 23px; }
+  .image-dialog { @apply rounded-xl border border-slate-200 bg-white p-0; width: calc(100vw - 24px); max-width: none; max-height: calc(100dvh - 24px); }
   .image-dialog::backdrop { background: rgb(15 23 42 / 75%); }
   .image-dialog-toolbar { @apply sticky top-0 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white p-3; }
   .image-dialog-body { @apply overflow-auto p-3; max-height: calc(100dvh - 140px); }
-  .image-dialog-body img { @apply block h-auto mx-auto; max-width: 100%; }
-  .image-dialog-body img.image-full-size { max-width: none; }
+  .image-dialog-body img { @apply block mx-auto; width: 100%; height: auto; max-height: calc(100dvh - 140px); object-fit: contain; }
+  .image-dialog-body img.image-full-size { width: auto; max-width: none; max-height: none; }
   .view-tabs { @apply flex gap-1 border-b border-slate-200 mb-5; }
   .view-tab { @apply px-4 py-3 font-semibold text-sm text-slate-600 border-b-2 border-transparent hover:text-blue-800; }
   .view-tab-current { @apply border-blue-800 text-blue-800; }
@@ -113,14 +117,14 @@
   .pagination { @apply grid grid-cols-3 items-center gap-3 mt-7; }
   .pagination .secondary-button { @apply px-2 sm:px-4 text-sm; }
   .password-field { @apply relative; }
-  .password-toggle { @apply absolute right-1 top-1 bottom-1 rounded px-3 text-xs font-semibold text-blue-800 hover:bg-blue-50; min-height: 40px; }
+  .password-toggle { @apply absolute right-1 top-1 bottom-1 inline-flex items-center justify-center rounded px-3 text-blue-800 hover:bg-blue-50; min-height: 40px; }
 }
 
 @layer components {
   .quiz-page { @apply bg-white; }
   .quiz-main { @apply mx-auto px-4 sm:px-6; max-width: 920px; }
   .quiz-toolbar { @apply sticky top-0 z-20 flex items-center gap-2 border-b border-slate-200 bg-white; min-height: 56px; }
-  .quiz-back { @apply inline-flex shrink-0 items-center justify-center text-xl text-slate-500 hover:text-blue-800; width: 36px; min-height: 44px; }
+  .quiz-back { @apply inline-flex shrink-0 items-center justify-center rounded-lg text-slate-500 hover:bg-slate-100 hover:text-blue-800; width: 44px; min-height: 44px; }
   .quiz-context { @apply flex-1 min-w-0 text-sm font-semibold text-slate-600; }
   .quiz-toolbar .exam-timer { @apply border-0 bg-transparent p-0 text-sm; }
   .quiz-navigation { @apply sticky z-10 flex gap-1.5 overflow-x-auto border-b border-slate-200 bg-white py-2; top: 56px; scrollbar-width: thin; scrollbar-color: #94a3b8 transparent; overscroll-behavior-x: contain; }
@@ -132,7 +136,7 @@
   .quiz-illustrations .question-figure { @apply relative m-0; }
   .quiz-illustrations .question-figure + .question-figure { @apply mt-3; }
   .quiz-illustrations .question-image { max-height: 190px; }
-  .quiz-image-open { @apply absolute right-1 bottom-1 inline-flex items-center justify-center rounded-md border border-slate-200 bg-white text-xl text-slate-600 hover:text-blue-800; width: 44px; height: 44px; }
+  .quiz-image-open { @apply right-1 bottom-1; }
   .quiz-answers { @apply min-w-0; }
   .quiz-answers .answer-option { @apply p-3 text-base; line-height: 1.4; }
   .quiz-answers .option-number { @apply w-4; }

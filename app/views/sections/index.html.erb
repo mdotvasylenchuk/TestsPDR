@@ -2,7 +2,7 @@
 <div class="page-heading">
   <div><p class="eyebrow">Твій маршрут до посвідчення</p><h1 class="text-3xl md:text-4xl font-bold tracking-tight">Що вивчаємо сьогодні?</h1><p class="text-slate-600 mt-2">Навчайся у своєму темпі або перевір готовність до іспиту.</p></div>
   <% if @category %>
-    <%= link_to "Категорія #{@category.code} · Змінити", edit_profile_path, class: "secondary-button" %>
+    <%= link_to edit_profile_path, class: "secondary-button", aria: { label: "Змінити категорію #{@category.code}" }, title: "Змінити категорію" do %><%= icon(:cog_6_tooth) %> Категорія <%= @category.code %><% end %>
   <% end %>
 </div>
 
@@ -17,42 +17,38 @@
       <p class="text-slate-600 mt-2 grow">20 випадкових питань. Розбирай правильні відповіді після кожної спроби й переходь далі, коли готовий.</p>
       <p class="mode-meta">Без таймера · Без ліміту помилок</p>
       <% if @active_learning %>
-        <%= link_to "Продовжити навчання →", exam_path(@active_learning), class: "primary-button w-full" %>
+        <%= link_to exam_path(@active_learning), class: "primary-button w-full" do %>Продовжити навчання <%= icon(:arrow_right) %><% end %>
         <details class="new-attempt"><summary>Почати інший набір питань</summary><p class="text-sm text-slate-600 mt-3 mb-3">Попереднє навчання залишиться в історії відповідей.</p><%= button_to "Нове навчання", exams_path, params: { category: @category.code, mode: "learning" }, class: "secondary-button w-full" %></details>
       <% else %>
-        <%= button_to "Розпочати навчання →", exams_path, params: { category: @category.code, mode: "learning" }, class: "primary-button w-full" %>
+        <%= button_to exams_path, params: { category: @category.code, mode: "learning" }, class: "primary-button w-full" do %>Розпочати навчання <%= icon(:arrow_right) %><% end %>
       <% end %>
     </section>
     <section class="mode-panel mode-panel-exam" aria-labelledby="exam-heading">
       <p class="eyebrow">02 / Перевірити себе</p>
       <h2 id="exam-heading" class="text-2xl font-bold">Іспит</h2>
       <p class="text-slate-600 mt-2 grow">20 випадкових питань. Одразу переходиш до наступного. Третя помилка завершує спробу.</p>
-      <% if @active_exam %>
-        <p class="mode-meta">Є незавершена спроба</p>
-        <%= link_to "Продовжити іспит →", exam_path(@active_exam), class: "primary-button w-full" %>
-      <% end %>
-      <%= tag.details open: !@active_exam, class: "exam-settings#{' new-attempt' if @active_exam}" do %>
-        <summary><%= @active_exam ? "Розпочати новий іспит" : "Налаштування іспиту" %></summary>
+      <details open class="exam-settings">
+        <summary>Налаштування іспиту</summary>
         <%= form_with url: exams_path, class: "mt-3" do |form| %>
           <%= form.hidden_field :category, value: @category.code %><%= form.hidden_field :mode, value: "exam" %>
           <fieldset class="timer-choice"><legend class="sr-only">Обмеження часу</legend>
             <label><%= form.radio_button :timed, "true", checked: true %><span>20 хвилин</span></label>
             <label><%= form.radio_button :timed, "false" %><span>Без таймера</span></label>
           </fieldset>
-          <%= form.submit @active_exam ? "Новий іспит →" : "Розпочати іспит →", class: "primary-button w-full mt-4" %>
+          <%= form.button class: "primary-button w-full mt-4" do %>Розпочати іспит <%= icon(:arrow_right) %><% end %>
         <% end %>
-      <% end %>
+      </details>
     </section>
   </div>
 
   <%= link_to statistics_path(category: @category.code, mistakes: "1", sort: "mistakes"), class: "mistakes-link" do %>
-    <span><strong class="block">Попрацювати над помилками</strong><span class="text-sm text-slate-600">Знайди питання, які поки даються найважче</span></span><span aria-hidden="true">→</span>
+    <span><strong class="block">Попрацювати над помилками</strong><span class="text-sm text-slate-600">Знайди питання, які поки даються найважче</span></span><%= icon(:arrow_right) %>
   <% end %>
 
   <section class="mt-10" aria-labelledby="topics-heading" data-controller="topic-filter">
     <div class="page-heading mb-4">
       <div><h2 id="topics-heading" class="text-2xl font-bold">Підготовка за темами</h2><p class="text-sm text-slate-500 mt-1"><%= @sections.size %> тем · <%= @counts.values.sum %> питань для категорії <%= @category.code %></p></div>
-      <%= link_to "Усі питання та пошук →", questions_path(category: @category.code), class: "text-link" %>
+      <%= link_to questions_path(category: @category.code), class: "text-link inline-flex items-center gap-2" do %><%= icon(:magnifying_glass) %> Усі питання та пошук<% end %>
     </div>
     <div class="mb-3" data-topic-filter-target="controls" hidden>
       <label for="topic-search" class="sr-only">Знайти тему за назвою чи номером</label>
@@ -62,7 +58,7 @@
     <div class="topic-list">
       <% @sections.each do |section| %>
         <%= link_to questions_path(section_id: section.id, category: @category.code), class: "topic-row", data: { topic_filter_target: "item", topic_filter_text: "#{section.code} #{section.name}" } do %>
-          <span class="topic-number"><%= section.code %></span><span class="grow font-semibold"><%= section.name.downcase.capitalize %></span><span class="text-sm text-slate-500 whitespace-nowrap"><%= @counts.fetch(section.id, 0) %> пит.</span><span class="text-slate-400 hidden sm:inline" aria-hidden="true">→</span>
+          <span class="topic-number"><%= section.code %></span><span class="grow font-semibold"><%= section.name.downcase.capitalize %></span><span class="text-sm text-slate-500 whitespace-nowrap"><%= @counts.fetch(section.id, 0) %> пит.</span><%= icon(:chevron_right, class_name: "text-slate-400 hidden sm:inline") %>
         <% end %>
       <% end %>
     </div>

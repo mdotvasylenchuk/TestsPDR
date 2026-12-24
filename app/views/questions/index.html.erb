@@ -1,5 +1,5 @@
 <% content_for :title, "#{@section&.name || 'Питання'} | Мої ПДР" %>
-<%= link_to "До всіх тем", sections_path(category: @category), class: "text-blue-700 font-semibold" %>
+<%= icon_link :arrow_left, "До всіх тем", sections_path(category: @category) %>
 <h1 class="text-2xl md:text-3xl font-bold mt-5 mb-6"><%= @section ? @section.name.downcase.capitalize : "Питання для категорії #{@category}" %></h1>
 <%= form_with url: questions_path, method: :get, class: "flex flex-wrap gap-3 mb-6" do |form| %>
   <%= form.hidden_field :category, value: @category %>
@@ -7,8 +7,8 @@
   <%= form.label :q, "Пошук у питаннях та відповідях", class: "sr-only" %>
   <%= form.search_field :q, value: @query, placeholder: "Знайти питання…", class: "field grow min-w-0 w-full sm:w-auto", size: 16, maxlength: 200 %>
   <label class="flex items-center gap-2"><%= form.check_box :review, { checked: params[:review] == "1" }, "1", "0" %> Потребують звірки</label>
-  <%= form.submit "Знайти", class: "primary-button" %>
-  <% if @query.present? || params[:review] == "1" %><%= link_to "Скинути", questions_path(category: @category, section_id: @section&.id), class: "text-link p-3" %><% end %>
+  <%= form.button class: "primary-button", aria: { label: "Знайти" }, title: "Знайти" do %><%= icon(:magnifying_glass) %><% end %>
+  <% if @query.present? || params[:review] == "1" %><%= icon_link :arrow_path, "Скинути фільтри", questions_path(category: @category, section_id: @section&.id) %><% end %>
 <% end %>
 <p class="text-sm text-slate-500 mb-3">Знайдено: <%= @total %></p>
 <div class="topic-list">

@@ -14,7 +14,9 @@ class PreparationRenderingTest < Minitest::Test
       sections: [Section.new(1, "12", "ПРОЇЗД ПЕРЕХРЕСТЬ")], counts: { 1 => 22 }, review_count: 0
     })
     doc = Nokogiri::HTML.fragment(html)
-    assert_equal "Категорія C · Змінити", doc.at_css('a[href="/profile/edit"]').text
+    category_link = doc.at_css('a[href="/profile/edit"]')
+    assert_equal "Категорія C", category_link.text.strip
+    assert_equal "Змінити категорію C", category_link["aria-label"]
     assert_equal 2, doc.css(".mode-panel").count
     assert_equal ["C", "C"], doc.css('form[action="/exams"] input[name="category"]').map { |input| input["value"] }
     assert_equal ["learning", "exam"], doc.css('input[name="mode"]').map { |input| input["value"] }

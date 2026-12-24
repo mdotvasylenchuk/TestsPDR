@@ -1,8 +1,8 @@
 <% pages = [(total / per_page.to_f).ceil, 1].max %>
 <% if pages > 1 %>
   <nav aria-label="<%= label %>" class="pagination">
-    <% if page > 1 %><%= link_to "← Назад", public_send(path, request.query_parameters.merge(page: page - 1)), class: "secondary-button" %><% else %><span></span><% end %>
+    <% if page > 1 %><%= icon_link :chevron_left, "Попередня сторінка", public_send(path, request.query_parameters.merge(page: page - 1)) %><% else %><span></span><% end %>
     <span class="text-sm text-slate-500 text-center">Сторінка <strong><%= page %></strong> з <%= pages %></span>
-    <% if page < pages %><%= link_to "Далі →", public_send(path, request.query_parameters.merge(page: page + 1)), class: "secondary-button" %><% else %><span></span><% end %>
+    <% if page < pages %><%= icon_link :chevron_right, "Наступна сторінка", public_send(path, request.query_parameters.merge(page: page + 1)), class_name: "icon-button justify-self-end" %><% else %><span></span><% end %>
   </nav>
 <% end %>
