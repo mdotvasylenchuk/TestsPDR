@@ -377,6 +377,86 @@ class ExamFlowTest < ActionDispatch::IntegrationTest
     assert_select "a[href=?]", exam_path(exam), count: 0
   end
 
+  test "mistake review requires three correct review answers and any wrong answer resets it" do
+    question = Question.find(@eligible_ids.first)
+    wrong = question.answer_options.find_by!(correct: false)
+    post question_answer_attempts_path(question), params: { answer_option_id: wrong.id }
+    review = @user.mistake_reviews.find_by!(question: question)
+    assert_equal 0, review.points
+
+    answer_review = lambda do |option|
+      post exams_path, params: { category: "B", mode: "mistakes" }
+      session = Exam.last
+      assert session.mistakes?
+      refute session.timed?
+      assert_equal [question.id], session.exam_questions.pluck(:question_id)
+      item = session.exam_questions.first
+      patch exam_exam_question_path(session, item), params: { answer_option_id: option.id }
+      assert session.reload.completed?
+      follow_redirect!
+      assert_select "header p[aria-label=?]", "Питання 1 з 1"
+      assert_select ".exam-completion", text: /Роботу над помилками завершено/
+      patch exam_exam_question_path(session, item), params: { answer_option_id: option.id }
+      item.reload
+    end
+
+    assert_equal 1, answer_review.call(question.correct_option).mistake_points
+    assert_equal 1, review.reload.points
+    post question_answer_attempts_path(question), params: { answer_option_id: question.correct_option.id }
+    assert_equal 1, review.reload.points
+    assert_equal 2, answer_review.call(question.correct_option).mistake_points
+    post question_answer_attempts_path(question), params: { answer_option_id: wrong.id }
+    assert_equal 0, review.reload.points
+    assert_equal 1, answer_review.call(question.correct_option).mistake_points
+    assert_equal 0, answer_review.call(wrong).mistake_points
+    3.times { |index| assert_equal index + 1, answer_review.call(question.correct_option).mistake_points }
+    assert_equal 3, review.reload.points
+    assert_no_difference "Exam.count" do
+      post exams_path, params: { category: "B", mode: "mistakes" }
+    end
+    assert_redirected_to sections_path(category: "B")
+    post question_answer_attempts_path(question), params: { answer_option_id: wrong.id }
+    assert_equal 0, review.reload.points
+  end
+
+  test "exam and learning answers reset mistake points only when wrong" do
+    %w[exam learning].each do |mode|
+      session = Exam.start!(source: @source, category: @category, user: @user, mode: mode)
+      correct_item, wrong_item = session.exam_questions.first(2)
+      [correct_item, wrong_item].each do |item|
+        @user.mistake_reviews.find_or_initialize_by(question_id: item.question_id).update!(points: 2)
+      end
+      session.answer!(exam_question_id: correct_item.id, answer_option_id: correct_item.question.correct_option.id)
+      assert_equal 2, @user.mistake_reviews.find_by!(question_id: correct_item.question_id).points
+      session.answer!(exam_question_id: wrong_item.id, answer_option_id: wrong_item.question.answer_options.find_by!(correct: false).id)
+      assert_equal 0, @user.mistake_reviews.find_by!(question_id: wrong_item.question_id).points
+    end
+  end
+
+  test "mistake review samples twenty eligible distinct questions and retains abandoned exam mistakes" do
+    exam = Exam.start!(source: @source, category: @category, user: @user)
+    item = exam.exam_questions.first
+    wrong = item.question.answer_options.find_by!(correct: false)
+    patch exam_exam_question_path(exam, item), params: { answer_option_id: wrong.id }
+    delete exam_path(exam)
+    assert_equal 0, @user.mistake_reviews.find_by!(question_id: item.question_id).points
+
+    Question.where(id: @eligible_ids).find_each do |question|
+      question.answer_options.find_by!(correct: false).answer_attempts.create!(user: @user)
+    end
+    @foreign_question.answer_options.find_by!(correct: false).answer_attempts.create!(user: @user)
+    review = Exam.start!(source: @source, category: @category, user: @user, mode: "mistakes")
+    assert_equal 20, review.exam_questions.count
+    assert_equal 20, review.exam_questions.pluck(:question_id).uniq.size
+    assert_empty review.exam_questions.pluck(:question_id) - @eligible_ids
+    first = review.exam_questions.first
+    review.answer!(exam_question_id: first.id, answer_option_id: first.question.correct_option.id)
+    refute review.reload.completed?
+    assert_equal 1, @user.mistake_reviews.find_by!(question_id: first.question_id).points
+    get root_path
+    assert_select "a[href=?]", exam_path(review), text: /Продовжити роботу над помилками/
+  end
+
   private
 
   def create_question(section, number)

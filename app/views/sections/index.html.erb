@@ -39,10 +39,28 @@
         <% end %>
       </details>
     </section>
+    <section class="mode-panel" aria-labelledby="mistakes-heading">
+      <p class="eyebrow">03 / Закріпити знання</p>
+      <h2 id="mistakes-heading" class="text-2xl font-bold">Робота над помилками</h2>
+      <p class="text-slate-600 mt-2 grow">До 20 випадкових питань із помилками. Три правильні відповіді поспіль виправляють питання. Нова помилка скидає прогрес.</p>
+      <p class="mode-meta">Невиправлених питань: <%= @mistakes_count.to_i %></p>
+      <% if @active_mistakes %>
+        <%= link_to "Продовжити роботу над помилками", exam_path(@active_mistakes), class: "primary-button w-full" %>
+      <% end %>
+      <% if @mistakes_count.to_i.positive? %>
+        <% if @active_mistakes %>
+          <details class="new-attempt"><summary>Почати інший набір питань</summary><p class="text-sm text-slate-600 mt-3 mb-3">Прогрес виправлення помилок збережеться.</p><%= button_to "Новий набір помилок", exams_path, params: { category: @category.code, mode: "mistakes" }, class: "secondary-button w-full" %></details>
+        <% else %>
+          <%= button_to "Розпочати роботу над помилками", exams_path, params: { category: @category.code, mode: "mistakes" }, class: "primary-button w-full" %>
+        <% end %>
+      <% else %>
+        <p class="text-green-800 font-semibold">Невиправлених помилок немає.</p>
+      <% end %>
+    </section>
   </div>
 
   <%= link_to statistics_path(category: @category.code, mistakes: "1", sort: "mistakes"), class: "mistakes-link" do %>
-    <span><strong class="block">Попрацювати над помилками</strong><span class="text-sm text-slate-600">Знайди питання, які поки даються найважче</span></span><%= icon(:arrow_right) %>
+    <span><strong class="block">Статистика помилок</strong><span class="text-sm text-slate-600">Знайди питання, які поки даються найважче</span></span><%= icon(:arrow_right) %>
   <% end %>
 
   <section class="mt-10" aria-labelledby="topics-heading" data-controller="topic-filter">

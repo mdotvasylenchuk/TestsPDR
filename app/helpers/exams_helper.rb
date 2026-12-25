@@ -1,6 +1,6 @@
 module ExamsHelper
   def exam_mode_name(exam)
-    exam.learning? ? "Навчання" : "Іспит"
+    { "learning" => "Навчання", "exam" => "Іспит", "mistakes" => "Робота над помилками" }.fetch(exam.mode)
   end
 
   def exam_answer_label(item)

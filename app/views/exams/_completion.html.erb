@@ -1,9 +1,14 @@
 <section class="exam-completion" role="status" aria-labelledby="completion-heading">
-  <h2 id="completion-heading" class="text-xl md:text-2xl font-bold"><%= exam.learning? ? "Навчання завершено" : (exam.timed_out? ? "Час вичерпано" : (incorrect_count >= Exam::ERROR_LIMIT ? "Іспит завершено: третя помилка" : "Іспит завершено")) %></h2>
-  <p class="mt-3 font-semibold"><span class="text-green-800">Правильно: <%= correct_count %> / <%= Exam::QUESTION_COUNT %>.</span> <span class="text-red-700">Помилок: <%= incorrect_count %>.</span> Без відповіді: <%= Exam::QUESTION_COUNT - answered_count %>.</p>
+  <h2 id="completion-heading" class="text-xl md:text-2xl font-bold"><%= exam.mode == "mistakes" ? "Роботу над помилками завершено" : exam.learning? ? "Навчання завершено" : (exam.timed_out? ? "Час вичерпано" : (incorrect_count >= Exam::ERROR_LIMIT ? "Іспит завершено: третя помилка" : "Іспит завершено")) %></h2>
+  <p class="mt-3 font-semibold"><span class="text-green-800">Правильно: <%= correct_count %> / <%= @items.size %>.</span> <span class="text-red-700">Помилок: <%= incorrect_count %>.</span> Без відповіді: <%= @items.size - answered_count %>.</p>
+  <% if exam.mode == "mistakes" %>
+    <p class="mt-2">Виправлено питань: <%= @fixed_count %>. <% if @mistakes_count.zero? %>Усі помилки виправлено!<% else %>Залишилося виправити: <%= @mistakes_count %>.<% end %></p>
+  <% end %>
   <div class="flex flex-wrap items-center gap-3 mt-4">
     <%= link_to "Переглянути відповіді", "#exam-answers", class: "primary-button" %>
     <%= link_to "Усі мої помилки", statistics_path(category: exam.driving_category.code, mistakes: "1", sort: "mistakes"), class: "secondary-button" %>
-    <%= button_to exam.learning? ? "Нове навчання" : "Новий іспит", exams_path, params: { category: exam.driving_category.code, timed: exam.timed?, mode: exam.mode }, class: "text-link p-3" %>
+    <% if exam.mode != "mistakes" || @mistakes_count.positive? %>
+      <%= button_to({ "learning" => "Нове навчання", "exam" => "Новий іспит", "mistakes" => "Новий набір помилок" }.fetch(exam.mode), exams_path, params: { category: exam.driving_category.code, timed: exam.timed?, mode: exam.mode }, class: "text-link p-3") %>
+    <% end %>
   </div>
 </section>

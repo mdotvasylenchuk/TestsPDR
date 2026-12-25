@@ -2,6 +2,9 @@
 <article id="exam-answers" tabindex="-1" class="quiz-question <%= 'quiz-question-illustrated' if question.question_images.any? %>">
   <div class="quiz-prompt">
     <% if question.needs_review? %><span class="review-tag mb-2">Відповідь потребує звірки зі сканом</span><% end %>
+    <% if exam.mode == "mistakes" %>
+      <p class="text-sm font-semibold mb-2" role="status">Прогрес виправлення: <%= @mistake_points %>/<%= MistakeReview::REQUIRED_POINTS %><% if @mistake_points == MistakeReview::REQUIRED_POINTS %> · Питання виправлено!<% end %></p>
+    <% end %>
     <h2><%= question.body %></h2>
   </div>
   <% if question.question_images.any? %>

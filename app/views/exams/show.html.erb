@@ -23,13 +23,13 @@
 <%= tag.div data: quiz_data do %>
   <header class="quiz-toolbar">
     <% if active_exam %>
-      <%= button_to exam_path(@exam), method: :delete, class: "quiz-back", aria: { label: "Вийти з іспиту" }, title: "Вийти з іспиту", form: { data: { turbo_confirm: "Ви впевнені, що хочете вийти з іспиту? Прогрес буде втрачено." } } do %><%= icon(:arrow_left_on_rectangle) %><% end %>
+      <%= button_to exam_path(@exam), method: :delete, class: "quiz-back", aria: { label: "Вийти з іспиту" }, title: "Вийти з іспиту", form: { data: { turbo_confirm: "Ви впевнені, що хочете вийти з іспиту? Результат іспиту буде втрачено. Помилки збережуться." } } do %><%= icon(:arrow_left_on_rectangle) %><% end %>
     <% else %>
       <%= icon_link :arrow_left, "До підготовки", sections_path(category: @exam.driving_category.code), class_name: "quiz-back" %>
     <% end %>
     <h1 class="sr-only"><%= exam_mode_name(@exam) %>: категорія <%= @exam.driving_category.code %></h1>
     <span class="quiz-context" aria-hidden="true"><%= exam_mode_name(@exam) %> <span class="text-slate-400 ml-1"><%= @exam.driving_category.code %></span></span>
-    <p class="quiz-position" aria-label="Питання <%= @item.position %> з <%= Exam::QUESTION_COUNT %>"><%= @item.position %> / <%= Exam::QUESTION_COUNT %></p>
+    <p class="quiz-position" aria-label="Питання <%= @item.position %> з <%= @items.size %>"><%= @item.position %> / <%= @items.size %></p>
     <% if timer_active %>
       <span class="inline-flex items-center gap-1 shrink-0" title="Залишилось часу">
         <%= icon(:clock, class_name: "text-slate-400") %>

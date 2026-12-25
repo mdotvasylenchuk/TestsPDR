@@ -3,6 +3,7 @@ class User < ApplicationRecord
   has_many :sessions, dependent: :destroy
   has_many :exams, dependent: :destroy
   has_many :answer_attempts, dependent: :destroy
+  has_many :mistake_reviews, dependent: :destroy
 
   normalizes :login, with: ->(value) { value.strip.downcase }
   validates :study_category, inclusion: { in: Pdr::Dataset::CATEGORIES }

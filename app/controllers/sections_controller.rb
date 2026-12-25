@@ -7,6 +7,8 @@ class SectionsController < ApplicationController
     if current_source && @category
       active = current_user.exams.in_progress.where(question_source: current_source, driving_category: @category).order(started_at: :desc)
       @active_learning = active.learning.first
+      @active_mistakes = active.mistakes.first
+      @mistakes_count = current_user.mistake_reviews.pending.where(question_id: current_source.questions.for_category(@category.code).select(:id)).count
     end
   end
 end

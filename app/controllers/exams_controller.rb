@@ -25,6 +25,11 @@ class ExamsController < ApplicationController
     position = params[:position].to_i
     default_item = @exam.completed? ? @items.select(&:answered?).max_by { |item| [item.answered_at, item.id] } : @items.find { |item| !item.answered? }
     @item = @items.find { |item| item.position == position } || default_item || @items.first
+    if @exam.mistakes?
+      @mistake_points = @item.mistake_points || current_user.mistake_reviews.find_by(question_id: @item.question_id)&.points || 0
+      @fixed_count = @items.count { |item| item.mistake_points == MistakeReview::REQUIRED_POINTS }
+      @mistakes_count = current_user.mistake_reviews.pending.where(question_id: @exam.question_source.questions.for_category(@exam.driving_category.code).select(:id)).count
+    end
     @next_url = exam_path(@exam, position: @exam.next_unanswered_position(after: @item.position)) unless @exam.completed?
   end
 

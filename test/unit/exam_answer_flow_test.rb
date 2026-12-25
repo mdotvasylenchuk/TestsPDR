@@ -41,6 +41,7 @@ class ExamAnswerFlowTest < Minitest::Test
     @exam.define_singleton_method(:completed?) { @saved_completion.present? }
     @exam.define_singleton_method(:completed_at) { @saved_completion }
     @exam.define_singleton_method(:exam?) { !@learning }
+    @exam.define_singleton_method(:mistakes?) { false }
     @exam.define_singleton_method(:expired?) { |at:| false }
     @exam.define_singleton_method(:update!) do |attributes|
       raise "Completion must be saved under the exam lock" unless @locked

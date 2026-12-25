@@ -11,26 +11,35 @@ class Exam < ApplicationRecord
   belongs_to :question_source
   belongs_to :driving_category
   belongs_to :user
-  enum :mode, { exam: "exam", learning: "learning" }, default: "exam", validate: true
+  enum :mode, { exam: "exam", learning: "learning", mistakes: "mistakes" }, default: "exam", validate: true
   has_many :exam_questions, -> { order(:position) }, dependent: :destroy
 
   scope :in_progress, -> { where(completed_at: nil) }
   validates :started_at, presence: true
-  validates :expires_at, absence: true, if: :learning?
+  validates :expires_at, absence: true, unless: :exam?
 
   def self.start!(source:, category:, user:, timed: true, mode: "exam")
     raise NotEnoughQuestions, "Спочатку імпортуй базу питань." unless source
 
     transaction do
       questions = source.questions.for_category(category.code)
-      # Serialize starts for a user to keep just one unfinished exam.
+      # Serialize starts for a user to avoid overlapping exam or mistake review sessions.
       user.lock!("FOR NO KEY UPDATE")
+      if mode.to_s == "mistakes"
+        user.exams.mistakes.in_progress.find_each do |previous|
+          previous.with_lock { previous.update!(completed_at: Time.current) unless previous.completed? }
+        end
+      end
       ids = if mode.to_s == "learning"
         learning_question_ids(questions, source: source, user: user)
+      elsif mode.to_s == "mistakes"
+        questions.where(id: user.mistake_reviews.pending.select(:question_id)).reorder(Arel.sql("RANDOM()")).limit(QUESTION_COUNT).pluck(:id)
       else
         questions.reorder(Arel.sql("RANDOM()")).limit(QUESTION_COUNT).pluck(:id)
       end
-      unless ids.size == QUESTION_COUNT
+      if mode.to_s == "mistakes"
+        raise NotEnoughQuestions, "Усі помилки виправлено!" if ids.empty?
+      elsif ids.size != QUESTION_COUNT
         raise NotEnoughQuestions, "Для цієї категорії потрібно щонайменше #{QUESTION_COUNT} питань."
       end
       user.exams.exam.in_progress.find_each(&:abandon!) if mode.to_s == "exam"
@@ -123,7 +132,7 @@ class Exam < ApplicationRecord
     return false if completed?
 
     counts = ExamQuestion.where(exam_id: id).where.not(answer_option_id: nil).group(:correct).count
-    if counts.values.sum >= QUESTION_COUNT || (exam? && counts.fetch(false, 0) >= ERROR_LIMIT)
+    if counts.values.sum >= (mistakes? ? exam_questions.size : QUESTION_COUNT) || (exam? && counts.fetch(false, 0) >= ERROR_LIMIT)
       update!(completed_at: at)
       true
     else

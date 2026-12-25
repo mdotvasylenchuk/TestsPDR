@@ -7,6 +7,7 @@ class RegisterUser
       if first_profile
         Exam.where(user_id: nil).update_all(user_id: user.id)
         AnswerAttempt.where(user_id: nil).update_all(user_id: user.id)
+        MistakeReview.import_history!(user)
       end
       user
     end

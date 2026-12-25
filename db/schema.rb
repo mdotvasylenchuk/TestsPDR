@@ -10,7 +10,7 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_11_30_000000) do
+ActiveRecord::Schema[8.1].define(version: 2026_12_25_000000) do
   # These are extensions that must be enabled in order to support this database
   enable_extension "pg_catalog.plpgsql"
 
@@ -62,6 +62,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_000000) do
     t.datetime "answered_at"
     t.datetime "created_at", null: false
     t.datetime "updated_at", null: false
+    t.integer "mistake_points"
     t.index ["answer_option_id"], name: "index_exam_questions_on_answer_option_id"
     t.index ["exam_id", "position"], name: "index_exam_questions_on_exam_id_and_position", unique: true
     t.index ["exam_id", "question_id"], name: "index_exam_questions_on_exam_id_and_question_id", unique: true
@@ -69,6 +70,7 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_000000) do
     t.index ["question_id"], name: "index_exam_questions_on_question_id"
     t.check_constraint "\"position\" >= 1 AND \"position\" <= 20", name: "exam_questions_valid_position"
     t.check_constraint "answer_option_id IS NULL AND correct IS NULL AND answered_at IS NULL OR answer_option_id IS NOT NULL AND correct IS NOT NULL AND answered_at IS NOT NULL", name: "exam_questions_complete_answer"
+    t.check_constraint "mistake_points >= 0 AND mistake_points <= 3", name: "exam_questions_valid_mistake_points"
   end
 
   create_table "exams", force: :cascade do |t|
@@ -86,8 +88,20 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_000000) do
     t.index ["user_id"], name: "index_exams_on_user_id"
     t.check_constraint "completed_at IS NULL OR completed_at >= started_at", name: "exams_valid_completion_time"
     t.check_constraint "expires_at IS NULL OR expires_at > started_at", name: "exams_valid_deadline"
-    t.check_constraint "mode::text <> 'learning'::text OR expires_at IS NULL", name: "learning_without_deadline"
-    t.check_constraint "mode::text = ANY (ARRAY['exam'::character varying, 'learning'::character varying]::text[])", name: "exams_valid_mode"
+    t.check_constraint "mode::text = 'exam'::text OR expires_at IS NULL", name: "practice_without_deadline"
+    t.check_constraint "mode::text = ANY (ARRAY['exam'::character varying, 'learning'::character varying, 'mistakes'::character varying]::text[])", name: "exams_valid_mode"
+  end
+
+  create_table "mistake_reviews", force: :cascade do |t|
+    t.bigint "user_id", null: false
+    t.bigint "question_id", null: false
+    t.integer "points", default: 0, null: false
+    t.datetime "created_at", null: false
+    t.datetime "updated_at", null: false
+    t.index ["question_id"], name: "index_mistake_reviews_on_question_id"
+    t.index ["user_id", "question_id"], name: "index_mistake_reviews_on_user_id_and_question_id", unique: true
+    t.index ["user_id"], name: "index_mistake_reviews_on_user_id"
+    t.check_constraint "points >= 0 AND points <= 3", name: "mistake_reviews_valid_points"
   end
 
   create_table "question_images", force: :cascade do |t|
@@ -174,6 +188,8 @@ ActiveRecord::Schema[8.1].define(version: 2026_11_30_000000) do
   add_foreign_key "exams", "driving_categories"
   add_foreign_key "exams", "question_sources"
   add_foreign_key "exams", "users"
+  add_foreign_key "mistake_reviews", "questions"
+  add_foreign_key "mistake_reviews", "users"
   add_foreign_key "question_images", "questions"
   add_foreign_key "questions", "sections"
   add_foreign_key "sections", "question_sources"
