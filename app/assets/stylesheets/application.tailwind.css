@@ -61,6 +61,12 @@
   .mode-grid { @apply grid sm:grid-cols-2 lg:grid-cols-3 gap-4 md:gap-6; }
   .mode-panel { @apply flex flex-col rounded-xl border border-slate-200 border-t-4 border-t-blue-800 bg-white p-5 md:p-7; }
   .mode-panel-exam { @apply border-t-amber-400; }
+  .mode-panel-mistakes { @apply border-rose-200 border-t-rose-500 bg-rose-50; }
+  .mode-panel-mistakes .eyebrow, .mode-panel-mistakes .mode-meta { @apply text-rose-800; }
+  .mode-panel-mistakes .primary-button { @apply bg-rose-700 hover:bg-rose-800 focus-visible:outline-rose-700; }
+  .mode-panel-mistakes .secondary-button { @apply border-rose-300 text-rose-800 hover:border-rose-700 focus-visible:outline-rose-700; }
+  .mode-panel-mistakes .new-attempt { @apply border-rose-200; }
+  .mode-panel-mistakes .new-attempt summary { @apply hover:text-rose-800 focus-visible:outline-rose-700; }
   .mode-meta { @apply mt-5 mb-4 text-sm font-semibold text-slate-600; }
   .new-attempt { @apply mt-4 border-t border-slate-200 pt-3 text-sm; }
   .new-attempt summary { @apply text-slate-600 hover:text-blue-800; }
