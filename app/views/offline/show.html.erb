@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#1e3a8a">
+  <title>Офлайн-тренування | Мої ПДР</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; background: #f8fafc; color: #0f172a; font: 1rem/1.45 system-ui, sans-serif }
+    header { background: #1e3a8a; color: white }
+    header div, main { max-width: 46rem; margin: auto; padding: 1rem }
+    header div { display: flex; align-items: center; justify-content: space-between; gap: 1rem }
+    a { color: inherit; font-weight: 600 }
+    p, footer { color: #475569; font-size: .9rem }
+    section { background: white; border: 1px solid #cbd5e1; border-radius: 1rem; padding: clamp(1rem,4vw,2rem) }
+    h1 { font-size: clamp(1.15rem,4vw,1.45rem); line-height: 1.3; margin: 1rem 0 }
+    progress, button { display: block; width: 100%; accent-color: #1d4ed8 }
+    button { padding: .85rem; border: 1px solid #94a3b8; background: white; color: inherit; font: inherit;
+      text-align: left; margin-top: .65rem; border-radius: .6rem; cursor: pointer; touch-action: manipulation }
+    [hidden] { display: none !important; }
+    button:disabled { cursor: default; opacity: 1 }
+    button:enabled:hover { border-color: #1d4ed8 }
+    .correct { background: #dcfce7; border-color: #15803d; color: #14532d }
+    .wrong { background: #fee2e2; border-color: #b91c1c; color: #7f1d1d }
+    .primary { background: #1d4ed8; color: white; text-align: center; font-weight: 700 }
+    img { display: block; max-width: 100%; max-height: 40vh; margin: .5rem auto }
+    footer { margin-top: 2rem; font-size: .75rem }
+  </style>
+</head>
+<body>
+  <header><div><strong>Мої ПДР · Офлайн</strong><a id="online" href="/?online=1" hidden>Перейти онлайн →</a></div></header>
+  <main>
+    <p>Категорія <%= @category %> · Прогрес не зберігається і не впливає на статистику.</p>
+    <section aria-label="Тренування">
+      <strong id="counter"></strong>
+      <progress aria-label="Кількість відповідей" max="<%= Exam::QUESTION_COUNT %>" value="0"></progress>
+      <h1 tabindex="-1"></h1>
+      <div id="content"></div>
+      <p role="status" id="feedback"></p>
+      <button class="primary" id="next" hidden></button>
+    </section>
+    <p id="connection" role="status"></p>
+    <footer>Питання та ілюстрації ГСЦ МВС. <a href="https://github.com/punjet/PDRAnkiDeck">PDRAnkiDeck by punjet</a> · CC BY-NC-SA 4.0</footer>
+  </main>
+  <script>
+    const bank = <%= raw json_escape(@pack.to_json) %>
+    const size = <%= Exam::QUESTION_COUNT %>
+    const counter = document.querySelector("#counter")
+    const progress = document.querySelector("progress")
+    const title = document.querySelector("h1")
+    const content = document.querySelector("#content")
+    const feedback = document.querySelector("#feedback")
+    const next = document.querySelector("#next")
+    let index, score
+
+    function start() {
+      for (let i = 0; i < size; i++) {
+        const j = i + Math.floor(Math.random() * (bank.length - i))
+        const item = bank[i]
+        bank[i] = bank[j]
+        bank[j] = item
+      }
+      index = score = 0
+      progress.value = 0
+      showQuestion()
+    }
+
+    function showQuestion() {
+      const question = bank[index]
+      counter.textContent = `Питання ${index + 1} з ${size}`
+      title.textContent = question.text
+      title.focus({ preventScroll: true })
+      window.scrollTo(0, 0)
+      content.replaceChildren()
+      feedback.textContent = ""
+      next.hidden = true
+      for (const src of question.images) {
+        const image = new Image()
+        image.alt = "Ілюстрація до питання"
+        image.src = src
+        content.append(image)
+      }
+      question.options.forEach((text, position) => {
+        const button = document.createElement("button")
+        button.textContent = `${position + 1}. ${text}`
+        button.onclick = () => {
+          const buttons = content.querySelectorAll("button")
+          buttons.forEach(option => option.disabled = true)
+          buttons[question.correct].className = "correct"
+          if (position === question.correct) {
+            score++
+            feedback.textContent = "Правильно!"
+          } else {
+            button.className = "wrong"
+            feedback.textContent = `Правильна відповідь — №${question.correct + 1}.`
+          }
+          progress.value = ++index
+          next.hidden = false
+          if (index === size) {
+            feedback.textContent += ` Тест завершено. Правильних відповідей — ${score} з ${size}.`
+            next.textContent = "Новий тест"
+            next.onclick = start
+          } else {
+            next.textContent = "Наступне питання →"
+            next.onclick = showQuestion
+          }
+          next.focus()
+        }
+        content.append(button)
+      })
+    }
+
+    const online = document.querySelector("#online")
+    const connection = document.querySelector("#connection")
+    let retry
+    async function checkServer() {
+      clearTimeout(retry)
+      online.hidden = true
+      connection.textContent = navigator.onLine ? "Перевіряємо доступність застосунку…" : "Немає з’єднання з інтернетом."
+      if (!navigator.onLine) return
+      try {
+        const response = await fetch("/manifest.json", { cache: "no-store", signal: AbortSignal.timeout(10000) })
+        if (response.ok && (await response.json()).start_url === "/") {
+          online.hidden = false
+          connection.textContent = "Застосунок доступний. Можеш завершити тест або перейти онлайн."
+          return
+        }
+      } catch {}
+      connection.textContent = "Застосунок ще недоступний. Перевіримо знову автоматично."
+      retry = setTimeout(checkServer, 10000)
+    }
+
+    window.addEventListener("online", checkServer)
+    window.addEventListener("offline", checkServer)
+    window.addEventListener("pageshow", event => {
+      if (event.persisted) start()
+      checkServer()
+    })
+    start()
+  </script>
+</body>
+</html>

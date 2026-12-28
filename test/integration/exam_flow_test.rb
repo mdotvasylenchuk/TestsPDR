@@ -16,6 +16,33 @@ class ExamFlowTest < ActionDispatch::IntegrationTest
     @foreign_question = create_question(other_section, 1)
   end
 
+  test "offline pack contains only eligible training material without starting an exam" do
+    question = Question.find(@eligible_ids.first)
+    question.update!(body: "</script><script>unexpected()</script>")
+    image = Pdr::Dataset.new.questions.find { |row| row["images"].any? }.fetch("images").first
+    question.question_images.create!(position: 1, source_path: image, sha256: "test")
+    Question.find(@eligible_ids.last).update!(needs_review: true)
+    get root_path
+    assert_equal "1", response.headers["X-PDR-Ready"]
+    version = css_select("[data-offline-version]").first["data-offline-version"]
+    assert_no_difference ["Exam.count", "AnswerAttempt.count"] do
+      get "/offline", params: { category: "B" }
+    end
+    assert_response :success
+    assert_equal version, response.headers["X-PDR-Pack"]
+    assert_includes response.headers["Cache-Control"], "no-store"
+    refute_includes response.body, question.body
+    refute_includes response.body, @foreign_question.body
+    refute_includes response.body, "csrf-token"
+    pack = JSON.parse(response.body[/const bank = (.*)$/, 1])
+    assert_equal 24, pack.size
+    illustrated = pack.find { |item| item["text"] == question.body }
+    assert_match %r{\Adata:image/(jpeg|png);base64,}, illustrated["images"].first
+    assert_equal "Правильний варіант", illustrated["options"][illustrated["correct"]]
+    get "/offline", params: { category: "A" }
+    assert_response :service_unavailable
+  end
+
   test "start picks exactly twenty distinct questions from the selected category" do
     assert_difference "Exam.count", 1 do
       post exams_path, params: { category: "B" }

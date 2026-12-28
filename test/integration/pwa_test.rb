@@ -1,6 +1,15 @@
 require "test_helper"
 
 class PwaTest < ActionDispatch::IntegrationTest
+  test "service worker is public JavaScript but packs require a session" do
+    get "/service-worker"
+    assert_response :success
+    assert_includes %w[text/javascript application/javascript], response.media_type
+    assert_includes response.body, "respondWith"
+    get "/offline"
+    assert_redirected_to new_session_path
+  end
+
   test "manifest is public and provides installable icons" do
     get "/manifest.json"
     assert_response :success

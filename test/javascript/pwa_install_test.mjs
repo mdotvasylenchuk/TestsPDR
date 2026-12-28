@@ -8,6 +8,7 @@ function fixture({ standalone = false } = {}) {
   const button = { hidden: true, disabled: false, onclick: null }
   const help = { hidden: false }
   const document = {
+    querySelector: () => null,
     addEventListener: (name, handler) => listeners.set(name, handler),
     querySelectorAll: selector => selector === "[data-pwa-install]" ? [help] : [button]
   }

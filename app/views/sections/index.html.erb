@@ -59,6 +59,11 @@
     </section>
   </div>
 
+  <div class="mt-4 flex flex-wrap items-center gap-3" data-offline-version="<%= @offline_version %>" data-category="<%= @category.code %>">
+    <a href="/offline" data-turbo="false" class="secondary-button" hidden>Тренуватися офлайн</a>
+    <span class="text-sm text-slate-600" role="status"></span>
+  </div>
+
   <%= link_to statistics_path(category: @category.code, mistakes: "1", sort: "mistakes"), class: "mistakes-link" do %>
     <span><strong class="block">Статистика помилок</strong><span class="text-sm text-slate-600">Знайди питання, які поки даються найважче</span></span><%= icon(:arrow_right) %>
   <% end %>
